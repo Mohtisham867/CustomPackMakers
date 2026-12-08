@@ -121,6 +121,11 @@ div:has(> div > nav[aria-label="breadcrumb"]) + :is(section, main):has(h1) {
   padding-top: 0.75rem;
 }
 
+/* Keep the intro below each page title to three visible lines. */
+h1 ~ p:first-of-type {
+  @apply line-clamp-3;
+}
+
 /* Bring an image that sits below the heading and description closer to the copy. */
 div:has(> div > nav[aria-label="breadcrumb"]) + :is(section, main) div:has(> h1) > :is(img, div:has(> img, > div > img)) {
   margin-top: 1rem;

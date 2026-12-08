@@ -96,10 +96,7 @@ const ApparelBoxes = () => {
                 Apparel Boxes
               </h1>
               <p className="text-muted-foreground leading-relaxed">
-                Available in unique shapes and styles, our custom apparel boxes are made with durable,
-                resilient, and sustainable materials to keep your clothing safe while showing the real
-                image of your brand. These are printed with HD graphics and colors to boost the overall
-                visual appeal.
+                Custom printed boxes for clothing, shoes, and accessories. Choose your box style, size, and finish.
               </p>
               <div className="pt-4 lg:pt-0">
                 <div className="relative w-full max-w-[480px] h-[300px] overflow-hidden rounded-lg shadow-lg bg-muted mx-auto lg:mx-0">
