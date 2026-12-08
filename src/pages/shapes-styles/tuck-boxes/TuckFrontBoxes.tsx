@@ -299,9 +299,7 @@ const TuckFrontBoxes = () => {
                                 </div>
                                 <div>
                                     <h3 className="text-lg font-bold text-slate-900 mb-2 tracking-tight">Tailored Perfection</h3>
-                                    <p className="text-sm text-slate-500 leading-relaxed">
-                                        No two footwear lines are identical, and neither are our solutions. We engineer <strong>custom branded footwear packaging</strong> to your exact SKU dimensions, with precision-cut tissue inserts, heel cradles, and bespoke structural forms that eliminate movement and protect finish. Your brand's packaging spec, executed flawlessly at scale.
-                                    </p>
+                                    <p className="text-sm text-slate-500 leading-relaxed">The front tab should close securely while remaining easy to release. Allow a comfortable grip at the opening edge and leave room for inserts under the lid.</p>
                                 </div>
                             </div>
                             <div className="w-full h-px bg-slate-100" />
@@ -360,9 +358,7 @@ const TuckFrontBoxes = () => {
                             <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight">
                                 Differentiate Your <span className="text-primary">Tuck Front</span> From Others
                             </h2>
-                            <p className="text-base text-slate-600 leading-relaxed max-w-xl">
-                                At CustomPackMakers, we understand that your packaging is the first physical touchpoint for your customers. To ensure your brand stands out, we utilize state-of-the-art manufacturing processes combined with premium offset and digital printing techniques. Our team of experts works closely with you to determine the perfect box dimensions, ensuring a snug fit and maximum protection. By integrating distinctive features like custom textures, high-end finishes, and sustainable materials, we help you create a world-class unboxing experience that builds lasting brand loyalty and drives repeat purchases.
-                            </p>
+                            <p className="text-base text-slate-600 leading-relaxed max-w-xl">For tuck front boxes, review a fully printed prototype so you can check your opening instructions and artwork against the fold lines.</p>
                         </div>
                     </div>
                 </div>

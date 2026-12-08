@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-import { Menu, X, Package, Search, Phone, Mail, Gift, ChevronDown, Shirt, Car, Cake, Wine, Flame, Leaf, Candy, TreePine, Cigarette, Sparkles, ShoppingCart, Laptop, UtensilsCrossed, Flower2, Gamepad2, GiftIcon, Calendar, Gem, Pill, Scroll, Tag } from "lucide-react";
+import { Menu, X, Package, Search, Mail, Gift, ChevronDown, Shirt, Car, Cake, Wine, Flame, Leaf, Candy, TreePine, Cigarette, Sparkles, ShoppingCart, Laptop, UtensilsCrossed, Flower2, Gamepad2, GiftIcon, Calendar, Gem, Pill, Scroll, Tag } from "lucide-react";
 import logo from "@/assets/logo.webp";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -298,17 +298,19 @@ export const Header = () => {
 
             {/* Contact & CTA */}
             <div className="flex items-center gap-2 md:gap-3 flex-shrink-0">
-              <a href="tel:+1234567890" className="hidden lg:flex items-center justify-center w-10 h-10 rounded-full hover:bg-accent transition-colors">
-                <Phone className="h-5 w-5 text-foreground" />
-              </a>
-              <a href="mailto:sales@custompackmakers.com" className="hidden lg:flex items-center justify-center w-10 h-10 rounded-full hover:bg-accent transition-colors">
+              <a href="mailto:sales@custompackmakers.com" aria-label="Email CustomPackMakers" className="hidden lg:flex items-center justify-center w-10 h-10 rounded-full hover:bg-accent transition-colors">
                 <Mail className="h-5 w-5 text-foreground" />
               </a>
-              <a href="#quote">
-                <Button className="gradient-primary hover:opacity-90 transition-opacity h-10 px-4 md:px-6 text-sm md:text-base">
+              <Button asChild className="gradient-primary hover:opacity-90 transition-opacity h-10 px-4 md:px-6 text-sm md:text-base">
+                <a href="/#quote" onClick={event => {
+                  const form = document.getElementById("quote-form") ?? document.getElementById("quote");
+                  if (!form) return;
+                  event.preventDefault();
+                  form.scrollIntoView({ behavior: "smooth" });
+                }}>
                   Get a Quote
-                </Button>
-              </a>
+                </a>
+              </Button>
 
               {/* Mobile Menu Button - Increased touch target */}
               <button
@@ -537,11 +539,7 @@ export const Header = () => {
               </div>
             ))}
 
-            <div className="grid grid-cols-2 gap-4 p-4 mt-2">
-              <a href="tel:+1234567890" className="flex items-center justify-center gap-2 p-3 rounded-lg bg-accent/50 text-foreground font-medium">
-                <Phone className="h-4 w-4" />
-                <span>Call Us</span>
-              </a>
+            <div className="p-4 mt-2">
               <a href="mailto:sales@custompackmakers.com" className="flex items-center justify-center gap-2 p-3 rounded-lg bg-accent/50 text-foreground font-medium">
                 <Mail className="h-4 w-4" />
                 <span>Email Us</span>

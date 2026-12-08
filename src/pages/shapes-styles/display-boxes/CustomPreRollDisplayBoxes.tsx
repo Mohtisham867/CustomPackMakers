@@ -218,9 +218,7 @@ const CustomPreRollDisplayBoxes = () => {
                                 </div>
                                 <div>
                                     <h3 className="text-lg font-bold text-slate-900 mb-2 tracking-tight">Maximized Retail Visibility</h3>
-                                    <p className="text-sm text-slate-500 leading-relaxed">
-                                        Our custom display boxes are engineered to dominate retail space. We utilize high-impact header boards and tiered designs that keep products at the primary focal point, significantly increasing impulse purchase rates and overall brand visibility.
-                                    </p>
+                                    <p className="text-sm text-slate-500 leading-relaxed">Set up the display for packaged pre-roll tubes with a clear approach for shoppers to pick up individual items.</p>
                                 </div>
                             </div>
                             <div className="w-full h-px bg-slate-100" />
@@ -235,9 +233,7 @@ const CustomPreRollDisplayBoxes = () => {
                                 </div>
                                 <div>
                                     <h3 className="text-lg font-bold text-slate-900 mb-2 tracking-tight">Elite Structural Engineering</h3>
-                                    <p className="text-sm text-slate-500 leading-relaxed">
-                                        Built from high-caliper cardstock, our displays offer unmatched structural strength. Each unit is precision-cut to maintain integrity under product weight, ensuring your brand maintains a professional presence throughout the high-traffic retail cycle without sagging.
-                                    </p>
+                                    <p className="text-sm text-slate-500 leading-relaxed">In the prototype, size the slots around the tubes so they stand upright. Test the display when fully stocked and when nearly empty.</p>
                                 </div>
                             </div>
                             <div className="w-full h-px bg-slate-100" />
@@ -252,9 +248,7 @@ const CustomPreRollDisplayBoxes = () => {
                                 </div>
                                 <div>
                                     <h3 className="text-lg font-bold text-slate-900 mb-2 tracking-tight">Premium Custom Finishing</h3>
-                                    <p className="text-sm text-slate-500 leading-relaxed">
-                                        Elevate your retail presence with premium finishing. From vibrant offset printing to luxury spot UV and soft-touch lamination, we provide the aesthetic depth required to outshine competitors, delivering a cohesive, high-end presentation that reflects quality.
-                                    </p>
+                                    <p className="text-sm text-slate-500 leading-relaxed">For the printed layout, leave space to identify variants and display required information. Check readability with the display in its intended position.</p>
                                 </div>
                             </div>
                         </div>

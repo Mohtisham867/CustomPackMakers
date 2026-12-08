@@ -1,8 +1,10 @@
+import { CatalogPageMetadata } from "@/components/CatalogPageMetadata";
+import { ProductQuoteForms } from "@/components/ProductQuoteForms";
 import { Toaster } from "@/components/ui/toaster";
 import { Toaster as Sonner } from "@/components/ui/sonner";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { BrowserRouter, Navigate, Routes, Route } from "react-router-dom";
 import { ScrollToTop } from "@/components/ScrollToTop";
 import { ScrollToTopButton } from "@/components/ScrollToTopButton";
 import Index from "./pages/Index";
@@ -321,7 +323,6 @@ import SustainablePackaging from "./pages/categories/SustainablePackaging";
 import TeaCoffeeCups from "./pages/categories/TeaCoffeeCups";
 import ShippingBoxes from "./pages/categories/ShippingBoxes";
 // Shipping Boxes Shapes & Styles
-import ChineseTakeoutBoxesShipping from "./pages/shapes-styles/shipping-boxes/ChineseTakeoutBoxes";
 import DoubleWallTuckFrontShipping from "./pages/shapes-styles/shipping-boxes/DoubleWallTuckFront";
 import HempShippingBoxesShape from "./pages/shapes-styles/shipping-boxes/HempShippingBoxes";
 import CandleShippingBoxesShape from "./pages/shapes-styles/shipping-boxes/CandleShippingBoxes";
@@ -532,7 +533,6 @@ import CondomBoxes from "./pages/industry-pages/pharma-packaging/CondomBoxes";
 import GlovesBoxes from "./pages/industry-pages/pharma-packaging/GlovesBoxes";
 import BandageBoxes from "./pages/industry-pages/pharma-packaging/BandageBoxes";
 
-import SustainableCustomKraftSoapBoxes from "./pages/industry-pages/sustainable-packaging/CustomKraftSoapBoxes";
 import SustainableKraftGiftBoxes from "./pages/industry-pages/sustainable-packaging/KraftGiftBoxes";
 import SustainableKraftMylarBags from "./pages/industry-pages/sustainable-packaging/KraftMylarBags";
 import SustainableKraftFoodBoxes from "./pages/industry-pages/sustainable-packaging/KraftFoodBoxes";
@@ -663,7 +663,6 @@ import StraightTuckWithHangTab from "./pages/shapes-styles/tuck-boxes/StraightTu
 import KraftHandleBoxes from "./pages/box-by-material/kraft-boxes/CustomHandleBoxes";
 import KraftPaperCups from "./pages/box-by-material/kraft-boxes/CustomPaperCups";
 import KraftSandwichBoxesMaterial from "./pages/box-by-material/kraft-boxes/KraftSandwichBoxes";
-import CustomKraftSoapBoxesMaterial from "./pages/box-by-material/kraft-boxes/CustomKraftSoapBoxes";
 import KraftPillowBoxesMaterial from "./pages/box-by-material/kraft-boxes/KraftPillowBoxes";
 import KraftJewelryBoxesMaterial from "./pages/box-by-material/kraft-boxes/KraftJewelryBoxes";
 import KraftGableBoxesMaterial from "./pages/box-by-material/kraft-boxes/KraftGableBoxes";
@@ -692,15 +691,6 @@ import KraftCorrugatedBoxesCorrugatedMaterial from "./pages/box-by-material/corr
 import WhiteCorrugatedBoxesMaterial from "./pages/box-by-material/corrugated-boxes/WhiteCorrugatedBoxes";
 
 // Rigid Boxes - Product Pages (box-by-material)
-import WalletBoxesMaterial from "./pages/box-by-material/rigid-boxes/WalletBoxes";
-import FlipTopBoxesMaterial from "./pages/box-by-material/rigid-boxes/FlipTopBoxes";
-import RigidGiftBoxesMaterial from "./pages/box-by-material/rigid-boxes/RigidGiftBoxes";
-import CreditCardBoxesMaterial from "./pages/box-by-material/rigid-boxes/CreditCardBoxes";
-import RigidSetupBoxesMaterial from "./pages/box-by-material/rigid-boxes/RigidSetupBoxes";
-import RibbonBoxesMaterial from "./pages/box-by-material/rigid-boxes/RibbonBoxes";
-import MagneticClosureBoxesMaterial from "./pages/box-by-material/rigid-boxes/MagneticClosureBoxes";
-import RigidPaperBoxesMaterial from "./pages/box-by-material/rigid-boxes/RigidPaperBoxes";
-import FlipTopBoxesWithMagneticClosureMaterial from "./pages/box-by-material/rigid-boxes/FlipTopBoxesWithMagneticClosure";
 
 // Holographic Boxes - Product Pages (box-by-material)
 import HolographicMylarBagsMaterial from "./pages/box-by-material/holographic-boxes/HolographicMylarBags";
@@ -733,13 +723,15 @@ const App = () => (
       <Toaster />
       <Sonner />
       <BrowserRouter>
+        <CatalogPageMetadata />
         <ScrollToTop />
         <ScrollToTopButton />
+        <ProductQuoteForms>
         <Routes>
           <Route path="/" element={<Index />} />
           <Route path="/industries" element={<Industries />} />
           <Route path="/industries/apparel-boxes" element={<ApparelBoxes />} />
-          <Route path="/categories/apparel-boxes" element={<ApparelBoxes />} />
+          <Route path="/categories/apparel-boxes" element={<Navigate to="/industries/apparel-boxes" replace />} />
           <Route path="/industries/apparel-boxes/custom-shoe-boxes" element={<CustomShoeBoxes />} />
           <Route path="/industries/apparel-boxes/tie-boxes" element={<TieBoxes />} />
           <Route path="/industries/apparel-boxes/belt-boxes" element={<BeltBoxes />} />
@@ -1038,7 +1030,7 @@ const App = () => (
           <Route path="/shapes-styles/pillow-boxes/paper-pillow-box" element={<PaperPillowBox />} />
           <Route path="/shapes-styles/pillow-boxes/pillow-gift-boxes" element={<PillowGiftBoxes />} />
           <Route path="/shapes-styles/window-packaging" element={<WindowPackaging />} />
-          <Route path="/categories/window-packaging" element={<WindowPackaging />} />
+          <Route path="/categories/window-packaging" element={<Navigate to="/shapes-styles/window-packaging" replace />} />
           <Route path="/shapes-styles/window-packaging/candle-boxes-with-window" element={<CandleBoxesWithWindowWP />} />
           <Route path="/shapes-styles/window-packaging/gable-boxes-with-window" element={<GableBoxesWithWindowWP />} />
           <Route path="/shapes-styles/window-packaging/halloween-window-boxes" element={<HalloweenWindowBoxesWP />} />
@@ -1047,7 +1039,7 @@ const App = () => (
           <Route path="/shapes-styles/window-packaging/kraft-paper-boxes-with-window" element={<KraftPaperBoxesWithWindowWP />} />
           <Route path="/shapes-styles/window-packaging/candy-boxes-with-window" element={<CandyBoxesWithWindowWP />} />
           <Route path="/shapes-styles/window-packaging/cookie-boxes-with-window" element={<CookieBoxesWithWindowWP />} />
-          <Route path="/shapes-styles/custom-paper-bags" element={<CustomPaperBags />} />
+          <Route path="/shapes-styles/custom-paper-bags" element={<Navigate to="/industries/custom-paper-bags" replace />} />
           <Route path="/shapes-styles/custom-paper-bags/custom-auto-bottom-gable-bags" element={<CustomAutoBottomGableBags />} />
           <Route path="/shapes-styles/custom-paper-bags/custom-paper-food-bags" element={<CustomPaperFoodBags />} />
           <Route path="/shapes-styles/custom-paper-bags/christmas-paper-bags" element={<CustomChristmasPaperBags />} />
@@ -1106,7 +1098,7 @@ const App = () => (
           <Route path="/industries/soap-boxes/soap-sleeves" element={<SoapSleeves />} />
           <Route path="/industries/soap-boxes/square-soap-boxes" element={<SquareSoapBoxes />} />
           <Route path="/shapes-styles/shipping-boxes" element={<ShippingBoxes />} />
-          <Route path="/shapes-styles/shipping-boxes/chinese-takeout-boxes" element={<ChineseTakeoutBoxesShipping />} />
+          <Route path="/shapes-styles/shipping-boxes/chinese-takeout-boxes" element={<Navigate to="/industries/food-boxes/chinese-takeout-boxes" replace />} />
           <Route path="/shapes-styles/shipping-boxes/double-wall-tuck-front" element={<DoubleWallTuckFrontShipping />} />
           <Route path="/shapes-styles/shipping-boxes/hemp-shipping-boxes" element={<HempShippingBoxesShape />} />
           <Route path="/shapes-styles/shipping-boxes/candle-shipping-boxes" element={<CandleShippingBoxesShape />} />
@@ -1139,7 +1131,7 @@ const App = () => (
           <Route path="/industries/stationery-boxes/book-boxes" element={<BookBoxes />} />
           <Route path="/shapes-styles/subscription-boxes" element={<SubscriptionBoxes />} />
           <Route path="/industries/sustainable-packaging" element={<SustainablePackaging />} />
-          <Route path="/industries/sustainable-packaging/custom-kraft-soap-boxes" element={<SustainableCustomKraftSoapBoxes />} />
+          <Route path="/industries/sustainable-packaging/custom-kraft-soap-boxes" element={<Navigate to="/industries/soap-boxes/custom-kraft-soap-boxes" replace />} />
           <Route path="/industries/sustainable-packaging/kraft-gift-boxes" element={<SustainableKraftGiftBoxes />} />
           <Route path="/industries/sustainable-packaging/kraft-mylar-bags" element={<SustainableKraftMylarBags />} />
           <Route path="/industries/sustainable-packaging/kraft-food-boxes" element={<SustainableKraftFoodBoxes />} />
@@ -1147,7 +1139,7 @@ const App = () => (
           <Route path="/industries/sustainable-packaging/kraft-tuck-top-boxes" element={<SustainableKraftTuckTopBoxes />} />
           <Route path="/industries/sustainable-packaging/kraft-mailer-boxes" element={<SustainableKraftMailerBoxes />} />
           <Route path="/industries/tea-and-coffee-cups" element={<TeaCoffeeCups />} />
-          <Route path="/industries/tea-coffee-cups/custom-tea-boxes" element={<CustomTeaBoxes />} />
+          <Route path="/industries/tea-coffee-cups/custom-tea-boxes" element={<Navigate to="/industries/beverage-boxes/tea-boxes" replace />} />
           <Route path="/industries/tea-coffee-cups/custom-printed-coffee-packaging" element={<CustomPrintedCoffeePackaging />} />
           <Route path="/industries/tea-coffee-cups/coffee-sleeves" element={<CoffeeSleeves />} />
           <Route path="/industries/tea-coffee-cups/coffee-cups-with-lids" element={<CoffeeCupsWithLids />} />
@@ -1165,7 +1157,7 @@ const App = () => (
           <Route path="/shapes-styles/tuck-boxes/reverse-tuck-end-boxes" element={<ReverseTuckEndBoxes />} />
           <Route path="/shapes-styles/tuck-boxes/straight-tuck-end" element={<StraightTuckEnd />} />
           <Route path="/shapes-styles/tuck-boxes/straight-tuck-end-boxes" element={<StraightTuckEndBoxes />} />
-          <Route path="/shapes-styles/tuck-boxes/tuck-top-box" element={<TuckTopBox />} />
+          <Route path="/shapes-styles/tuck-boxes/tuck-top-box" element={<Navigate to="/shapes-styles/tuck-boxes/tuck-top-boxes" replace />} />
           <Route path="/shapes-styles/tuck-boxes/tuck-top-boxes" element={<TuckTopBoxes />} />
           <Route path="/shapes-styles/tuck-boxes/tuck-top-snap-bottom-box" element={<TuckTopSnapBottomBox />} />
           <Route path="/shapes-styles/tuck-boxes/tuck-top-auto-bottom-box" element={<TuckTopAutoBottomBox />} />
@@ -1211,22 +1203,22 @@ const App = () => (
           <Route path="/shapes-styles/custom-shape-boxes/square-boxes" element={<SquareBoxes />} />
           <Route path="/shapes-styles/custom-shape-boxes/cube-boxes" element={<CubeBoxes />} />
           <Route path="/shapes-styles/display-boxes/brochure-display-holder" element={<BrochureDisplayHolder />} />
-          <Route path="/shapes-styles/display-boxes/custom-candle-display-boxes" element={<CustomCandleDisplayBoxes />} />
-          <Route path="/shapes-styles/display-boxes/custom-pre-roll-display-boxes" element={<CustomPreRollDisplayBoxes />} />
-          <Route path="/shapes-styles/display-boxes/vape-display-boxes" element={<VapeDisplayBoxes />} />
+          <Route path="/shapes-styles/display-boxes/custom-candle-display-boxes" element={<Navigate to="/industries/candle-boxes/custom-candle-display-boxes" replace />} />
+          <Route path="/shapes-styles/display-boxes/custom-pre-roll-display-boxes" element={<Navigate to="/industries/pre-roll-boxes/custom-pre-roll-display-boxes" replace />} />
+          <Route path="/shapes-styles/display-boxes/vape-display-boxes" element={<Navigate to="/industries/vape-boxes/vape-display-boxes" replace />} />
           <Route path="/shapes-styles/display-boxes/cardboard-display-boxes" element={<CardboardDisplayBoxes />} />
           <Route path="/shapes-styles/display-boxes/counter-display-boxes" element={<CounterDisplayBoxes />} />
           <Route path="/shapes-styles/display-boxes/jewelry-display-boxes" element={<JewelryDisplayBoxes />} />
           <Route path="/shapes-styles/display-boxes/cbd-display-boxes" element={<CBDDisplayBoxes />} />
           <Route path="/shapes-styles/display-boxes/lollipop-display-boxes" element={<LollipopDisplayBoxes />} />
-          <Route path="/shapes-styles/display-boxes/cigarette-display-boxes" element={<CigaretteDisplayBoxes />} />
+          <Route path="/shapes-styles/display-boxes/cigarette-display-boxes" element={<Navigate to="/industries/cigarette-boxes/cigarette-display-boxes" replace />} />
           <Route path="/shapes-styles/display-boxes/cosmetic-display-boxes" element={<CosmeticDisplayBoxes />} />
           <Route path="/shapes-styles/display-boxes/clear-lid-boxes" element={<ClearLidBoxes />} />
           <Route path="/shapes-styles/display-boxes/product-display-boxes" element={<ProductDisplayBoxes />} />
           <Route path="/shapes-styles/display-boxes/countertop-display-boxes" element={<CountertopDisplayBoxes />} />
           <Route path="/shapes-styles/display-boxes/watch-display-boxes" element={<WatchDisplayBoxes />} />
           <Route path="/shapes-styles/display-boxes/health-counter-display-boxes" element={<HealthCounterDisplayBoxes />} />
-          <Route path="/shapes-styles/display-boxes/candy-display-boxes" element={<CandyDisplayBoxes />} />
+          <Route path="/shapes-styles/display-boxes/candy-display-boxes" element={<Navigate to="/industries/custom-candy-boxes/custom-candy-display-boxes" replace />} />
           <Route path="/shapes-styles/stickers-and-labels" element={<StickersAndLabels />} />
           <Route path="/shapes-styles/sleeves-and-trays" element={<SleevesAndTrays />} />
           <Route path="/shapes-styles/sleeves-trays/roll-end-tray" element={<RollEndTraySleeves />} />
@@ -1250,7 +1242,7 @@ const App = () => (
           <Route path="/shapes-styles/sleeves-trays/custom-cone-sleeve" element={<CustomConeSleeveSleeves />} />
           <Route path="/shapes-styles" element={<ShapesStyles />} />
           {/* Shapes & Styles -> Rigid Boxes */}
-          <Route path="/shapes-styles/rigid-boxes" element={<RigidBoxes />} />
+          <Route path="/shapes-styles/rigid-boxes" element={<Navigate to="/industries/rigid-boxes" replace />} />
           <Route path="/shapes-styles/rigid-boxes/wallet-boxes" element={<WalletBoxes />} />
           <Route path="/shapes-styles/rigid-boxes/flip-top-boxes" element={<FlipTopBoxes />} />
           <Route path="/shapes-styles/rigid-boxes/rigid-gift-boxes" element={<RigidGiftBoxes />} />
@@ -1299,8 +1291,8 @@ const App = () => (
           <Route path="/shapes-styles/custom-bags/t-shirt-bags" element={<TShirtBags />} />
           <Route path="/shapes-styles/custom-bags/paper-grocery-bags" element={<PaperGroceryBags />} />
           <Route path="/shapes-styles/custom-bags/vacuum-seal-weed-bags" element={<VacuumSealWeedBags />} />
-          <Route path="/shapes-styles/custom-bags/smell-proof-weed-bags" element={<SmellProofWeedBags />} />
-          <Route path="/shapes-styles/custom-bags/weed-bags-3-5" element={<WeedBags35 />} />
+          <Route path="/shapes-styles/custom-bags/smell-proof-weed-bags" element={<Navigate to="/shapes-styles/weed-bags/smell-proof-weed-bags" replace />} />
+          <Route path="/shapes-styles/custom-bags/weed-bags-3-5" element={<Navigate to="/shapes-styles/weed-bags/weed-bags-3-5" replace />} />
           <Route path="/shapes-styles/custom-bags/sachet-packaging" element={<SachetPackaging />} />
           <Route path="/shapes-styles/custom-bags/coffee-bags" element={<CoffeeBags />} />
           <Route path="/shapes-styles/custom-bags/flat-bottom-bags" element={<FlatBottomBags />} />
@@ -1323,13 +1315,13 @@ const App = () => (
           <Route path="/primary-packaging/dropper-bottles" element={<DropperBottles />} />
           <Route path="/primary-packaging/jars-with-pump" element={<JarsWithPump />} />
           <Route path="/box-by-materials" element={<BoxByMaterials />} />
-          <Route path="/box-by-material/kraft-boxes" element={<CustomKraftBoxes />} />
+          <Route path="/box-by-material/kraft-boxes" element={<Navigate to="/industries/custom-kraft-boxes" replace />} />
           
           {/* Kraft Boxes - Product Pages (Batch 1) */}
           <Route path="/box-by-material/kraft-boxes/custom-handle-boxes" element={<KraftHandleBoxes />} />
           <Route path="/box-by-material/kraft-boxes/custom-paper-cups" element={<KraftPaperCups />} />
           <Route path="/box-by-material/kraft-boxes/kraft-sandwich-boxes" element={<KraftSandwichBoxesMaterial />} />
-          <Route path="/box-by-material/kraft-boxes/custom-kraft-soap-boxes" element={<CustomKraftSoapBoxesMaterial />} />
+          <Route path="/box-by-material/kraft-boxes/custom-kraft-soap-boxes" element={<Navigate to="/industries/soap-boxes/custom-kraft-soap-boxes" replace />} />
           <Route path="/box-by-material/kraft-boxes/kraft-pillow-boxes" element={<KraftPillowBoxesMaterial />} />
           <Route path="/box-by-material/kraft-boxes/kraft-jewelry-boxes" element={<KraftJewelryBoxesMaterial />} />
           <Route path="/box-by-material/kraft-boxes/kraft-gable-boxes" element={<KraftGableBoxesMaterial />} />
@@ -1376,15 +1368,15 @@ const App = () => (
           <Route path="/box-by-material/corrugated-boxes/white-corrugated-boxes" element={<WhiteCorrugatedBoxesMaterial />} />
 
           {/* Rigid Boxes - Product Pages (box-by-material) */}
-          <Route path="/box-by-material/rigid-boxes/wallet-boxes" element={<WalletBoxesMaterial />} />
-          <Route path="/box-by-material/rigid-boxes/flip-top-boxes" element={<FlipTopBoxesMaterial />} />
-          <Route path="/box-by-material/rigid-boxes/rigid-gift-boxes" element={<RigidGiftBoxesMaterial />} />
-          <Route path="/box-by-material/rigid-boxes/credit-card-boxes" element={<CreditCardBoxesMaterial />} />
-          <Route path="/box-by-material/rigid-boxes/rigid-setup-boxes" element={<RigidSetupBoxesMaterial />} />
-          <Route path="/box-by-material/rigid-boxes/ribbon-boxes" element={<RibbonBoxesMaterial />} />
-          <Route path="/box-by-material/rigid-boxes/magnetic-closure-boxes" element={<MagneticClosureBoxesMaterial />} />
-          <Route path="/box-by-material/rigid-boxes/rigid-paper-boxes" element={<RigidPaperBoxesMaterial />} />
-          <Route path="/box-by-material/rigid-boxes/flip-top-boxes-with-magnetic-closure" element={<FlipTopBoxesWithMagneticClosureMaterial />} />
+          <Route path="/box-by-material/rigid-boxes/wallet-boxes" element={<Navigate to="/shapes-styles/rigid-boxes/wallet-boxes" replace />} />
+          <Route path="/box-by-material/rigid-boxes/flip-top-boxes" element={<Navigate to="/shapes-styles/rigid-boxes/flip-top-boxes" replace />} />
+          <Route path="/box-by-material/rigid-boxes/rigid-gift-boxes" element={<Navigate to="/shapes-styles/rigid-boxes/rigid-gift-boxes" replace />} />
+          <Route path="/box-by-material/rigid-boxes/credit-card-boxes" element={<Navigate to="/shapes-styles/rigid-boxes/credit-card-boxes" replace />} />
+          <Route path="/box-by-material/rigid-boxes/rigid-setup-boxes" element={<Navigate to="/shapes-styles/rigid-boxes/rigid-setup-boxes" replace />} />
+          <Route path="/box-by-material/rigid-boxes/ribbon-boxes" element={<Navigate to="/shapes-styles/rigid-boxes/ribbon-boxes" replace />} />
+          <Route path="/box-by-material/rigid-boxes/magnetic-closure-boxes" element={<Navigate to="/shapes-styles/rigid-boxes/magnetic-closure-boxes" replace />} />
+          <Route path="/box-by-material/rigid-boxes/rigid-paper-boxes" element={<Navigate to="/shapes-styles/rigid-boxes/rigid-paper-boxes" replace />} />
+          <Route path="/box-by-material/rigid-boxes/flip-top-boxes-with-magnetic-closure" element={<Navigate to="/shapes-styles/rigid-boxes/flip-top-boxes-with-magnetic-closure" replace />} />
 
           {/* Holographic Boxes - Product Pages (box-by-material) */}
           <Route path="/box-by-material/holographic-boxes/holographic-mylar-bags" element={<HolographicMylarBagsMaterial />} />
@@ -1448,9 +1440,51 @@ const App = () => (
           <Route path="/shapes-styles/subscription-boxes/harry-potter-subscription-boxes" element={<HarryPotterSubscriptionBoxes />} />
           <Route path="/shapes-styles/subscription-boxes/sports-subscription-boxes" element={<SportsSubscriptionBoxes />} />
           <Route path="/shapes-styles/subscription-boxes/disney-subscription-boxes" element={<DisneySubscriptionBoxes />} />
-          {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
+          {/* Keep previously linked catalog URLs working. */}
+          <Route path="/apparel-boxes/belt-boxes" element={<Navigate to="/industries/apparel-boxes/belt-boxes" replace />} />
+          <Route path="/apparel-boxes/cufflink-boxes" element={<Navigate to="/industries/apparel-boxes/cufflink-boxes" replace />} />
+          <Route path="/apparel-boxes/custom-shoe-boxes" element={<Navigate to="/industries/apparel-boxes/custom-shoe-boxes" replace />} />
+          <Route path="/apparel-boxes/tie-boxes" element={<Navigate to="/industries/apparel-boxes/tie-boxes" replace />} />
+          <Route path="/box-by-material" element={<Navigate to="/box-by-materials" replace />} />
+          <Route path="/box-by-material/cardboard-boxes" element={<Navigate to="/industries/cardboard-boxes" replace />} />
+          <Route path="/box-by-material/corrugated-boxes" element={<Navigate to="/industries/corrugated-boxes" replace />} />
+          <Route path="/categories/candle-boxes" element={<Navigate to="/industries/candle-boxes" replace />} />
+          <Route path="/categories/display-boxes" element={<Navigate to="/industries/display-boxes" replace />} />
+          <Route path="/categories/fragrance-boxes" element={<Navigate to="/industries/fragrance-boxes" replace />} />
+          <Route path="/categories/game-boxes" element={<Navigate to="/industries/game-boxes" replace />} />
+          <Route path="/categories/gift-boxes" element={<Navigate to="/industries/gift-boxes" replace />} />
+          <Route path="/categories/holiday-boxes" element={<Navigate to="/industries/holiday-boxes" replace />} />
+          <Route path="/categories/holographic-boxes" element={<Navigate to="/industries/holographic-boxes" replace />} />
+          <Route path="/categories/mailer-boxes" element={<Navigate to="/industries/mailer-boxes" replace />} />
+          <Route path="/categories/retail-boxes" element={<Navigate to="/industries/retail-boxes" replace />} />
+          <Route path="/categories/rigid-boxes" element={<Navigate to="/industries/rigid-boxes" replace />} />
+          <Route path="/categories/sleeves-trays" element={<Navigate to="/shapes-styles/sleeves-and-trays" replace />} />
+          <Route path="/categories/soap-boxes" element={<Navigate to="/industries/soap-boxes" replace />} />
+          <Route path="/categories/sports-boxes" element={<Navigate to="/industries/sports-boxes" replace />} />
+          <Route path="/categories/stationery-boxes" element={<Navigate to="/industries/stationery-boxes" replace />} />
+          <Route path="/categories/tuck-boxes" element={<Navigate to="/industries/tuck-boxes" replace />} />
+          <Route path="/contact" element={<Navigate to="/#quote" replace />} />
+          <Route path="/custom-mylar-bags" element={<Navigate to="/categories/custom-mylar-bags" replace />} />
+          <Route path="/industries/cbd-packaging" element={<Navigate to="/industries/custom-cbd-boxes" replace />} />
+          <Route path="/industries/cbd-packaging/cbd-soap-boxes" element={<Navigate to="/industries/custom-cbd-boxes#quote" replace />} />
+          <Route path="/industries/cbd-packaging/cbd-subscription-boxes" element={<Navigate to="/shapes-styles/subscription-boxes/cbd-subscription-boxes" replace />} />
+          <Route path="/industries/cbd-packaging/cbd-tincture-boxes" element={<Navigate to="/industries/cbd-packaging/tincture-boxes" replace />} />
+          <Route path="/industries/cbd-packaging/delta-9-packaging" element={<Navigate to="/industries/custom-cbd-boxes#quote" replace />} />
+          <Route path="/industries/cbd-packaging/dropper-bottle-boxes" element={<Navigate to="/industries/cbd-packaging/custom-cbd-bottle-boxes" replace />} />
+          <Route path="/industries/stationery-boxes/document-folder" element={<Navigate to="/industries/stationery-boxes/document-folders" replace />} />
+          <Route path="/insights" element={<Navigate to="/packaging-hub" replace />} />
+          <Route path="/materials" element={<Navigate to="/box-by-materials" replace />} />
+          <Route path="/shapes-styles/custom-paper-bags/exotic-weed-bag" element={<Navigate to="/shapes-styles/weed-bags/exotic-weed-bag" replace />} />
+          <Route path="/shapes-styles/custom-shape-boxes/octagon-box" element={<Navigate to="/shapes-styles/custom-shape-boxes/octagon-boxes" replace />} />
+          <Route path="/shapes-styles/custom-shape-boxes/triangle-box" element={<Navigate to="/shapes-styles/custom-shape-boxes/triangle-boxes" replace />} />
+          <Route path="/shapes-styles/display-boxes" element={<Navigate to="/industries/display-boxes" replace />} />
+          <Route path="/shapes-styles/mailer-boxes" element={<Navigate to="/industries/mailer-boxes" replace />} />
+          <Route path="/shapes-styles/mailer-boxes/kraft-bubble-mailers" element={<Navigate to="/shapes-styles/mailer-boxes/eco-friendly-bubble-mailers" replace />} />
+          <Route path="/shapes-styles/stickers-labels" element={<Navigate to="/shapes-styles/stickers-and-labels" replace />} />
+          <Route path="/shapes-styles/tuck-boxes" element={<Navigate to="/industries/tuck-boxes" replace />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
+        </ProductQuoteForms>
       </BrowserRouter>
     </TooltipProvider>
   </QueryClientProvider>

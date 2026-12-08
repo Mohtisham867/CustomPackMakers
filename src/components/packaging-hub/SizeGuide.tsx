@@ -124,7 +124,7 @@ const SizeGuide = () => {
                     </div>
 
                     {/* Table Section */}
-                    <div className="space-y-6">
+                    <div className="min-w-0 space-y-6">
                         <h3 className="text-2xl font-bold text-slate-900 mb-6">Standard Industry Sizes</h3>
                         <div className="bg-white rounded-xl shadow-sm border border-slate-200 overflow-hidden">
                             <div className="overflow-x-auto">
@@ -154,9 +154,9 @@ const SizeGuide = () => {
                         <div className="mt-8">
                             <h4 className="font-bold text-lg text-slate-900 mb-2">Need Custom Sizes?</h4>
                             <p className="text-slate-600 mb-4">We specialize in custom dimensions. No matter how big or small your product is, we can create the perfect box.</p>
-                            <button className="flex items-center text-primary font-semibold hover:gap-2 transition-all">
+                            <a href="#quote-form" className="flex items-center text-primary font-semibold hover:gap-2 transition-all">
                                 Get a Custom Quote <ArrowRight className="w-4 h-4 ml-1" />
-                            </button>
+                            </a>
                         </div>
                     </div>
 

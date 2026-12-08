@@ -10,7 +10,7 @@ import {
   SelectValue,
 } from "@/components/ui/select";
 import { useToast } from "@/hooks/use-toast";
-import emailjs from "@emailjs/browser";
+import { emailDraftMessage, submitQuoteRequest } from "@/lib/quote-request";
 
 export const InstantQuoteFormCompact = ({ customProducts }: { customProducts?: string[] }) => {
   const { toast } = useToast();
@@ -31,7 +31,6 @@ export const InstantQuoteFormCompact = ({ customProducts }: { customProducts?: s
     try {
       // Prepare template parameters for compact form
       const templateParams = {
-        to_email: import.meta.env.VITE_RECEIVER_EMAIL,
         from_name: formData.name,
         from_email: formData.email,
         phone_number: formData.phone,
@@ -44,12 +43,11 @@ export const InstantQuoteFormCompact = ({ customProducts }: { customProducts?: s
         lamination: "N/A",
       };
 
-      await emailjs.send(
-        import.meta.env.VITE_EMAILJS_SERVICE_ID,
-        import.meta.env.VITE_EMAILJS_TEMPLATE_ID,
-        templateParams,
-        import.meta.env.VITE_EMAILJS_PUBLIC_KEY
-      );
+      const result = await submitQuoteRequest(templateParams);
+      if (result === "draft") {
+        toast({ title: "Quote email prepared", description: emailDraftMessage });
+        return;
+      }
 
       toast({
         title: "Quote Request Submitted!",
