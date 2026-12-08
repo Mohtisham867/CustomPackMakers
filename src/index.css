@@ -103,6 +103,10 @@ All colors MUST be HSL.
 }
 
 /* Keep breadcrumb rows compact, including rows below listing-page banners. */
+div:has(> div > nav[aria-label="breadcrumb"]) {
+  border-bottom-width: 0;
+}
+
 div:has(> nav[aria-label="breadcrumb"]) {
   padding-block: 0.375rem;
 }
