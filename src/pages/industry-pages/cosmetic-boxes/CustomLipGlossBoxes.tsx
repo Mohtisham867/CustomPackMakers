@@ -35,6 +35,9 @@ import FAQimage from "@/assets/FAQ-image.webp";
 import mainLipGloss from "@/assets/industry/cosmetic-boxes/Custom Lip Gloss Boxes.webp";
 import lavenderLipGlossCarton from "@/assets/industry/cosmetic-boxes/lip-gloss-carton-lavender-window.webp";
 import coralLipGlossCarton from "@/assets/industry/cosmetic-boxes/lip-gloss-carton-coral.webp";
+import tealLipGlossCarton from "@/assets/industry/cosmetic-boxes/lip-gloss-teal-carton.webp";
+import burgundyLipGlossCarton from "@/assets/industry/cosmetic-boxes/lip-gloss-burgundy-sleeve.webp";
+import blueLipGlossCarton from "@/assets/industry/cosmetic-boxes/lip-gloss-blue-carton.webp";
 
 const CustomLipGlossBoxes = () => {
     const [selectedImage, setSelectedImage] = useState(0);
@@ -42,6 +45,9 @@ const CustomLipGlossBoxes = () => {
     const productImages = [
         { src: lavenderLipGlossCarton, alt: "Lavender lip gloss window carton on ivory" },
         { src: coralLipGlossCarton, alt: "Coral lip gloss carton on light gray" },
+        { src: tealLipGlossCarton, alt: "Deep teal lip gloss carton with a wave finish" },
+        { src: burgundyLipGlossCarton, alt: "Burgundy lip gloss sleeve with a sliding drawer" },
+        { src: blueLipGlossCarton, alt: "Slate blue lip gloss carton with an open flap" },
         { src: mainLipGloss, alt: "Custom lip gloss box packaging example" },
     ];
 
@@ -162,7 +168,7 @@ const CustomLipGlossBoxes = () => {
                                 />
                             </div>
 
-                            <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
+                            <div className="w-full max-w-lg mx-auto grid grid-cols-6 gap-2">
                                 {productImages.map((image, index) => (
                                     <button
                                         key={index}

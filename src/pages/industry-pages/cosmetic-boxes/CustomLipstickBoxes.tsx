@@ -34,12 +34,20 @@ import { Plus, Minus } from "lucide-react";
 import FAQimage from "@/assets/FAQ-image.webp";
 import mainLipstick from "@/assets/industry/cosmetic-boxes/Custom Lipstick Boxes.webp";
 import terracottaLipstickCarton from "@/assets/industry/cosmetic-boxes/lipstick-carton-terracotta.webp";
+import plumLipstickCarton from "@/assets/industry/cosmetic-boxes/lipstick-plum-foil.webp";
+import sageLipstickCarton from "@/assets/industry/cosmetic-boxes/lipstick-sage-sleeve.webp";
+import navyLipstickCarton from "@/assets/industry/cosmetic-boxes/lipstick-navy-embossed.webp";
+import roseLipstickCarton from "@/assets/industry/cosmetic-boxes/lipstick-rose-soft-touch.webp";
 
 const CustomLipstickBoxes = () => {
     const [selectedImage, setSelectedImage] = useState(0);
 
     const productImages = [
         { src: terracottaLipstickCarton, alt: "Terracotta lipstick carton on ivory" },
+        { src: plumLipstickCarton, alt: "Open plum lipstick folding carton with gold foil" },
+        { src: sageLipstickCarton, alt: "Sage lipstick sleeve with a sliding drawer" },
+        { src: navyLipstickCarton, alt: "Navy lipstick carton with an embossed detail" },
+        { src: roseLipstickCarton, alt: "Rose soft-touch lipstick carton" },
         { src: mainLipstick, alt: "Custom lipstick box packaging example" },
     ];
 
@@ -160,7 +168,7 @@ const CustomLipstickBoxes = () => {
                                 />
                             </div>
 
-                            <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
+                            <div className="w-full max-w-lg mx-auto grid grid-cols-6 gap-2">
                                 {productImages.map((image, index) => (
                                     <button
                                         key={index}

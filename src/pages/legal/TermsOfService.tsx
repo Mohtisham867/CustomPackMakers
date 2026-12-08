@@ -2,6 +2,7 @@ import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { SEOContent } from "@/components/SEOContent";
 import { Separator } from "@/components/ui/separator";
+import legalHero from "@/assets/legal-packaging-hero.webp";
 
 const TermsOfService = () => {
     const lastUpdated = new Date().toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
@@ -15,8 +16,8 @@ const TermsOfService = () => {
                 {/* Background Image */}
                 <div className="absolute inset-0 overflow-hidden">
                     <img
-                        src="/src/assets/legal_hero_bg.webp"
-                        alt="Background"
+                        src={legalHero}
+                        alt=""
                         className="w-full h-full object-cover opacity-40"
                     />
                     <div className="absolute inset-0 bg-black/60" />

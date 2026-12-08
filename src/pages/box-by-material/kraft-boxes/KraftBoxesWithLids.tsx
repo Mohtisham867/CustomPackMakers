@@ -27,7 +27,7 @@ import {
     AccordionItem,
     AccordionTrigger,
 } from "@/components/ui/accordion";
-import { Plus, Minus } from "lucide-react";
+import { Plus, Minus, Ruler, Layers, Recycle } from "lucide-react";
 
 // Product images
 import kraftBoxesWithLids from "@/assets/material/kraft-boxes/kraft-boxes-with-lids.webp";
@@ -173,7 +173,7 @@ const KraftBoxesWithLids = () => {
                     <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                         <Card className="border-none shadow-none text-center space-y-4 p-6 hover:bg-gray-50 transition-colors duration-300">
                             <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto text-primary mb-2">
-                                <img src="/icons/custom-size.svg" alt="Telescopic" className="w-8 h-8" />
+                                <Ruler className="w-8 h-8" aria-hidden="true" />
                             </div>
                             <h3 className="text-xl font-bold uppercase tracking-tight">Telescopic Engineering</h3>
                             <p className="text-sm text-muted-foreground leading-relaxed">We calibrate the lid and base dimensions to within a fraction of a millimeter, ensuring a snug fit that stays closed during transit.</p>
@@ -181,7 +181,7 @@ const KraftBoxesWithLids = () => {
 
                         <Card className="border-none shadow-none text-center space-y-4 p-6 hover:bg-gray-50 transition-colors duration-300">
                             <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto text-primary mb-2">
-                                <img src="/icons/eco-friendly.svg" alt="Structural" className="w-8 h-8" />
+                                <Layers className="w-8 h-8" aria-hidden="true" />
                             </div>
                             <h3 className="text-xl font-bold uppercase tracking-tight">Rigid Wall Design</h3>
                             <p className="text-sm text-muted-foreground leading-relaxed">By double-folding the sides of both pieces, we create a strong, four-layered wall that provides superior protection forfragile items.</p>
@@ -189,7 +189,7 @@ const KraftBoxesWithLids = () => {
 
                         <Card className="border-none shadow-none text-center space-y-4 p-6 hover:bg-gray-50 transition-colors duration-300">
                             <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto text-primary mb-2">
-                                <img src="/icons/fast-turnaround.svg" alt="Reusability" className="w-8 h-8" />
+                                <Recycle className="w-8 h-8" aria-hidden="true" />
                             </div>
                             <h3 className="text-xl font-bold uppercase tracking-tight">high Reusability Factor</h3>
                             <p className="text-sm text-muted-foreground leading-relaxed">Lid boxes are often kept by customers for storage, keeping your brand logo visible in their home for years after the purchase.</p>

@@ -40,10 +40,8 @@ import cbdPreRollBoxes from "@/assets/industry/cbd-packaging/cbd-pre-roll-boxes.
 import concentratePackaging from "@/assets/industry/cbd-packaging/concentrate-packaging.webp";
 import cbdSubscriptionBoxes from "@/assets/industry/cbd-packaging/cbd-subscription-boxes.webp";
 import cbdBathBombBoxes from "@/assets/industry/cbd-packaging/cbd-bath-bomb-boxes.webp";
+import cbdFlowerCarton from "@/assets/industry/cbd-packaging/cbd-flower-carton.webp";
 import { SEOContent } from "@/components/SEOContent";
-
-// Placeholder image for new products
-const placeholderImage = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='400'%3E%3Crect fill='%23f0f0f0' width='400' height='400'/%3E%3Ctext fill='%23999' font-family='sans-serif' font-size='18' dy='10.5' font-weight='bold' x='50%25' y='50%25' text-anchor='middle'%3EImage Coming Soon%3C/text%3E%3C/svg%3E";
 
 const productOptions = [
     "Custom CBD Capsule Boxes",
@@ -88,7 +86,7 @@ const relatedProducts = [
     { name: "Tincture Boxes", image: tinctureBoxes, description: "Protective packaging for tincture bottles with custom-shaped inserts to prevent breakage in transit", slug: "tincture-boxes" },
     { name: "Blunt Boxes", image: bluntBoxes, description: "Custom boxes for pre-rolled blunts offering moisture protection and high-end printing options", slug: "blunt-boxes" },
     { name: "Custom CBD Bottle Boxes", image: dropperBottleBoxes, description: "Specialized boxes for CBD tincture droppers featuring elegant finishes and informative labeling", slug: "custom-cbd-bottle-boxes" },
-    { name: "Custom CBD Flower Boxes", image: placeholderImage, description: "Premium flower boxes for dried CBD hemp flower with terpene-preserving barrier coatings", slug: "custom-cbd-flower-boxes" },
+    { name: "Custom CBD Flower Boxes", image: cbdFlowerCarton, description: "Premium flower boxes for dried CBD hemp flower with terpene-preserving barrier coatings", slug: "custom-cbd-flower-boxes" },
     { name: "CBD Chocolate Boxes", image: cbdChocolateBoxes, description: "Premium boxes for CBD-infused chocolates with luxury foil stamping and protective interior layers", slug: "cbd-chocolate-boxes" },
     { name: "CBD Mailer Boxes", image: cbdMailerBoxes, description: "Durable shipping boxes for CBD products designed for secure delivery and branded unboxing impact", slug: "cbd-mailer-boxes" },
     { name: "CBD Hemp Oil Boxes", image: cbdHempOilBoxes, description: "Custom packaging for hemp oil products featuring eco-friendly materials and professional designs", slug: "cbd-hemp-oil-boxes" },

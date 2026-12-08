@@ -30,12 +30,14 @@ import { Plus, Minus } from "lucide-react";
 
 import FAQimage from "@/assets/FAQ-image.webp";
 import cbdFlowerBoxes from "@/assets/industry/cannabis-packaging/flower-packaging.webp";
+import cbdFlowerCarton from "@/assets/industry/cbd-packaging/cbd-flower-carton.webp";
 
 const CustomCbdFlowerBoxes = () => {
     const [selectedImage, setSelectedImage] = useState(0);
 
     const productImages = [
-        { src: cbdFlowerBoxes, alt: "Custom CBD Flower Boxes - Main View" },
+        { src: cbdFlowerCarton, alt: "Forest-green CBD flower carton with embossed foliage" },
+        { src: cbdFlowerBoxes, alt: "Custom CBD flower box packaging example" },
     ];
 
     return (
@@ -103,7 +105,7 @@ const CustomCbdFlowerBoxes = () => {
                         <div className="lg:col-span-5 relative w-full h-[300px] md:h-[400px] overflow-hidden rounded-xl shadow-2xl bg-muted group">
                             <div className="absolute inset-0 bg-gradient-to-br from-gray-100 to-gray-200">
                                 <img
-                                    src={cbdFlowerBoxes}
+                                    src={cbdFlowerCarton}
                                     alt="Custom CBD Flower Boxes Hero"
                                     className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                                 />

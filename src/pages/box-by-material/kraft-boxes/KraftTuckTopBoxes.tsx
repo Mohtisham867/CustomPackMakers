@@ -27,7 +27,7 @@ import {
     AccordionItem,
     AccordionTrigger,
 } from "@/components/ui/accordion";
-import { Plus, Minus } from "lucide-react";
+import { Plus, Minus, LockKeyhole, Fingerprint, Layers } from "lucide-react";
 
 // Product images
 import kraftTuckTopBoxes from "@/assets/material/kraft-boxes/kraft-tuck-top-boxes.webp";
@@ -173,7 +173,7 @@ const KraftTuckTopBoxes = () => {
                     <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                         <Card className="border-none shadow-none text-center space-y-4 p-6 hover:bg-gray-50 transition-colors duration-300">
                             <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto text-primary mb-2">
-                                <img src="/icons/custom-size.svg" alt="Safety" className="w-8 h-8" />
+                                <LockKeyhole className="w-8 h-8" aria-hidden="true" />
                             </div>
                             <h3 className="text-xl font-bold uppercase tracking-tight">Security Lock Tabs</h3>
                             <p className="text-sm text-muted-foreground leading-relaxed">We use specialized 'friction-fit' tabs that snap into place, ensuring the box doesn't open accidentally during transport or on the shelf.</p>
@@ -181,7 +181,7 @@ const KraftTuckTopBoxes = () => {
 
                         <Card className="border-none shadow-none text-center space-y-4 p-6 hover:bg-gray-50 transition-colors duration-300">
                             <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto text-primary mb-2">
-                                <img src="/icons/eco-friendly.svg" alt="Surface" className="w-8 h-8" />
+                                <Fingerprint className="w-8 h-8" aria-hidden="true" />
                             </div>
                             <h3 className="text-xl font-bold uppercase tracking-tight">High-Grip Surface</h3>
                             <p className="text-sm text-muted-foreground leading-relaxed">The natural, unbleached surface of kraft paper provides extra friction, making these boxes easy to handle and stack without slipping.</p>
@@ -189,7 +189,7 @@ const KraftTuckTopBoxes = () => {
 
                         <Card className="border-none shadow-none text-center space-y-4 p-6 hover:bg-gray-50 transition-colors duration-300">
                             <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto text-primary mb-2">
-                                <img src="/icons/fast-turnaround.svg" alt="Storage" className="w-8 h-8" />
+                                <Layers className="w-8 h-8" aria-hidden="true" />
                             </div>
                             <h3 className="text-xl font-bold uppercase tracking-tight">Ultra-Flat Shipping</h3>
                             <p className="text-sm text-muted-foreground leading-relaxed">Designed for maximum storage efficiency, our tuck boxes ship ultra-flat and pop into a rigid structure in a single movement.</p>

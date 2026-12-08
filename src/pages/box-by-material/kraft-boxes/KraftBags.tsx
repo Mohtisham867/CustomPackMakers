@@ -27,7 +27,7 @@ import {
     AccordionItem,
     AccordionTrigger,
 } from "@/components/ui/accordion";
-import { Plus, Minus } from "lucide-react";
+import { Plus, Minus, ShoppingBag, Weight, Printer } from "lucide-react";
 
 // Product images
 import kraftBags from "@/assets/material/kraft-boxes/kraft-bags.webp";
@@ -173,7 +173,7 @@ const KraftBags = () => {
                     <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                         <Card className="border-none shadow-none text-center space-y-4 p-6 hover:bg-gray-50 transition-colors duration-300">
                             <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto text-primary mb-2">
-                                <img src="/icons/custom-size.svg" alt="Handles" className="w-8 h-8" />
+                                <ShoppingBag className="w-8 h-8" aria-hidden="true" />
                             </div>
                             <h3 className="text-xl font-bold uppercase tracking-tight">Ergonomic Handles</h3>
                             <p className="text-sm text-muted-foreground leading-relaxed">Our tightly-twisted paper handles are bonded to the interior with reinforced patch-strips, ensuring comfort and durability.</p>
@@ -181,7 +181,7 @@ const KraftBags = () => {
 
                         <Card className="border-none shadow-none text-center space-y-4 p-6 hover:bg-gray-50 transition-colors duration-300">
                             <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto text-primary mb-2">
-                                <img src="/icons/eco-friendly.svg" alt="Base" className="w-8 h-8" />
+                                <Weight className="w-8 h-8" aria-hidden="true" />
                             </div>
                             <h3 className="text-xl font-bold uppercase tracking-tight">High-Weight Capacity</h3>
                             <p className="text-sm text-muted-foreground leading-relaxed">Unlike flimsy convenience store bags, our retail-grade kraft holds up to 15lbs depending on the bag size selected.</p>
@@ -189,7 +189,7 @@ const KraftBags = () => {
 
                         <Card className="border-none shadow-none text-center space-y-4 p-6 hover:bg-gray-50 transition-colors duration-300">
                             <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto text-primary mb-2">
-                                <img src="/icons/fast-turnaround.svg" alt="Branding" className="w-8 h-8" />
+                                <Printer className="w-8 h-8" aria-hidden="true" />
                             </div>
                             <h3 className="text-xl font-bold uppercase tracking-tight">Print Clarity</h3>
                             <p className="text-sm text-muted-foreground leading-relaxed">The absorbent, non-glossy surface of kraft paper allows for high-contrast, bleed-free printing of your brand logo.</p>
