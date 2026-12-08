@@ -40,10 +40,6 @@ const FiveByFiveByFiveBoxes = () => {
     // Product images for gallery
     const productImages = [
         { src: heroImage, alt: "5x5x5 Boxes - Main View" },
-        { src: heroImage, alt: "5x5x5 Boxes - Side Angle" },
-        { src: heroImage, alt: "5x5x5 Boxes - Open Box View" },
-        { src: heroImage, alt: "5x5x5 Boxes - Detail Shot" },
-        { src: heroImage, alt: "5x5x5 Boxes - Lifestyle Shot" },
     ];
 
     return (
@@ -155,7 +151,7 @@ const FiveByFiveByFiveBoxes = () => {
                                     className="w-full h-full object-cover"
                                 />
                             </div>
-                            <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
+                            {productImages.length > 1 && <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
                                 {productImages.map((image, index) => (
                                     <button
                                         key={index}
@@ -172,7 +168,7 @@ const FiveByFiveByFiveBoxes = () => {
                                         />
                                     </button>
                                 ))}
-                            </div>
+                            </div>}
                         </div>
 
                         <div className="lg:col-span-5 lg:sticky lg:top-24">

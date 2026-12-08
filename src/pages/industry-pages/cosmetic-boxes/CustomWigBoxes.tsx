@@ -39,10 +39,6 @@ const CustomWigBoxes = () => {
 
     const productImages = [
         { src: mainWigBox, alt: "Custom Wig Box - Rigid Deluxe Front" },
-        { src: mainWigBox, alt: "Custom Wig Box - Satin Lining Detail" },
-        { src: mainWigBox, alt: "Custom Wig Box - Magnetic Closure" },
-        { src: mainWigBox, alt: "Custom Wig Box - Gold Foil branding" },
-        { src: mainWigBox, alt: "Custom Wig Box - Large Format Set" },
     ];
 
 
@@ -162,8 +158,7 @@ const CustomWigBoxes = () => {
                                 />
                             </div>
 
-                            {/* Thumbnail Row — 5 images, aligned to main image width */}
-                            <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
+                            {productImages.length > 1 && <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
                                 {productImages.map((image, index) => (
                                     <button
                                         key={index}
@@ -180,7 +175,7 @@ const CustomWigBoxes = () => {
                                         />
                                     </button>
                                 ))}
-                            </div>
+                            </div>}
                         </div>
 
                         {/* RIGHT SIDE: Sticky Quote Form - Compact & Styled */}

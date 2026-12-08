@@ -38,9 +38,6 @@ const CandleBoxesWithWindow = () => {
 
     const productImages = [
         { src: productImg, alt: "Candle Boxes With Window - Main View" },
-        { src: productImg, alt: "Candle Boxes With Window - High Angle" },
-        { src: productImg, alt: "Candle Boxes With Window - Packaging Detail" },
-        { src: productImg, alt: "Candle Boxes With Window - Presentation" },
         { src: customHeroImage, alt: "Candle Boxes With Window - Lifestyle" },
     ];
 

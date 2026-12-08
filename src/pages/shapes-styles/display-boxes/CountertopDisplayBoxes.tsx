@@ -30,7 +30,6 @@ const CountertopDisplayBoxes = () => {
         { src: displayImg, alt: "Retail Countertop Display - Checkout Setup" },
         { src: productImg, alt: "Custom Point-of-Sale Packaging - Detail View" },
         { src: counterImg, alt: "Countertop Merchandising Integration" },
-        { src: heroImg, alt: "Retail Checkout Display - Side View" },
     ];
 
     const faqs = [

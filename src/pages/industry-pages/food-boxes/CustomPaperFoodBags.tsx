@@ -37,10 +37,6 @@ const CustomPaperFoodBags = () => {
 
     const productImages = [
         { src: productImage, alt: "Custom Paper Food Bags - Main View" },
-        { src: productImage, alt: "Custom Paper Food Bags - Side Angle" },
-        { src: productImage, alt: "Custom Paper Food Bags - Open View" },
-        { src: productImage, alt: "Custom Paper Food Bags - Detail Shot" },
-        { src: productImage, alt: "Custom Paper Food Bags - Lifestyle Shot" },
     ];
 
     return (
@@ -156,7 +152,7 @@ const CustomPaperFoodBags = () => {
                                 />
                             </div>
 
-                            <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
+                            {productImages.length > 1 && <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
                                 {productImages.map((image, index) => (
                                     <button
                                         key={index}
@@ -173,7 +169,7 @@ const CustomPaperFoodBags = () => {
                                         />
                                     </button>
                                 ))}
-                            </div>
+                            </div>}
                         </div>
 
                         {/* RIGHT SIDE: Sticky Quote Form */}

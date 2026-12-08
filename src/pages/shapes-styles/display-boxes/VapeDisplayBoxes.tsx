@@ -28,8 +28,6 @@ const VapeDisplayBoxes = () => {
         { src: heroImg, alt: "Vape Display Box - Main View" },
         { src: displayImg, alt: "Electronic Cigarette Packaging - Retail" },
         { src: cbdImg, alt: "CBD Vape Display - Detail View" },
-        { src: heroImg, alt: "Hardware Display Box - Open View" },
-        { src: displayImg, alt: "Vape Cartridge Display - Countertop" },
     ];
 
     const faqs = [

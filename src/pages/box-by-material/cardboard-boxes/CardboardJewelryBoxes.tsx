@@ -40,10 +40,6 @@ const CardboardJewelryBoxes = () => {
     // Product images for gallery
     const productImages = [
         { src: heroImage, alt: "Cardboard Jewelry Boxes - Main View" },
-        { src: heroImage, alt: "Cardboard Jewelry Boxes - Side Angle" },
-        { src: heroImage, alt: "Cardboard Jewelry Boxes - Open Box View" },
-        { src: heroImage, alt: "Cardboard Jewelry Boxes - Detail Shot" },
-        { src: heroImage, alt: "Cardboard Jewelry Boxes - Lifestyle Shot" },
     ];
 
     return (
@@ -164,8 +160,7 @@ const CardboardJewelryBoxes = () => {
                                 />
                             </div>
 
-                            {/* Thumbnail Row — 5 images, aligned to main image width */}
-                            <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
+                            {productImages.length > 1 && <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
                                 {productImages.map((image, index) => (
                                     <button
                                         key={index}
@@ -182,7 +177,7 @@ const CardboardJewelryBoxes = () => {
                                         />
                                     </button>
                                 ))}
-                            </div>
+                            </div>}
                         </div>
 
                         {/* RIGHT SIDE: Sticky Quote Form - Compact & Styled */}

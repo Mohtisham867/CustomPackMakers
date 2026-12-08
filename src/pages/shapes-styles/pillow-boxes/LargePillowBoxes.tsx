@@ -24,10 +24,6 @@ const LargePillowBoxes = () => {
     const [selectedImage, setSelectedImage] = useState(0);
     const imageGallery = [
         { src: heroImg, alt: "Large Pillow Boxes - Main View" },
-        { src: heroImg, alt: "Large Pillow Boxes - Side Angle" },
-        { src: heroImg, alt: "Large Pillow Boxes - Open View" },
-        { src: heroImg, alt: "Large Pillow Boxes - Detail Shot" },
-        { src: heroImg, alt: "Large Pillow Boxes - Lifestyle Shot" },
     ];
 
     return (
@@ -96,13 +92,13 @@ const LargePillowBoxes = () => {
                             <div className="relative w-full max-w-lg mx-auto overflow-hidden rounded-lg shadow-sm border border-border bg-white" style={{ aspectRatio: '4/3' }}>
                                 <img src={imageGallery[selectedImage].src} alt={imageGallery[selectedImage].alt} className="w-full h-full object-cover" />
                             </div>
-                            <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
+                            {imageGallery.length > 1 && <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
                                 {imageGallery.map((image, index) => (
                                     <button key={index} onClick={() => setSelectedImage(index)} className={`relative w-full aspect-square overflow-hidden rounded-md border transition-all duration-200 ${selectedImage === index ? 'border-primary shadow-md ring-2 ring-primary/20' : 'border-slate-200 hover:border-slate-300 hover:shadow-sm'}`}>
                                         <img src={image.src} alt={`Thumbnail ${index + 1}`} className="w-full h-full object-cover" />
                                     </button>
                                 ))}
-                            </div>
+                            </div>}
                         </div>
                         <div className="lg:col-span-5 lg:sticky lg:top-24">
                             <Card className="shadow-lg border-slate-200 bg-slate-50/50 backdrop-blur-sm overflow-hidden">

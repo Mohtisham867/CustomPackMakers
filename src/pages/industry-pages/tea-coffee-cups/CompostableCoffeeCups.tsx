@@ -89,10 +89,6 @@ const CompostableCoffeeCups = () => {
 
     const productImages = [
         { src: heroImage, alt: "Compostable Coffee Cups - Main View" },
-        { src: heroImage, alt: "Compostable Coffee Cups - Side Angle" },
-        { src: heroImage, alt: "Compostable Coffee Cups - Top View" },
-        { src: heroImage, alt: "Compostable Coffee Cups - Detail Shot" },
-        { src: heroImage, alt: "Compostable Coffee Cups - Lifestyle Shot" },
     ];
 
     return (
@@ -213,8 +209,7 @@ const CompostableCoffeeCups = () => {
                                 />
                             </div>
 
-                            {/* Thumbnail Row — 5 images, aligned to main image width */}
-                            <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
+                            {productImages.length > 1 && <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
                                 {productImages.map((image, index) => (
                                     <button
                                         key={index}
@@ -231,7 +226,7 @@ const CompostableCoffeeCups = () => {
                                         />
                                     </button>
                                 ))}
-                            </div>
+                            </div>}
                         </div>
 
                         {/* RIGHT SIDE: Sticky Quote Form - Compact & Styled */}

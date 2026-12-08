@@ -75,9 +75,6 @@ const GlassCandleJars = () => {
     const productImages = [
         { src: glassCandleJars, alt: "Glass Candle Jars - Premium" },
         { src: heroImage, alt: "Glass Candle Jars - Hero" },
-        { src: glassCreamJars, alt: "Glass Candle Jars - Alternative 1" },
-        { src: moisturizerJar, alt: "Glass Candle Jars - Alternative 2" },
-        { src: glassCandleJars, alt: "Glass Candle Jars - Main" },
     ];
 
     useEffect(() => {

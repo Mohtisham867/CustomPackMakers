@@ -39,10 +39,6 @@ const RedGableBoxes = () => {
     const productTitle = "Red Gable Boxes";
     const productImages = [
         { src: productHero, alt: "Red Gable Boxes - Main View" },
-        { src: productHero, alt: "Red Gable Boxes - Holiday Red" },
-        { src: productHero, alt: "Red Gable Boxes - Open View" },
-        { src: productHero, alt: "Red Gable Boxes - Detail View" },
-        { src: productHero, alt: "Red Gable Boxes - Group View" },
     ];
 
     const overviewTitle = "Stunning Red Gable Boxes for High-Impact Gifts and Favors";
@@ -158,7 +154,7 @@ const RedGableBoxes = () => {
                                 />
                             </div>
 
-                            <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
+                            {productImages.length > 1 && <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
                                 {productImages.map((image, index) => (
                                     <button
                                         key={index}
@@ -175,7 +171,7 @@ const RedGableBoxes = () => {
                                         />
                                     </button>
                                 ))}
-                            </div>
+                            </div>}
                         </div>
 
                         {/* RIGHT SIDE: Sticky Quote Form */}

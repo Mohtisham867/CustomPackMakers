@@ -39,10 +39,6 @@ const LargeGableBoxes = () => {
     const productTitle = "Large Gable Boxes";
     const productImages = [
         { src: productHero, alt: "Large Gable Boxes - Main View" },
-        { src: productHero, alt: "Large Gable Boxes - Structural Strength" },
-        { src: productHero, alt: "Large Gable Boxes - Open View" },
-        { src: productHero, alt: "Large Gable Boxes - Detail" },
-        { src: productHero, alt: "Large Gable Boxes - Group" },
     ];
 
     const overviewTitle = "Extra Spacious Large Gable Boxes for Substantial Products";
@@ -158,7 +154,7 @@ const LargeGableBoxes = () => {
                                 />
                             </div>
 
-                            <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
+                            {productImages.length > 1 && <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
                                 {productImages.map((image, index) => (
                                     <button
                                         key={index}
@@ -175,7 +171,7 @@ const LargeGableBoxes = () => {
                                         />
                                     </button>
                                 ))}
-                            </div>
+                            </div>}
                         </div>
 
                         {/* RIGHT SIDE: Sticky Quote Form */}

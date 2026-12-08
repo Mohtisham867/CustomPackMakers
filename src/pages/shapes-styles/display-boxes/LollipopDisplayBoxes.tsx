@@ -30,7 +30,6 @@ const LollipopDisplayBoxes = () => {
         { src: displayImg, alt: "Confectionery Retail Display - Candy Shop Setup" },
         { src: productImg, alt: "Custom Lollipop Packaging - Detail View" },
         { src: candyImg, alt: "Candy Display Integration" },
-        { src: heroImg, alt: "Lollipop Stand - Side View" },
     ];
 
     const faqs = [

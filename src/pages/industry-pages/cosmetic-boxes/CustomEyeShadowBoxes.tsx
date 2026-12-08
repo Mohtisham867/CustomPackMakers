@@ -39,10 +39,6 @@ const CustomEyeShadowBoxes = () => {
 
     const productImages = [
         { src: mainEyeShadow, alt: "Custom Eye Shadow Box - Elite Palette View" },
-        { src: mainEyeShadow, alt: "Custom Eye Shadow Box - Window Display" },
-        { src: mainEyeShadow, alt: "Custom Eye Shadow Box - Matte Finish Detail" },
-        { src: mainEyeShadow, alt: "Custom Eye Shadow Box - Magnetic Closure" },
-        { src: mainEyeShadow, alt: "Custom Eye Shadow Box - Bulk Display" },
     ];
 
 
@@ -162,8 +158,7 @@ const CustomEyeShadowBoxes = () => {
                                 />
                             </div>
 
-                            {/* Thumbnail Row — 5 images, aligned to main image width */}
-                            <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
+                            {productImages.length > 1 && <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
                                 {productImages.map((image, index) => (
                                     <button
                                         key={index}
@@ -180,7 +175,7 @@ const CustomEyeShadowBoxes = () => {
                                         />
                                     </button>
                                 ))}
-                            </div>
+                            </div>}
                         </div>
 
                         {/* RIGHT SIDE: Sticky Quote Form - Compact & Styled */}

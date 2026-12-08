@@ -38,10 +38,6 @@ const WhiteCorrugatedBoxes = () => {
     // Product images for gallery
     const productImages = [
         { src: whiteCorrugatedBoxes, alt: "White Corrugated Boxes - Main View" },
-        { src: whiteCorrugatedBoxes, alt: "White Corrugated Boxes - Side Angle" },
-        { src: whiteCorrugatedBoxes, alt: "White Corrugated Boxes - Open Box View" },
-        { src: whiteCorrugatedBoxes, alt: "White Corrugated Boxes - Detail Shot" },
-        { src: whiteCorrugatedBoxes, alt: "White Corrugated Boxes - Lifestyle Shot" },
     ];
 
     return (
@@ -162,8 +158,7 @@ const WhiteCorrugatedBoxes = () => {
                                 />
                             </div>
 
-                            {/* Thumbnail Row — 5 images, aligned to main image width */}
-                            <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
+                            {productImages.length > 1 && <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
                                 {productImages.map((image, index) => (
                                     <button
                                         key={index}
@@ -180,7 +175,7 @@ const WhiteCorrugatedBoxes = () => {
                                         />
                                     </button>
                                 ))}
-                            </div>
+                            </div>}
                         </div>
 
                         {/* RIGHT SIDE: Sticky Quote Form - Compact & Styled */}

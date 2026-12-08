@@ -36,10 +36,10 @@ export const ProductGrid = () => {
       <div className="container mx-auto px-4">
         <div className="text-center mb-16 space-y-4">
           <h2 className="text-4xl md:text-5xl font-bold">
-            Unbox the Extraordinary Impact With Our Custom Packaging Boxes
+            Custom Packaging Boxes
           </h2>
           <p className="text-base text-muted-foreground max-w-4xl mx-auto">
-            Whether it's for retail, shipping, or e-commerce we offer a curated selection of high-quality custom design boxes in minimalistic to maximalist designs. Find your picture-perfect custom boxes and packaging that are sure to delight you!
+            Browse box styles for retail, shipping, and e-commerce. Choose a style to explore materials, sizes, and finishes for your product.
           </p>
         </div>
 

@@ -21,10 +21,6 @@ const VacuumSealWeedBags = () => {
     const [selectedImage, setSelectedImage] = useState(0);
     const productImages = [
         { src: fallbackHero, alt: "Vacuum Seal Weed Bags - Main View" },
-        { src: fallbackHero, alt: "Vacuum Seal Weed Bags - Side View" },
-        { src: fallbackHero, alt: "Vacuum Seal Weed Bags - Open View" },
-        { src: fallbackHero, alt: "Vacuum Seal Weed Bags - Detail Shot" },
-        { src: fallbackHero, alt: "Vacuum Seal Weed Bags - Lifestyle Shot" },
     ];
     const faqs = [
         { id: "item-1", question: "What Are The Benefits Of Vacuum Seal Weed Bags?", answer: "Our custom vacuum seal weed bags remove all atmospheric oxygen before sealing, dramatically slowing terpene degradation and preventing mold growth. This oxygen-free environment preserves cannabis potency, flavor profiles, and aroma for significantly longer than standard heat-sealed or zip-lock alternatives — protecting your premium product's quality and your brand's reputation." },
@@ -83,7 +79,7 @@ const VacuumSealWeedBags = () => {
                     <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-16 items-end">
                         <div className="lg:col-span-7 space-y-6">
                             <div className="relative w-full max-w-lg mx-auto overflow-hidden rounded-lg shadow-sm border border-border bg-white" style={{ aspectRatio: '4/3' }}><img src={productImages[selectedImage].src} alt={productImages[selectedImage].alt} className="w-full h-full object-cover" /></div>
-                            <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">{productImages.map((image, index) => (<button key={index} onClick={() => setSelectedImage(index)} className={`relative w-full aspect-square overflow-hidden rounded-md border transition-all duration-200 ${selectedImage === index ? 'border-primary shadow-md ring-2 ring-primary/20' : 'border-slate-200 hover:border-slate-300 hover:shadow-sm'}`}><img src={image.src} alt={`Thumbnail ${index + 1}`} className="w-full h-full object-cover" /></button>))}</div>
+                            {productImages.length > 1 && <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">{productImages.map((image, index) => (<button key={index} onClick={() => setSelectedImage(index)} className={`relative w-full aspect-square overflow-hidden rounded-md border transition-all duration-200 ${selectedImage === index ? 'border-primary shadow-md ring-2 ring-primary/20' : 'border-slate-200 hover:border-slate-300 hover:shadow-sm'}`}><img src={image.src} alt={`Thumbnail ${index + 1}`} className="w-full h-full object-cover" /></button>))}</div>}
                         </div>
                         <div className="lg:col-span-5 lg:sticky lg:top-24">
                             <Card className="shadow-lg border-slate-200 bg-slate-50/50 backdrop-blur-sm overflow-hidden"><CardContent className="p-6">

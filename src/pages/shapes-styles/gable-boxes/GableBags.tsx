@@ -39,10 +39,6 @@ const GableBags = () => {
     const productTitle = "Gable Bags";
     const productImages = [
         { src: productHero, alt: "Gable Bags - Main View" },
-        { src: productHero, alt: "Gable Bags - Compact Design" },
-        { src: productHero, alt: "Gable Bags - Handle Detail" },
-        { src: productHero, alt: "Gable Bags - Side Profile" },
-        { src: productHero, alt: "Gable Bags - Retail Display" },
     ];
 
     const overviewTitle = "Premium Gable Bags with Integrated Multi-Functional Handles";
@@ -158,7 +154,7 @@ const GableBags = () => {
                                 />
                             </div>
 
-                            <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
+                            {productImages.length > 1 && <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
                                 {productImages.map((image, index) => (
                                     <button
                                         key={index}
@@ -175,7 +171,7 @@ const GableBags = () => {
                                         />
                                     </button>
                                 ))}
-                            </div>
+                            </div>}
                         </div>
 
                         {/* RIGHT SIDE: Sticky Quote Form */}

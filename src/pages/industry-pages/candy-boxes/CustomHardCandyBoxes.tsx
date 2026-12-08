@@ -38,9 +38,6 @@ const CustomHardCandyBoxes = () => {
 
     const productImages = [
         { src: hardCandyBoxes, alt: "Custom Hard Candy Boxes - Main View" },
-        { src: hardCandyBoxes, alt: "Custom Hard Candy Boxes - Display View" },
-        { src: hardCandyBoxes, alt: "Custom Hard Candy Boxes - Side View" },
-        { src: hardCandyBoxes, alt: "Custom Hard Candy Boxes - Detail" },
         { src: heroImage, alt: "Custom Hard Candy Boxes - Lifestyle" },
     ];
 

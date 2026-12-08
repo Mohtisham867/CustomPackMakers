@@ -30,7 +30,6 @@ const WatchDisplayBoxes = () => {
         { src: displayImg, alt: "Luxury Retail Display - Jewelry Store Setup" },
         { src: jewelryImg, alt: "Luxury Watch Presentation - Detail View" },
         { src: productImg, alt: "Watch Collection Display Integration" },
-        { src: heroImg, alt: "Watch Presentation Box - Side View" },
     ];
 
     const faqs = [

@@ -21,10 +21,6 @@ const TinTiePaperBags = () => {
     const [selectedImage, setSelectedImage] = useState(0);
     const productImages = [
         { src: fallbackHero, alt: "Tin Tie Paper Bags - Main View" },
-        { src: fallbackHero, alt: "Tin Tie Paper Bags - Side Angle" },
-        { src: fallbackHero, alt: "Tin Tie Paper Bags - Open View" },
-        { src: fallbackHero, alt: "Tin Tie Paper Bags - Detail Shot" },
-        { src: fallbackHero, alt: "Tin Tie Paper Bags - Lifestyle Shot" },
     ];
     const faqs = [
         { id: "item-1", question: "What Are The Benefits Of Tin Tie Paper Bags?", answer: "Our custom tin tie paper bags offer the perfect combination of natural paper aesthetics and convenient reclosable wire closure. The tin tie metal wire embedded in the bag's neck allows repeated opening and closing without degrading, maintaining product freshness between uses while projecting an authentic artisan brand image ideal for coffee, tea, bakery, and specialty food brands." },
@@ -83,7 +79,7 @@ const TinTiePaperBags = () => {
                     <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-16 items-end">
                         <div className="lg:col-span-7 space-y-6">
                             <div className="relative w-full max-w-lg mx-auto overflow-hidden rounded-lg shadow-sm border border-border bg-white" style={{ aspectRatio: '4/3' }}><img src={productImages[selectedImage].src} alt={productImages[selectedImage].alt} className="w-full h-full object-cover" /></div>
-                            <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">{productImages.map((image, index) => (<button key={index} onClick={() => setSelectedImage(index)} className={`relative w-full aspect-square overflow-hidden rounded-md border transition-all duration-200 ${selectedImage === index ? 'border-primary shadow-md ring-2 ring-primary/20' : 'border-slate-200 hover:border-slate-300 hover:shadow-sm'}`}><img src={image.src} alt={`Thumbnail ${index + 1}`} className="w-full h-full object-cover" /></button>))}</div>
+                            {productImages.length > 1 && <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">{productImages.map((image, index) => (<button key={index} onClick={() => setSelectedImage(index)} className={`relative w-full aspect-square overflow-hidden rounded-md border transition-all duration-200 ${selectedImage === index ? 'border-primary shadow-md ring-2 ring-primary/20' : 'border-slate-200 hover:border-slate-300 hover:shadow-sm'}`}><img src={image.src} alt={`Thumbnail ${index + 1}`} className="w-full h-full object-cover" /></button>))}</div>}
                         </div>
                         <div className="lg:col-span-5 lg:sticky lg:top-24">
                             <Card className="shadow-lg border-slate-200 bg-slate-50/50 backdrop-blur-sm overflow-hidden"><CardContent className="p-6">

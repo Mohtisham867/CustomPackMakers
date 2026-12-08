@@ -37,10 +37,6 @@ const SubscriptionBoxesEcommerce = () => {
 
     const productImages = [
         { src: productHero, alt: "Subscription Boxes - Main View" },
-        { src: productHero, alt: "Subscription Boxes - Side Angle" },
-        { src: productHero, alt: "Subscription Boxes - Open Box View" },
-        { src: productHero, alt: "Subscription Boxes - Detail Shot" },
-        { src: productHero, alt: "Subscription Boxes - Lifestyle Shot" },
     ];
 
     return (
@@ -141,7 +137,7 @@ const SubscriptionBoxesEcommerce = () => {
                                     className="w-full h-full object-cover"
                                 />
                             </div>
-                            <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
+                            {productImages.length > 1 && <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
                                 {productImages.map((image, index) => (
                                     <button
                                         key={index}
@@ -158,7 +154,7 @@ const SubscriptionBoxesEcommerce = () => {
                                         />
                                     </button>
                                 ))}
-                            </div>
+                            </div>}
                         </div>
 
                         <div className="lg:col-span-5 lg:sticky lg:top-24">

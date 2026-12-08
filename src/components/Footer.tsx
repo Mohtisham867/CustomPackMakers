@@ -20,7 +20,7 @@ export const Footer = () => {
               <img src={logo} alt="CustomPackMakers" className="h-16 w-auto object-contain transition-transform " loading="lazy" />
             </a>
             <p className="text-muted-foreground text-sm leading-relaxed">
-              CustomPackMakers provides premium packaging solutions to elevate your brand. We combine innovative designs with high-quality materials for every box. Your vision, our packaging, delivering excellence across every shipment.
+              CustomPackMakers makes printed boxes for retail, shipping, and gifts. Choose the size, material, and finish that suit your product.
             </p>
             <div className="flex gap-3 pt-2">
               <a href="#" className="bg-white border border-border hover:border-primary hover:text-primary p-2 rounded-lg transition-all duration-300 shadow-sm hover:shadow-md">
@@ -86,7 +86,7 @@ export const Footer = () => {
                 <div className="bg-primary/10 p-2 rounded-full shrink-0">
                   <Mail className="h-4 w-4 text-primary" />
                 </div>
-                <a href="mailto:sales@custompackmakers.com" className="text-muted-foreground hover:text-primary transition-colors py-1">
+                <a href="mailto:sales@custompackmakers.com" className="min-w-0 break-words text-muted-foreground hover:text-primary transition-colors py-1">
                   sales@custompackmakers.com
                 </a>
               </li>
@@ -110,7 +110,7 @@ export const Footer = () => {
           </p>
 
           {/* Payment Methods - Center */}
-          <div className="flex items-center justify-center gap-3 justify-self-center">
+          <div className="flex flex-wrap items-center justify-center gap-3 justify-self-center">
             <div className="bg-white border text-blue-800 border-gray-200 rounded px-2 h-6 flex items-center justify-center" aria-label="Visa">
               <span className="font-bold italic text-xs">VISA</span>
             </div>

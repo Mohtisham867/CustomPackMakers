@@ -39,10 +39,6 @@ const HairExtensionBoxes = () => {
 
     const productImages = [
         { src: mainHairExtension, alt: "Custom Hair Extension Box - Luxury Front" },
-        { src: mainHairExtension, alt: "Custom Hair Extension Box - Open Tray" },
-        { src: mainHairExtension, alt: "Custom Hair Extension Box - Window View" },
-        { src: mainHairExtension, alt: "Custom Hair Extension Box - Detail Finish" },
-        { src: mainHairExtension, alt: "Custom Hair Extension Box - Shelf Setup" },
     ];
 
 
@@ -162,8 +158,7 @@ const HairExtensionBoxes = () => {
                                 />
                             </div>
 
-                            {/* Thumbnail Row — 5 images, aligned to main image width */}
-                            <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
+                            {productImages.length > 1 && <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
                                 {productImages.map((image, index) => (
                                     <button
                                         key={index}
@@ -180,7 +175,7 @@ const HairExtensionBoxes = () => {
                                         />
                                     </button>
                                 ))}
-                            </div>
+                            </div>}
                         </div>
 
                         {/* RIGHT SIDE: Sticky Quote Form - Compact & Styled */}

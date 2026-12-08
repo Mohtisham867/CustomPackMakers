@@ -41,7 +41,6 @@ import coffeeCupsWithLids1 from "@/assets/industry/tea-coffee-cups/coffee-cups-w
 import coffeeCupsWithLids2 from "@/assets/industry/tea-coffee-cups/coffee-cups-with-lids/img-2.webp";
 import coffeeCupsWithLids3 from "@/assets/industry/tea-coffee-cups/coffee-cups-with-lids/img-3.webp";
 import coffeeCupsWithLids4 from "@/assets/industry/tea-coffee-cups/coffee-cups-with-lids/img-4.webp";
-import coffeeCupsWithLids5 from "@/assets/industry/tea-coffee-cups/coffee-cups-with-lids/img-5.webp";
 import coffeeCupsWithLids6 from "@/assets/industry/tea-coffee-cups/coffee-cups-with-lids/img-whychoose.webp";
 import coffeeCupsWithLids7 from "@/assets/industry/tea-coffee-cups/coffee-cups-with-lids/img-different.webp";
 import FAQimage from "@/assets/FAQ-image.webp";
@@ -98,7 +97,6 @@ const CoffeeCupsWithLids = () => {
         { src: coffeeCupsWithLids2, alt: "Coffee Cups with Lids - Side Angle" },
         { src: coffeeCupsWithLids3, alt: "Coffee Cups with Lids - Lid Detail View" },
         { src: coffeeCupsWithLids4, alt: "Coffee Cups with Lids - Open View" },
-        { src: coffeeCupsWithLids5, alt: "Coffee Cups with Lids - Lifestyle Shot" },
     ];
 
     return (

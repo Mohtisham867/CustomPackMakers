@@ -23,9 +23,6 @@ const PaperTags = () => {
     const overviewTitle = "Paper Tags Engineered for Retail, Labeling, and Brand Identity";
     const productImages = [
         { src: productHero, alt: "Paper Tags - Main View" },
-        { src: productHero, alt: "Paper Tags - Detail" },
-        { src: productHero, alt: "Paper Tags - Retail" },
-        { src: productHero, alt: "Paper Tags - Printed" },
         { src: hangTagsHero, alt: "Paper Tags - Lifestyle" },
     ];
     const faqs = [

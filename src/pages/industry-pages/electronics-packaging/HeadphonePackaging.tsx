@@ -37,10 +37,6 @@ const HeadphonePackaging = () => {
 
     const productImages = [
         { src: headphoneBoxes, alt: "Headphone Packaging - Main View" },
-        { src: headphoneBoxes, alt: "Headphone Packaging - Side Angle" },
-        { src: headphoneBoxes, alt: "Headphone Packaging - Open Box View" },
-        { src: headphoneBoxes, alt: "Headphone Packaging - Detail Shot" },
-        { src: headphoneBoxes, alt: "Headphone Packaging - Lifestyle Shot" },
     ];
 
     return (
@@ -155,8 +151,7 @@ const HeadphonePackaging = () => {
                                 />
                             </div>
 
-                            {/* Thumbnail Row — 5 images, EXACLY 94px * 94px */}
-                            <div className="w-full max-w-lg mx-auto flex justify-center gap-2">
+                            {productImages.length > 1 && <div className="w-full max-w-lg mx-auto flex justify-center gap-2">
                                 {productImages.map((image, index) => (
                                     <button
                                         key={index}
@@ -174,7 +169,7 @@ const HeadphonePackaging = () => {
                                         />
                                     </button>
                                 ))}
-                            </div>
+                            </div>}
                         </div>
 
                         {/* RIGHT SIDE: Sticky Quote Form */}

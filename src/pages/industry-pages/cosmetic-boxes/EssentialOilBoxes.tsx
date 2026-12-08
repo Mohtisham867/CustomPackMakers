@@ -39,10 +39,6 @@ const EssentialOilBoxes = () => {
 
     const productImages = [
         { src: mainEssentialOil, alt: "Essential Oil Box - Therapeutic Design" },
-        { src: mainEssentialOil, alt: "Essential Oil Box - Secure Cradle View" },
-        { src: mainEssentialOil, alt: "Essential Oil Box - Matte Finish" },
-        { src: mainEssentialOil, alt: "Essential Oil Box - Foil Accents" },
-        { src: mainEssentialOil, alt: "Essential Oil Box - Bulk Wholesale Set" },
     ];
 
 
@@ -162,8 +158,7 @@ const EssentialOilBoxes = () => {
                                 />
                             </div>
 
-                            {/* Thumbnail Row — 5 images, aligned to main image width */}
-                            <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
+                            {productImages.length > 1 && <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
                                 {productImages.map((image, index) => (
                                     <button
                                         key={index}
@@ -180,7 +175,7 @@ const EssentialOilBoxes = () => {
                                         />
                                     </button>
                                 ))}
-                            </div>
+                            </div>}
                         </div>
 
                         {/* RIGHT SIDE: Sticky Quote Form - Compact & Styled */}

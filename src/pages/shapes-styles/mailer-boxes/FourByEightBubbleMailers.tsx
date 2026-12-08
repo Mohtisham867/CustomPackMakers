@@ -37,10 +37,6 @@ const FourByEightBubbleMailers = () => {
 
     const productImages = [
         { src: heroImg, alt: "4x8 Bubble Mailers - Main View" },
-        { src: heroImg, alt: "4x8 Bubble Mailers - Side Angle" },
-        { src: heroImg, alt: "4x8 Bubble Mailers - Open Box View" },
-        { src: heroImg, alt: "4x8 Bubble Mailers - Detail Shot" },
-        { src: heroImg, alt: "4x8 Bubble Mailers - Lifestyle Shot" },
     ];
 
     return (
@@ -149,7 +145,7 @@ const FourByEightBubbleMailers = () => {
                                 />
                             </div>
 
-                            <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
+                            {productImages.length > 1 && <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
                                 {productImages.map((image, index) => (
                                     <button
                                         key={index}
@@ -166,7 +162,7 @@ const FourByEightBubbleMailers = () => {
                                         />
                                     </button>
                                 ))}
-                            </div>
+                            </div>}
                         </div>
 
                         <div className="lg:col-span-5 lg:sticky lg:top-24">

@@ -75,9 +75,6 @@ const GlassPerfumeBottle = () => {
     const productImages = [
         { src: glassPerfumeBottle, alt: "Glass Perfume Bottle - Premium" },
         { src: heroImage, alt: "Glass Perfume Bottle - Hero" },
-        { src: glassRollOnBottle, alt: "Glass Perfume Bottle - Alternative 1" },
-        { src: dropperBottles, alt: "Glass Perfume Bottle - Alternative 2" },
-        { src: glassPerfumeBottle, alt: "Glass Perfume Bottle - Main" },
     ];
 
     useEffect(() => {

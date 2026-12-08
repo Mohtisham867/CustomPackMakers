@@ -38,10 +38,6 @@ const KraftShippingLabels = () => {
 
     const productImages = [
         { src: kraftLabelHero, alt: "Kraft Shipping Labels - Logistics Essential" },
-        { src: kraftLabelHero, alt: "Kraft Shipping Labels - Roll Detail" },
-        { src: kraftLabelHero, alt: "Kraft Shipping Labels - Sheet View" },
-        { src: kraftLabelHero, alt: "Kraft Shipping Labels - Adhesive Detail" },
-        { src: kraftLabelHero, alt: "Kraft Shipping Labels - Applied View" },
     ];
 
     return (
@@ -158,7 +154,7 @@ const KraftShippingLabels = () => {
                                     className="w-full h-full object-cover"
                                 />
                             </div>
-                            <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
+                            {productImages.length > 1 && <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
                                 {productImages.map((image, index) => (
                                     <button
                                         key={index}
@@ -175,7 +171,7 @@ const KraftShippingLabels = () => {
                                         />
                                     </button>
                                 ))}
-                            </div>
+                            </div>}
                         </div>
 
                         {/* RIGHT SIDE: Sticky Quote Form */}

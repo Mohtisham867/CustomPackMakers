@@ -75,9 +75,6 @@ const GlassRollOnBottle = () => {
     const productImages = [
         { src: glassRollOnBottle, alt: "Glass Roll On Bottle - Premium" },
         { src: heroImage, alt: "Glass Roll On Bottle - Hero" },
-        { src: dropperBottles, alt: "Glass Roll On Bottle - Alternative 1" },
-        { src: glassSerumBottle, alt: "Glass Roll On Bottle - Alternative 2" },
-        { src: glassRollOnBottle, alt: "Glass Roll On Bottle - Main" },
     ];
 
     useEffect(() => {

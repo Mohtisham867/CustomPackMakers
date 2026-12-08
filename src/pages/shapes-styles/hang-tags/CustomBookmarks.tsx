@@ -23,9 +23,6 @@ const CustomBookmarks = () => {
     const overviewTitle = "Custom Bookmarks That Keep Your Brand in Readers' Hands Every Day";
     const productImages = [
         { src: productHero, alt: "Custom Bookmarks - Main View" },
-        { src: productHero, alt: "Custom Bookmarks - Detail" },
-        { src: productHero, alt: "Custom Bookmarks - Premium" },
-        { src: productHero, alt: "Custom Bookmarks - Printed" },
         { src: hangTagsHero, alt: "Custom Bookmarks - Lifestyle" },
     ];
     const faqs = [

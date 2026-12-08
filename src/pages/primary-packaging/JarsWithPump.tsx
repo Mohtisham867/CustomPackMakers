@@ -75,9 +75,6 @@ const JarsWithPump = () => {
     const productImages = [
         { src: jarsWithPump, alt: "Jars with Pump - Premium" },
         { src: heroImage, alt: "Jars with Pump - Hero" },
-        { src: moisturizerJar, alt: "Jars with Pump - Alternative 1" },
-        { src: plasticLotionBottle, alt: "Jars with Pump - Alternative 2" },
-        { src: jarsWithPump, alt: "Jars with Pump - Main" },
     ];
 
     useEffect(() => {

@@ -39,10 +39,6 @@ const HairSprayBoxes = () => {
 
     const productImages = [
         { src: mainHairSpray, alt: "Custom Hair Spray Box - Durable Design" },
-        { src: mainHairSpray, alt: "Custom Hair Spray Box - Retail Layout" },
-        { src: mainHairSpray, alt: "Custom Hair Spray Box - Close-up Finish" },
-        { src: mainHairSpray, alt: "Custom Hair Spray Box - Open Display" },
-        { src: mainHairSpray, alt: "Custom Hair Spray Box - Multiple Sizes" },
     ];
 
 
@@ -162,8 +158,7 @@ const HairSprayBoxes = () => {
                                 />
                             </div>
 
-                            {/* Thumbnail Row — 5 images, aligned to main image width */}
-                            <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
+                            {productImages.length > 1 && <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
                                 {productImages.map((image, index) => (
                                     <button
                                         key={index}
@@ -180,7 +175,7 @@ const HairSprayBoxes = () => {
                                         />
                                     </button>
                                 ))}
-                            </div>
+                            </div>}
                         </div>
 
                         {/* RIGHT SIDE: Sticky Quote Form - Compact & Styled */}

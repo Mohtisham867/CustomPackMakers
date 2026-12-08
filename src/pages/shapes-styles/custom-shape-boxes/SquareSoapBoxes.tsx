@@ -30,7 +30,6 @@ import { Plus, Minus } from "lucide-react";
 
 import heroImg from "@/assets/shape-style/custom-shape-boxes/square-soap-boxes.webp";
 import FAQimage from "@/assets/FAQ-image.webp";
-import placeholderImage from "@/assets/shape-style/custom-shape-boxes/placeholder.webp";
 
 // We extract 'overviewTitle' to ensure no white screen crash.
 const overviewTitle = "Elevate Your Soap Brand with Precision Square Packaging";
@@ -40,10 +39,6 @@ const SquareSoapBoxes = () => {
 
     const productImages = [
         { src: heroImg, alt: "Square Soap Boxes - Main View" },
-        { src: placeholderImage, alt: "Square Soap Boxes - Side Angle" },
-        { src: placeholderImage, alt: "Square Soap Boxes - Open Box View" },
-        { src: placeholderImage, alt: "Square Soap Boxes - Detail Shot" },
-        { src: placeholderImage, alt: "Square Soap Boxes - Lifestyle Shot" },
     ];
 
     return (
@@ -153,7 +148,7 @@ const SquareSoapBoxes = () => {
                                     className="w-full h-full object-cover"
                                 />
                             </div>
-                            <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
+                            {productImages.length > 1 && <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
                                 {productImages.map((image, index) => (
                                     <button
                                         key={index}
@@ -167,7 +162,7 @@ const SquareSoapBoxes = () => {
                                         />
                                     </button>
                                 ))}
-                            </div>
+                            </div>}
                         </div>
 
                         <div className="lg:col-span-5 lg:sticky lg:top-24">

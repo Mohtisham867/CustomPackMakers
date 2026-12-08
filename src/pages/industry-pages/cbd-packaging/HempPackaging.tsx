@@ -35,10 +35,6 @@ const HempPackaging = () => {
 
     const productImages = [
         { src: hempPackagingHero, alt: "Hemp Packaging - Main View" },
-        { src: hempPackagingHero, alt: "Hemp Packaging - Angle View" },
-        { src: hempPackagingHero, alt: "Hemp Packaging - Detail View" },
-        { src: hempPackagingHero, alt: "Hemp Packaging - Open View" },
-        { src: hempPackagingHero, alt: "Hemp Packaging - Bottom View" },
     ];
 
     return (
@@ -146,7 +142,7 @@ const HempPackaging = () => {
                                     className="w-full h-full object-cover"
                                 />
                             </div>
-                            <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
+                            {productImages.length > 1 && <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
                                 {productImages.map((image, index) => (
                                     <button
                                         key={index}
@@ -163,7 +159,7 @@ const HempPackaging = () => {
                                         />
                                     </button>
                                 ))}
-                            </div>
+                            </div>}
                         </div>
 
                         <div className="lg:col-span-5 lg:sticky lg:top-24">

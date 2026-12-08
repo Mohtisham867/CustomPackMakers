@@ -37,9 +37,6 @@ const CandyBoxesWithWindow = () => {
 
     const productImages = [
         { src: productImg, alt: "Candy Boxes With Window - Main View" },
-        { src: productImg, alt: "Candy Boxes With Window - High Angle" },
-        { src: productImg, alt: "Candy Boxes With Window - Packaging Detail" },
-        { src: productImg, alt: "Candy Boxes With Window - Presentation" },
         { src: customHeroImage, alt: "Candy Boxes With Window - Lifestyle" },
     ];
 

@@ -38,10 +38,6 @@ const KraftBubbleMailers = () => {
 
     const productImages = [
         { src: heroImg, alt: "Kraft Bubble Mailers - Main View" },
-        { src: heroImg, alt: "Kraft Bubble Mailers - Protective Padding" },
-        { src: heroImg, alt: "Kraft Bubble Mailers - Self-Seal Strip" },
-        { src: heroImg, alt: "Kraft Bubble Mailers - Stacked View" },
-        { src: heroImg, alt: "Kraft Bubble Mailers - Branding Display" },
     ];
 
     return (
@@ -149,7 +145,7 @@ const KraftBubbleMailers = () => {
                                     className="w-full h-full object-cover"
                                 />
                             </div>
-                            <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
+                            {productImages.length > 1 && <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
                                 {productImages.map((image, index) => (
                                     <button
                                         key={index}
@@ -166,7 +162,7 @@ const KraftBubbleMailers = () => {
                                         />
                                     </button>
                                 ))}
-                            </div>
+                            </div>}
                         </div>
 
                         <div className="lg:col-span-5 lg:sticky lg:top-24">

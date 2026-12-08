@@ -23,9 +23,6 @@ const ShippingTags = () => {
     const overviewTitle = "Shipping Tags Built for the Rigors of Transit and Logistics Operations";
     const productImages = [
         { src: productHero, alt: "Shipping Tags - Main View" },
-        { src: productHero, alt: "Shipping Tags - Detail" },
-        { src: productHero, alt: "Shipping Tags - Heavy Duty" },
-        { src: productHero, alt: "Shipping Tags - Printed" },
         { src: hangTagsHero, alt: "Shipping Tags - Lifestyle" },
     ];
     const faqs = [

@@ -27,18 +27,14 @@ import {
 } from "@/components/ui/accordion";
 import { Plus, Minus } from "lucide-react";
 
-import fallbackImage from "@/assets/shape-style/custom-paper-bags/custom-paper-food-bags.webp";
+import productImage from "@/assets/shape-style/custom-paper-bags/custom-brown-paper-bags.webp";
 import FAQimage from "@/assets/FAQ-image.webp";
 
 const CustomBrownPaperBags = () => {
     const [selectedImage, setSelectedImage] = useState(0);
 
     const productImages = [
-        { src: fallbackImage, alt: "Custom Brown Paper Bags - Main View" },
-        { src: fallbackImage, alt: "Custom Brown Paper Bags - Angle View" },
-        { src: fallbackImage, alt: "Custom Brown Paper Bags - Detail View" },
-        { src: fallbackImage, alt: "Custom Brown Paper Bags - Open View" },
-        { src: fallbackImage, alt: "Custom Brown Paper Bags - Bottom View" },
+        { src: productImage, alt: "Custom Brown Paper Bags - Main View" },
     ];
 
     return (
@@ -106,7 +102,7 @@ const CustomBrownPaperBags = () => {
                         <div className="lg:col-span-5 relative w-full h-[300px] md:h-[400px] overflow-hidden rounded-xl shadow-2xl bg-muted group">
                             <div className="absolute inset-0 bg-gradient-to-br from-gray-100 to-gray-200">
                                 <img
-                                    src={fallbackImage}
+                                    src={productImage}
                                     alt="Custom Brown Paper Bags Hero"
                                     className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                                 />
@@ -139,12 +135,12 @@ const CustomBrownPaperBags = () => {
                         <div className="lg:col-span-7 space-y-6">
                             <div className="relative w-full max-w-lg mx-auto overflow-hidden rounded-lg shadow-sm border border-border bg-white" style={{ aspectRatio: '4/3' }}>
                                 <img
-                                    src={productImages[selectedImage]?.src || fallbackImage}
+                                    src={productImages[selectedImage]?.src || productImage}
                                     alt={productImages[selectedImage]?.alt || "Custom Brown Paper Bags"}
                                     className="w-full h-full object-cover"
                                 />
                             </div>
-                            <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
+                            {productImages.length > 1 && <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
                                 {productImages.map((image, index) => (
                                     <button
                                         key={index}
@@ -161,7 +157,7 @@ const CustomBrownPaperBags = () => {
                                         />
                                     </button>
                                 ))}
-                            </div>
+                            </div>}
                         </div>
 
                         <div className="lg:col-span-5 lg:sticky lg:top-24">
@@ -329,7 +325,7 @@ const CustomBrownPaperBags = () => {
                         <div className="relative flex items-center justify-center py-8">
                             <div className="relative w-full max-w-[480px] rounded-3xl overflow-hidden shadow-2xl" style={{ aspectRatio: '1/1' }}>
                                 <img
-                                    src={fallbackImage}
+                                    src={productImage}
                                     alt="Custom Brown Paper Bags Packaging"
                                     className="w-full h-full object-cover"
                                 />
@@ -363,7 +359,7 @@ const CustomBrownPaperBags = () => {
                         <div className="relative group">
                             <div className="relative aspect-[4/3] w-full overflow-hidden rounded-[2.5rem] border border-primary/20 shadow-2xl transform transition-transform duration-700 hover:scale-[1.02]">
                                 <img
-                                    src={fallbackImage}
+                                    src={productImage}
                                     alt="Differentiate Your Brand"
                                     className="w-full h-full object-cover"
                                 />

@@ -35,10 +35,6 @@ const TinctureBoxes = () => {
 
     const productImages = [
         { src: tinctureBoxes, alt: "CBD Tincture Boxes - Main View" },
-        { src: tinctureBoxes, alt: "CBD Tincture Boxes - Angle View" },
-        { src: tinctureBoxes, alt: "CBD Tincture Boxes - Detail View" },
-        { src: tinctureBoxes, alt: "CBD Tincture Boxes - Open View" },
-        { src: tinctureBoxes, alt: "CBD Tincture Boxes - Bottom View" },
     ];
 
     return (
@@ -146,7 +142,7 @@ const TinctureBoxes = () => {
                                     className="w-full h-full object-cover"
                                 />
                             </div>
-                            <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
+                            {productImages.length > 1 && <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
                                 {productImages.map((image, index) => (
                                     <button
                                         key={index}
@@ -163,7 +159,7 @@ const TinctureBoxes = () => {
                                         />
                                     </button>
                                 ))}
-                            </div>
+                            </div>}
                         </div>
 
                         <div className="lg:col-span-5 lg:sticky lg:top-24">

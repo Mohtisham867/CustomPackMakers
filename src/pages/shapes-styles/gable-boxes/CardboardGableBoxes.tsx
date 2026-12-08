@@ -39,10 +39,6 @@ const CardboardGableBoxes = () => {
     const productTitle = "Cardboard Gable Boxes";
     const productImages = [
         { src: productHero, alt: "Cardboard Gable Boxes - Main View" },
-        { src: productHero, alt: "Cardboard Gable Boxes - High Strength" },
-        { src: productHero, alt: "Cardboard Gable Boxes - Open View" },
-        { src: productHero, alt: "Cardboard Gable Boxes - Detail View" },
-        { src: productHero, alt: "Cardboard Gable Boxes - Group View" },
     ];
 
     const overviewTitle = "Heavy-Duty Cardboard Gable Boxes for Maximum Shipping Protection";
@@ -158,7 +154,7 @@ const CardboardGableBoxes = () => {
                                 />
                             </div>
 
-                            <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
+                            {productImages.length > 1 && <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
                                 {productImages.map((image, index) => (
                                     <button
                                         key={index}
@@ -175,7 +171,7 @@ const CardboardGableBoxes = () => {
                                         />
                                     </button>
                                 ))}
-                            </div>
+                            </div>}
                         </div>
 
                         {/* RIGHT SIDE: Sticky Quote Form */}

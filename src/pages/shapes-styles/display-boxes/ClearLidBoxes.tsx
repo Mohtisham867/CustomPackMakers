@@ -30,7 +30,6 @@ const ClearLidBoxes = () => {
         { src: displayImg, alt: "Retail Gifting Display - Boutique Setup" },
         { src: productImg, alt: "Custom Clear Packaging - Detail View" },
         { src: watchImg, alt: "Luxury Watch in Clear Lid Box Integration" },
-        { src: heroImg, alt: "Transparent Lid Gift Box - Side View" },
     ];
 
     const faqs = [

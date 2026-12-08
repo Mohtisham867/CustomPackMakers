@@ -31,10 +31,6 @@ import { Plus, Minus } from "lucide-react";
 
 // Product images
 import creditCardBoxes from "@/assets/material/rigid-boxes/credit-card-boxes-v2.webp";
-import placeholder1 from "@/assets/material/rigid-boxes/rigid-setup-boxes-v2.webp";
-import placeholder2 from "@/assets/material/rigid-boxes/flip-top-boxes-v2.webp";
-import placeholder3 from "@/assets/material/rigid-boxes/rigid-gift-boxes-v2.webp";
-import placeholder4 from "@/assets/material/rigid-boxes/wallet-boxes-v2.webp";
 
 // FAQ image
 import FAQimage from "@/assets/FAQ-image.webp";
@@ -44,10 +40,6 @@ const CreditCardBoxesMaterial = () => {
 
     const productImages = [
         { src: creditCardBoxes, alt: "Custom Credit Card Boxes - Main View" },
-        { src: placeholder1, alt: "Custom Credit Card Boxes - Angle" },
-        { src: placeholder2, alt: "Custom Credit Card Boxes - Detail" },
-        { src: placeholder3, alt: "Custom Credit Card Boxes - Close up" },
-        { src: placeholder4, alt: "Custom Credit Card Boxes - Lifestyle" },
     ];
 
     return (
@@ -168,8 +160,7 @@ const CreditCardBoxesMaterial = () => {
                                 />
                             </div>
 
-                            {/* Thumbnail Row — 5 images, aligned to main image width */}
-                            <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
+                            {productImages.length > 1 && <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
                                 {productImages.map((image, index) => (
                                     <button
                                         key={index}
@@ -186,7 +177,7 @@ const CreditCardBoxesMaterial = () => {
                                         />
                                     </button>
                                 ))}
-                            </div>
+                            </div>}
                         </div>
 
                         {/* RIGHT SIDE: Sticky Quote Form - Compact & Styled */}

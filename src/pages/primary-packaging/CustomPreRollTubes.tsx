@@ -75,9 +75,6 @@ const CustomPreRollTubes = () => {
     const productImages = [
         { src: customPreRollTubes, alt: "Custom Pre Roll Tubes - Premium" },
         { src: heroImage, alt: "Custom Pre Roll Tubes - Hero" },
-        { src: paperTubes, alt: "Custom Pre Roll Tubes - Alternative 1" },
-        { src: plasticCapsuleBottle, alt: "Custom Pre Roll Tubes - Alternative 2" },
-        { src: customPreRollTubes, alt: "Custom Pre Roll Tubes - Main" },
     ];
 
     useEffect(() => {

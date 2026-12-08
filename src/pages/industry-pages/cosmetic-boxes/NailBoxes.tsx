@@ -39,10 +39,6 @@ const NailBoxes = () => {
 
     const productImages = [
         { src: mainNailBoxes, alt: "Custom Nail Box - Elegant Set Display" },
-        { src: mainNailBoxes, alt: "Custom Nail Box - Window View" },
-        { src: mainNailBoxes, alt: "Custom Nail Box - Glossy Texture" },
-        { src: mainNailBoxes, alt: "Custom Nail Box - Internal Tray" },
-        { src: mainNailBoxes, alt: "Custom Nail Box - Bulk Retail Collection" },
     ];
 
 
@@ -162,8 +158,7 @@ const NailBoxes = () => {
                                 />
                             </div>
 
-                            {/* Thumbnail Row — 5 images, aligned to main image width */}
-                            <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
+                            {productImages.length > 1 && <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
                                 {productImages.map((image, index) => (
                                     <button
                                         key={index}
@@ -180,7 +175,7 @@ const NailBoxes = () => {
                                         />
                                     </button>
                                 ))}
-                            </div>
+                            </div>}
                         </div>
 
                         {/* RIGHT SIDE: Sticky Quote Form - Compact & Styled */}

@@ -30,7 +30,6 @@ const CosmeticDisplayBoxes = () => {
         { src: displayImg, alt: "Beauty Retail Display - Salon Setup" },
         { src: productImg, alt: "Custom Makeup Packaging - Detail View" },
         { src: makeupImg, alt: "Luxury Lipstick Display Integration" },
-        { src: heroImg, alt: "Cosmetic Stand - Side View" },
     ];
 
     const faqs = [

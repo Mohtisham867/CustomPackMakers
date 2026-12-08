@@ -35,10 +35,6 @@ const CbdVapeBoxes = () => {
 
     const productImages = [
         { src: cbdVapeBoxes, alt: "CBD Vape Boxes - Main View" },
-        { src: cbdVapeBoxes, alt: "CBD Vape Boxes - Angle View" },
-        { src: cbdVapeBoxes, alt: "CBD Vape Boxes - Detail View" },
-        { src: cbdVapeBoxes, alt: "CBD Vape Boxes - Open View" },
-        { src: cbdVapeBoxes, alt: "CBD Vape Boxes - Bottom View" },
     ];
 
     return (
@@ -146,7 +142,7 @@ const CbdVapeBoxes = () => {
                                     className="w-full h-full object-cover"
                                 />
                             </div>
-                            <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
+                            {productImages.length > 1 && <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
                                 {productImages.map((image, index) => (
                                     <button
                                         key={index}
@@ -163,7 +159,7 @@ const CbdVapeBoxes = () => {
                                         />
                                     </button>
                                 ))}
-                            </div>
+                            </div>}
                         </div>
 
                         <div className="lg:col-span-5 lg:sticky lg:top-24">

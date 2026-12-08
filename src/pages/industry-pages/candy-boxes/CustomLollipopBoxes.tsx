@@ -38,9 +38,6 @@ const CustomLollipopBoxes = () => {
 
     const productImages = [
         { src: lollipopBoxes, alt: "Custom Lollipop Boxes - Main View" },
-        { src: lollipopBoxes, alt: "Custom Lollipop Boxes - Display View" },
-        { src: lollipopBoxes, alt: "Custom Lollipop Boxes - Side Angle" },
-        { src: lollipopBoxes, alt: "Custom Lollipop Boxes - Detail Shot" },
         { src: heroImage, alt: "Custom Lollipop Boxes - Lifestyle Shot" },
     ];
 

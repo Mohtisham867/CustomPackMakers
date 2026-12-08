@@ -44,7 +44,6 @@ const LuxurySoapPackaging = () => {
         { src: heroImage, alt: "Luxury Soap Packaging - Side Angle" },
         { src: customImage1, alt: "Luxury Soap Packaging - Open View" },
         { src: customImage2, alt: "Luxury Soap Packaging - Detail Shot" },
-        { src: diffImage, alt: "Luxury Soap Packaging - Lifestyle Shot" },
     ];
 
     return (

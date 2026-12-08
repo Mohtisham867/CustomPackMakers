@@ -62,10 +62,6 @@ const WaterproofLabels = () => {
 
   const productImages = [
     { src: heroImg, alt: "Waterproof Labels - View 1" },
-    { src: heroImg, alt: "Waterproof Labels - View 2" },
-    { src: heroImg, alt: "Waterproof Labels - View 3" },
-    { src: heroImg, alt: "Waterproof Labels - View 4" },
-    { src: heroImg, alt: "Waterproof Labels - View 5" },
   ];
 
   return (
@@ -198,7 +194,7 @@ const WaterproofLabels = () => {
                 />
               </div>
 
-              <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
+              {productImages.length > 1 && <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
                 {productImages.map((image, index) => (
                   <button
                     key={index}
@@ -216,7 +212,7 @@ const WaterproofLabels = () => {
                     />
                   </button>
                 ))}
-              </div>
+              </div>}
             </div>
 
             {/* Quote card */}

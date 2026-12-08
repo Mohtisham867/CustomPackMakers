@@ -39,10 +39,6 @@ const HairColorBoxes = () => {
 
     const productImages = [
         { src: mainHairColor, alt: "Custom Hair Color Box - Vibrant Shade" },
-        { src: mainHairColor, alt: "Custom Hair Color Box - Retail Display" },
-        { src: mainHairColor, alt: "Custom Hair Color Box - Internal View" },
-        { src: mainHairColor, alt: "Custom Hair Color Box - Matte Finish" },
-        { src: mainHairColor, alt: "Custom Hair Color Box - Premium Quality" },
     ];
 
 
@@ -162,8 +158,7 @@ const HairColorBoxes = () => {
                                 />
                             </div>
 
-                            {/* Thumbnail Row — 5 images, aligned to main image width */}
-                            <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
+                            {productImages.length > 1 && <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
                                 {productImages.map((image, index) => (
                                     <button
                                         key={index}
@@ -180,7 +175,7 @@ const HairColorBoxes = () => {
                                         />
                                     </button>
                                 ))}
-                            </div>
+                            </div>}
                         </div>
 
                         {/* RIGHT SIDE: Sticky Quote Form - Compact & Styled */}

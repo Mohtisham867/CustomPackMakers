@@ -39,10 +39,6 @@ const GableGiftBoxes = () => {
     const productTitle = "Gable Gift Boxes";
     const productImages = [
         { src: productHero, alt: "Gable Gift Boxes - Main View" },
-        { src: productHero, alt: "Gable Gift Boxes - Luxury Presentation" },
-        { src: productHero, alt: "Gable Gift Boxes - Open View" },
-        { src: productHero, alt: "Gable Gift Boxes - Detail" },
-        { src: productHero, alt: "Gable Gift Boxes - Group" },
     ];
 
     const overviewTitle = "Premium Gable Gift Boxes Built for Exceptional Presentations";
@@ -158,7 +154,7 @@ const GableGiftBoxes = () => {
                                 />
                             </div>
 
-                            <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
+                            {productImages.length > 1 && <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
                                 {productImages.map((image, index) => (
                                     <button
                                         key={index}
@@ -175,7 +171,7 @@ const GableGiftBoxes = () => {
                                         />
                                     </button>
                                 ))}
-                            </div>
+                            </div>}
                         </div>
 
                         {/* RIGHT SIDE: Sticky Quote Form */}

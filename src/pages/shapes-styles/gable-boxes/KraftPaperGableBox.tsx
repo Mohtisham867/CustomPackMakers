@@ -39,10 +39,6 @@ const KraftPaperGableBox = () => {
     const productTitle = "Kraft Paper Gable Box";
     const productImages = [
         { src: productHero, alt: "Kraft Paper Gable Box - Main View" },
-        { src: productHero, alt: "Kraft Paper Gable Box - Natural Look" },
-        { src: productHero, alt: "Kraft Paper Gable Box - Open View" },
-        { src: productHero, alt: "Kraft Paper Gable Box - Detail View" },
-        { src: productHero, alt: "Kraft Paper Gable Box - Group View" },
     ];
 
     const overviewTitle = "Eco-Friendly Kraft Paper Gable Boxes for Sustainable Branding";
@@ -158,7 +154,7 @@ const KraftPaperGableBox = () => {
                                 />
                             </div>
 
-                            <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
+                            {productImages.length > 1 && <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
                                 {productImages.map((image, index) => (
                                     <button
                                         key={index}
@@ -175,7 +171,7 @@ const KraftPaperGableBox = () => {
                                         />
                                     </button>
                                 ))}
-                            </div>
+                            </div>}
                         </div>
 
                         {/* RIGHT SIDE: Sticky Quote Form */}

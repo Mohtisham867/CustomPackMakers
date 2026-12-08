@@ -36,10 +36,6 @@ const ChildResistantCigaretteBoxes = () => {
 
     const productImages = [
         { src: cigaretteBoxesHero, alt: "Child Resistant Cigarette Boxes - Main View" },
-        { src: cigaretteBoxesHero, alt: "Child Resistant Cigarette Boxes - Side Angle" },
-        { src: cigaretteBoxesHero, alt: "Child Resistant Cigarette Boxes - Open Box View" },
-        { src: cigaretteBoxesHero, alt: "Child Resistant Cigarette Boxes - Detail Shot" },
-        { src: cigaretteBoxesHero, alt: "Child Resistant Cigarette Boxes - Lifestyle Shot" },
     ];
 
     return (
@@ -146,7 +142,7 @@ const ChildResistantCigaretteBoxes = () => {
                                     className="w-full h-full object-cover"
                                 />
                             </div>
-                            <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
+                            {productImages.length > 1 && <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
                                 {productImages.map((image, index) => (
                                     <button
                                         key={index}
@@ -163,7 +159,7 @@ const ChildResistantCigaretteBoxes = () => {
                                         />
                                     </button>
                                 ))}
-                            </div>
+                            </div>}
                         </div>
 
                         <div className="lg:col-span-5 lg:sticky lg:top-24">

@@ -30,7 +30,6 @@ import { Plus, Minus } from "lucide-react";
 
 import heroImg from "@/assets/shape-style/custom-shape-boxes/hexagon-boxes.webp";
 import FAQimage from "@/assets/FAQ-image.webp";
-import placeholderImage from "@/assets/shape-style/custom-shape-boxes/placeholder.webp";
 
 // We extract 'overviewTitle' to ensure no white screen crash.
 const overviewTitle = "Geometric Sophistication: The Power of Hexagon Packaging";
@@ -40,10 +39,6 @@ const HexagonBoxes = () => {
 
     const productImages = [
         { src: heroImg, alt: "Hexagon Boxes - Main View" },
-        { src: placeholderImage, alt: "Hexagon Boxes - Side Angle" },
-        { src: placeholderImage, alt: "Hexagon Boxes - Open Box View" },
-        { src: placeholderImage, alt: "Hexagon Boxes - Detail Shot" },
-        { src: placeholderImage, alt: "Hexagon Boxes - Lifestyle Shot" },
     ];
 
     return (
@@ -153,7 +148,7 @@ const HexagonBoxes = () => {
                                     className="w-full h-full object-cover"
                                 />
                             </div>
-                            <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
+                            {productImages.length > 1 && <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
                                 {productImages.map((image, index) => (
                                     <button
                                         key={index}
@@ -167,7 +162,7 @@ const HexagonBoxes = () => {
                                         />
                                     </button>
                                 ))}
-                            </div>
+                            </div>}
                         </div>
 
                         <div className="lg:col-span-5 lg:sticky lg:top-24">

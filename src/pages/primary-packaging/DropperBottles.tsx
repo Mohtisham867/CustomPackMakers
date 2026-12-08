@@ -75,9 +75,6 @@ const DropperBottles = () => {
     const productImages = [
         { src: dropperBottles, alt: "Dropper Bottles - Premium" },
         { src: heroImage, alt: "Dropper Bottles - Hero" },
-        { src: glassSerumBottle, alt: "Dropper Bottles - Alternative 1" },
-        { src: glassRollOnBottle, alt: "Dropper Bottles - Alternative 2" },
-        { src: dropperBottles, alt: "Dropper Bottles - Main" },
     ];
 
     useEffect(() => {

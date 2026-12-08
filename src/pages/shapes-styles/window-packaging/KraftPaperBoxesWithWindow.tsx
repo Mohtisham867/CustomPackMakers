@@ -37,9 +37,6 @@ const KraftPaperBoxesWithWindow = () => {
 
     const productImages = [
         { src: productImg, alt: "Kraft Paper Boxes With Window - Main View" },
-        { src: productImg, alt: "Kraft Paper Boxes With Window - High Angle" },
-        { src: productImg, alt: "Kraft Paper Boxes With Window - Packaging Detail" },
-        { src: productImg, alt: "Kraft Paper Boxes With Window - Presentation" },
         { src: customHeroImage, alt: "Kraft Paper Boxes With Window - Lifestyle" },
     ];
 

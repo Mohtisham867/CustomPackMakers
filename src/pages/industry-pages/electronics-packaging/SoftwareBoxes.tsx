@@ -37,10 +37,6 @@ const SoftwareBoxes = () => {
 
     const productImages = [
         { src: softwareBoxes, alt: "Software Boxes - Main View" },
-        { src: softwareBoxes, alt: "Software Boxes - Side Angle" },
-        { src: softwareBoxes, alt: "Software Boxes - Open Box View" },
-        { src: softwareBoxes, alt: "Software Boxes - Detail Shot" },
-        { src: softwareBoxes, alt: "Software Boxes - Lifestyle Shot" },
     ];
 
     return (
@@ -155,8 +151,7 @@ const SoftwareBoxes = () => {
                                 />
                             </div>
 
-                            {/* Thumbnail Row — 5 images, EXACLY 94px * 94px */}
-                            <div className="w-full max-w-lg mx-auto flex justify-center gap-2">
+                            {productImages.length > 1 && <div className="w-full max-w-lg mx-auto flex justify-center gap-2">
                                 {productImages.map((image, index) => (
                                     <button
                                         key={index}
@@ -174,7 +169,7 @@ const SoftwareBoxes = () => {
                                         />
                                     </button>
                                 ))}
-                            </div>
+                            </div>}
                         </div>
 
                         {/* RIGHT SIDE: Sticky Quote Form */}

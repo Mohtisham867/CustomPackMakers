@@ -30,7 +30,6 @@ const HealthCounterDisplayBoxes = () => {
         { src: displayImg, alt: "Healthcare Retail Display - Pharmacy Setup" },
         { src: cbdImg, alt: "Wellness Product Packaging - Detail View" },
         { src: productImg, alt: "Medical Merchandise Display Integration" },
-        { src: heroImg, alt: "Pharmacy Counter Display - Side View" },
     ];
 
     const faqs = [

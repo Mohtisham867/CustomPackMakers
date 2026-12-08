@@ -39,10 +39,6 @@ const CustomLipLinerBoxes = () => {
 
     const productImages = [
         { src: mainLipLiner, alt: "Custom Lip Liner Box - Sleek Front" },
-        { src: mainLipLiner, alt: "Custom Lip Liner Box - Precision Fit" },
-        { src: mainLipLiner, alt: "Custom Lip Liner Box - Glossy Finish" },
-        { src: mainLipLiner, alt: "Custom Lip Liner Box - Detail Texture" },
-        { src: mainLipLiner, alt: "Custom Lip Liner Box - Bulk Display" },
     ];
 
 
@@ -162,8 +158,7 @@ const CustomLipLinerBoxes = () => {
                                 />
                             </div>
 
-                            {/* Thumbnail Row — 5 images, aligned to main image width */}
-                            <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
+                            {productImages.length > 1 && <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
                                 {productImages.map((image, index) => (
                                     <button
                                         key={index}
@@ -180,7 +175,7 @@ const CustomLipLinerBoxes = () => {
                                         />
                                     </button>
                                 ))}
-                            </div>
+                            </div>}
                         </div>
 
                         {/* RIGHT SIDE: Sticky Quote Form - Compact & Styled */}

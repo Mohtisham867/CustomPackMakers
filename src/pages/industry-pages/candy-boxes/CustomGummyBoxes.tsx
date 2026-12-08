@@ -38,9 +38,6 @@ const CustomGummyBoxes = () => {
 
     const productImages = [
         { src: gummyBoxes, alt: "Custom Gummy Boxes - Main View" },
-        { src: gummyBoxes, alt: "Custom Gummy Boxes - Side Angle" },
-        { src: gummyBoxes, alt: "Custom Gummy Boxes - Detail View" },
-        { src: gummyBoxes, alt: "Custom Gummy Boxes - Bottom View" },
         { src: heroImage, alt: "Custom Gummy Boxes - Lifestyle View" },
     ];
 

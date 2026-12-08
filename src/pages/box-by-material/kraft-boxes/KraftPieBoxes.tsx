@@ -38,10 +38,6 @@ const KraftPieBoxes = () => {
 
     const productImages = [
         { src: kraftPieHero, alt: "Kraft Pie Boxes - Home Style Display" },
-        { src: kraftPieHero, alt: "Kraft Pie Boxes - Bakery Stack View" },
-        { src: kraftPieHero, alt: "Kraft Pie Boxes - Close-up Texture" },
-        { src: kraftPieHero, alt: "Kraft Pie Boxes - Window Detail" },
-        { src: kraftPieHero, alt: "Kraft Pie Boxes - Recycled Material" },
     ];
 
     return (
@@ -158,7 +154,7 @@ const KraftPieBoxes = () => {
                                     className="w-full h-full object-cover"
                                 />
                             </div>
-                            <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
+                            {productImages.length > 1 && <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
                                 {productImages.map((image, index) => (
                                     <button
                                         key={index}
@@ -175,7 +171,7 @@ const KraftPieBoxes = () => {
                                         />
                                     </button>
                                 ))}
-                            </div>
+                            </div>}
                         </div>
 
                         {/* RIGHT SIDE: Sticky Quote Form */}

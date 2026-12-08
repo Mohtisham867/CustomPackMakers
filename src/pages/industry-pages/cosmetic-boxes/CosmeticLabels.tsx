@@ -39,10 +39,6 @@ const CosmeticLabels = () => {
 
     const productImages = [
         { src: mainCosmeticLabels, alt: "Custom Cosmetic Label - HD Print View" },
-        { src: mainCosmeticLabels, alt: "Custom Cosmetic Label - Moisture-Resistant" },
-        { src: mainCosmeticLabels, alt: "Custom Cosmetic Label - Foil Detail" },
-        { src: mainCosmeticLabels, alt: "Custom Cosmetic Label - Matte Finish" },
-        { src: mainCosmeticLabels, alt: "Custom Cosmetic Label - Bulk Sheet Set" },
     ];
 
 
@@ -162,8 +158,7 @@ const CosmeticLabels = () => {
                                 />
                             </div>
 
-                            {/* Thumbnail Row — 5 images, aligned to main image width */}
-                            <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
+                            {productImages.length > 1 && <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
                                 {productImages.map((image, index) => (
                                     <button
                                         key={index}
@@ -180,7 +175,7 @@ const CosmeticLabels = () => {
                                         />
                                     </button>
                                 ))}
-                            </div>
+                            </div>}
                         </div>
 
                         {/* RIGHT SIDE: Sticky Quote Form - Compact & Styled */}

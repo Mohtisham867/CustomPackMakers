@@ -21,10 +21,6 @@ const WineLabels = () => {
   const [selectedImage, setSelectedImage] = useState(0);
   const productImages = [
     { src: heroImg, alt: "Wine Labels - View 1" },
-    { src: heroImg, alt: "Wine Labels - View 2" },
-    { src: heroImg, alt: "Wine Labels - View 3" },
-    { src: heroImg, alt: "Wine Labels - View 4" },
-    { src: heroImg, alt: "Wine Labels - View 5" },
   ];
   return (
     <div className="min-h-screen bg-background w-full max-w-[100vw] overflow-x-hidden">
@@ -89,7 +85,7 @@ const WineLabels = () => {
               <div className="relative w-full max-w-lg mx-auto overflow-hidden rounded-lg shadow-sm border border-border bg-white" style={{ aspectRatio: '4/3' }}>
                 <img src={productImages[selectedImage].src} alt={productImages[selectedImage].alt} className="w-full h-full object-cover" />
               </div>
-              <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
+              {productImages.length > 1 && <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
                 {productImages.map((image, index) => (
                   <button
                     key={index}
@@ -99,7 +95,7 @@ const WineLabels = () => {
                     <img src={image.src} alt={`Thumbnail ${index + 1}`} className="w-full h-full object-cover" />
                   </button>
                 ))}
-              </div>
+              </div>}
             </div>
             <div className="lg:col-span-5 lg:sticky lg:top-24">
               <Card className="shadow-lg border-slate-200 bg-slate-50/50 backdrop-blur-sm overflow-hidden">

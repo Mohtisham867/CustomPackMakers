@@ -21,10 +21,6 @@ const MylarFoodStorageBags = () => {
     const [selectedImage, setSelectedImage] = useState(0);
     const productImages = [
         { src: fallbackHero, alt: "Mylar Food Storage Bags - Main View" },
-        { src: fallbackHero, alt: "Mylar Food Storage Bags - Sealed" },
-        { src: fallbackHero, alt: "Mylar Food Storage Bags - Open" },
-        { src: fallbackHero, alt: "Mylar Food Storage Bags - Detail" },
-        { src: fallbackHero, alt: "Mylar Food Storage Bags - Lifestyle" },
     ];
     const faqs = [
         { id: "item-1", question: "How Long Do Mylar Food Storage Bags Preserve Food?", answer: "With proper food-grade inner films and oxygen absorbers, custom mylar food storage bags can preserve dry goods for 10–25 years under optimal storage conditions. Short-term applications like retail snack bags achieve 12–24 months shelf life without refrigeration. Actual shelf life depends on product moisture content, storage temperature, and absorber sizing." },
@@ -83,7 +79,7 @@ const MylarFoodStorageBags = () => {
                     <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-16 items-end">
                         <div className="lg:col-span-7 space-y-6">
                             <div className="relative w-full max-w-lg mx-auto overflow-hidden rounded-lg shadow-sm border border-border bg-white" style={{ aspectRatio: '4/3' }}><img src={productImages[selectedImage].src} alt={productImages[selectedImage].alt} className="w-full h-full object-cover" /></div>
-                            <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">{productImages.map((image, index) => (<button key={index} onClick={() => setSelectedImage(index)} className={`relative w-full aspect-square overflow-hidden rounded-md border transition-all duration-200 ${selectedImage === index ? 'border-primary shadow-md ring-2 ring-primary/20' : 'border-slate-200 hover:border-slate-300 hover:shadow-sm'}`}><img src={image.src} alt={`Thumbnail ${index + 1}`} className="w-full h-full object-cover" /></button>))}</div>
+                            {productImages.length > 1 && <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">{productImages.map((image, index) => (<button key={index} onClick={() => setSelectedImage(index)} className={`relative w-full aspect-square overflow-hidden rounded-md border transition-all duration-200 ${selectedImage === index ? 'border-primary shadow-md ring-2 ring-primary/20' : 'border-slate-200 hover:border-slate-300 hover:shadow-sm'}`}><img src={image.src} alt={`Thumbnail ${index + 1}`} className="w-full h-full object-cover" /></button>))}</div>}
                         </div>
                         <div className="lg:col-span-5 lg:sticky lg:top-24">
                             <Card className="shadow-lg border-slate-200 bg-slate-50/50 backdrop-blur-sm overflow-hidden"><CardContent className="p-6">

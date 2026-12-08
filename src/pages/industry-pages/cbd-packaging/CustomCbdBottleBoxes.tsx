@@ -35,10 +35,6 @@ const CustomCbdBottleBoxes = () => {
 
     const productImages = [
         { src: cbdBottleBoxes, alt: "Custom CBD Bottle Boxes - Main View" },
-        { src: cbdBottleBoxes, alt: "Custom CBD Bottle Boxes - Angle View" },
-        { src: cbdBottleBoxes, alt: "Custom CBD Bottle Boxes - Detail View" },
-        { src: cbdBottleBoxes, alt: "Custom CBD Bottle Boxes - Open View" },
-        { src: cbdBottleBoxes, alt: "Custom CBD Bottle Boxes - Bottom View" },
     ];
 
     return (
@@ -146,7 +142,7 @@ const CustomCbdBottleBoxes = () => {
                                     className="w-full h-full object-cover"
                                 />
                             </div>
-                            <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
+                            {productImages.length > 1 && <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
                                 {productImages.map((image, index) => (
                                     <button
                                         key={index}
@@ -163,7 +159,7 @@ const CustomCbdBottleBoxes = () => {
                                         />
                                     </button>
                                 ))}
-                            </div>
+                            </div>}
                         </div>
 
                         <div className="lg:col-span-5 lg:sticky lg:top-24">

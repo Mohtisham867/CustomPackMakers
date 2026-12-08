@@ -23,9 +23,6 @@ const GiftTags = () => {
     const overviewTitle = "Gift Tags That Elevate Every Present Into a Premium Brand Experience";
     const productImages = [
         { src: productHero, alt: "Gift Tags - Main View" },
-        { src: productHero, alt: "Gift Tags - Detail" },
-        { src: productHero, alt: "Gift Tags - Assorted" },
-        { src: productHero, alt: "Gift Tags - Printed" },
         { src: hangTagsHero, alt: "Gift Tags - Lifestyle" },
     ];
     const faqs = [

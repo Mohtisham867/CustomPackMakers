@@ -30,7 +30,6 @@ const CustomCandleDisplayBoxes = () => {
         { src: displayImg, alt: "Candle Packaging - Shelf View" },
         { src: jewelryImg, alt: "Luxury Candle Display - Detail" },
         { src: cosmeticImg, alt: "Candle Box - Multi-Unit Display" },
-        { src: heroImg, alt: "Candle Box - Open View" },
     ];
 
     const faqs = [

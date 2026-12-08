@@ -30,7 +30,6 @@ const ProductDisplayBoxes = () => {
         { src: displayImg, alt: "Retail Product Display - Store Setup" },
         { src: counterImg, alt: "Countertop Product Packaging - Detail View" },
         { src: customImg, alt: "Custom Merchandise Display Integration" },
-        { src: heroImg, alt: "Retail Ready Product Box - Side View" },
     ];
 
     const faqs = [

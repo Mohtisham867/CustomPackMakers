@@ -38,10 +38,6 @@ const KraftTuckTopBoxes = () => {
 
     const productImages = [
         { src: kraftTuckTopBoxes, alt: "Kraft Tuck Top Boxes - Retail standard" },
-        { src: kraftTuckTopBoxes, alt: "Kraft Tuck Top Boxes - Open View" },
-        { src: kraftTuckTopBoxes, alt: "Kraft Tuck Top Boxes - Stacked View" },
-        { src: kraftTuckTopBoxes, alt: "Kraft Tuck Top Boxes - Side Angle" },
-        { src: kraftTuckTopBoxes, alt: "Kraft Tuck Top Boxes - Closing Tab Detail" },
     ];
 
     return (
@@ -97,7 +93,7 @@ const KraftTuckTopBoxes = () => {
                                     className="w-full h-full object-contain p-8 transition-transform duration-500 group-hover:scale-105"
                                 />
                             </div>
-                            <div className="grid grid-cols-5 gap-2">
+                            {productImages.length > 1 && <div className="grid grid-cols-5 gap-2">
                                 {productImages.map((img, idx) => (
                                     <button
                                         key={idx}
@@ -108,7 +104,7 @@ const KraftTuckTopBoxes = () => {
                                         <img src={img.src} alt={img.alt} className="w-full h-full object-cover" />
                                     </button>
                                 ))}
-                            </div>
+                            </div>}
                         </div>
 
                         {/* Product Info */}

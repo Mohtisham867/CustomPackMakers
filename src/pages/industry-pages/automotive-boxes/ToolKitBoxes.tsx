@@ -40,10 +40,6 @@ const ToolKitBoxes = () => {
     // Placeholder gallery images
     const productImages = [
         { src: productHero, alt: "Custom Tool Kit Box" },
-        { src: productHero, alt: "Mechanic Tool Set Packaging" },
-        { src: productHero, alt: "Heavy Duty Tool Box - Open" },
-        { src: productHero, alt: "Portable Tool Case Box" },
-        { src: productHero, alt: "Branded Tool Packaging" },
     ];
 
     return (
@@ -161,7 +157,7 @@ const ToolKitBoxes = () => {
                                     className="w-full h-full object-cover"
                                 />
                             </div>
-                            <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
+                            {productImages.length > 1 && <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
                                 {productImages.map((image, index) => (
                                     <button
                                         key={index}
@@ -178,7 +174,7 @@ const ToolKitBoxes = () => {
                                         />
                                     </button>
                                 ))}
-                            </div>
+                            </div>}
                         </div>
 
                         {/* RIGHT SIDE: Sticky Quote Form */}

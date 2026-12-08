@@ -38,10 +38,6 @@ const KraftCorrugatedBoxes = () => {
     // Product images for gallery
     const productImages = [
         { src: kraftCorrugatedBoxes, alt: "Kraft Corrugated Boxes - Main View" },
-        { src: kraftCorrugatedBoxes, alt: "Kraft Corrugated Boxes - Side Angle" },
-        { src: kraftCorrugatedBoxes, alt: "Kraft Corrugated Boxes - Open Box View" },
-        { src: kraftCorrugatedBoxes, alt: "Kraft Corrugated Boxes - Detail Shot" },
-        { src: kraftCorrugatedBoxes, alt: "Kraft Corrugated Boxes - Lifestyle Shot" },
     ];
 
     return (
@@ -162,8 +158,7 @@ const KraftCorrugatedBoxes = () => {
                                 />
                             </div>
 
-                            {/* Thumbnail Row — 5 images, aligned to main image width */}
-                            <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
+                            {productImages.length > 1 && <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
                                 {productImages.map((image, index) => (
                                     <button
                                         key={index}
@@ -180,7 +175,7 @@ const KraftCorrugatedBoxes = () => {
                                         />
                                     </button>
                                 ))}
-                            </div>
+                            </div>}
                         </div>
 
                         {/* RIGHT SIDE: Sticky Quote Form - Compact & Styled */}

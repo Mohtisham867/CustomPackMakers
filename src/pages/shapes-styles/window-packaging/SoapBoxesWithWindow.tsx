@@ -37,9 +37,6 @@ const SoapBoxesWithWindow = () => {
 
     const productImages = [
         { src: productImg, alt: "Soap Boxes With Window - Main View" },
-        { src: productImg, alt: "Soap Boxes With Window - High Angle" },
-        { src: productImg, alt: "Soap Boxes With Window - Packaging Detail" },
-        { src: productImg, alt: "Soap Boxes With Window - Presentation" },
         { src: customHeroImage, alt: "Soap Boxes With Window - Lifestyle" },
     ];
 

@@ -205,12 +205,12 @@ const CosmeticBoxes = () => {
 
         <h2>The Ultimate Guide to Cosmetic Boxes</h2>
         <p>
-          In the competitive world of retail and e-commerce, packaging is no longer just a containerâ€”it's a powerful marketing tool that communicates your brand's value instantly.
+          In the competitive world of retail and e-commerce, packaging is no longer just a container—it's a powerful marketing tool that communicates your brand's value instantly.
           Our <strong>Cosmetic Boxes</strong> are engineered to deliver precisely that impact. merging superior structural integrity with breathtaking aesthetics, these boxes serve as the perfect ambassador for your products.
           Whether you are launching a new luxury line, shipping subscription kits, or displaying items on retail shelves, our custom packaging solutions are tailored to meet every nuance of your requirements.
         </p>
         <p>
-          We understand that the unboxing experience is a critical touchpoint for customer retention. Thatâ€™s why we meticulously craft each box using premium-grade materials that scream quality from the first touch.
+          We understand that the unboxing experience is a critical touchpoint for customer retention. That’s why we meticulously craft each box using premium-grade materials that scream quality from the first touch.
           From the robust protective outer layers to the refined interior finishes, every inch of our packaging is optimized to protect your merchandise while elevating your brand identity.
         </p>
 
@@ -243,7 +243,7 @@ const CosmeticBoxes = () => {
         <h3>Comprehensive Size & Shape Customization</h3>
         <p>
           One size does not fit all. We specialize in fully bespoke structural design. Whether you need a standard tuck-end box, a complex mailer with inserts, or a unique geometric shape to stand out on the shelf, we can engineer it.
-          Our CAD specialists work with you to create die-lines that fit your product perfectlyâ€”minimizing movement and preventing damage.
+          Our CAD specialists work with you to create die-lines that fit your product perfectly—minimizing movement and preventing damage.
         </p>
         <ul>
           <li><strong>Custom Inserts:</strong> Foam, cardboard, or molded pulp inserts custom-shaped to hold your product securely in place.</li>

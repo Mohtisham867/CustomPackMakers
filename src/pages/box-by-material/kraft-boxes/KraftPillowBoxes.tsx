@@ -38,10 +38,6 @@ const KraftPillowBoxes = () => {
 
     const productImages = [
         { src: heroImg, alt: "Kraft Pillow Boxes - Main View" },
-        { src: heroImg, alt: "Kraft Pillow Boxes - Curved Shape" },
-        { src: heroImg, alt: "Kraft Pillow Boxes - Gift Presentation" },
-        { src: heroImg, alt: "Kraft Pillow Boxes - Side View" },
-        { src: heroImg, alt: "Kraft Pillow Boxes - Branding Display" },
     ];
 
     return (
@@ -149,7 +145,7 @@ const KraftPillowBoxes = () => {
                                     className="w-full h-full object-cover"
                                 />
                             </div>
-                            <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
+                            {productImages.length > 1 && <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
                                 {productImages.map((image, index) => (
                                     <button
                                         key={index}
@@ -166,7 +162,7 @@ const KraftPillowBoxes = () => {
                                         />
                                     </button>
                                 ))}
-                            </div>
+                            </div>}
                         </div>
 
                         <div className="lg:col-span-5 lg:sticky lg:top-24">

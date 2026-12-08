@@ -38,10 +38,6 @@ const CorrugatedBoxesWithLids = () => {
     // Product images for gallery with specific local paths as requested
     const productImages = [
         { src: corrugatedBoxesWithLids, alt: "Corrugated Boxes With Lids - Main View" },
-        { src: corrugatedBoxesWithLids, alt: "Corrugated Boxes With Lids - Side Angle" },
-        { src: corrugatedBoxesWithLids, alt: "Corrugated Boxes With Lids - Open Box View" },
-        { src: corrugatedBoxesWithLids, alt: "Corrugated Boxes With Lids - Detail Shot" },
-        { src: corrugatedBoxesWithLids, alt: "Corrugated Boxes With Lids - Lifestyle Shot" },
     ];
 
     return (
@@ -162,8 +158,7 @@ const CorrugatedBoxesWithLids = () => {
                                 />
                             </div>
 
-                            {/* Thumbnail Row — 5 images, aligned to main image width */}
-                            <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
+                            {productImages.length > 1 && <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
                                 {productImages.map((image, index) => (
                                     <button
                                         key={index}
@@ -180,7 +175,7 @@ const CorrugatedBoxesWithLids = () => {
                                         />
                                     </button>
                                 ))}
-                            </div>
+                            </div>}
                         </div>
 
                         {/* RIGHT SIDE: Sticky Quote Form - Compact & Styled */}

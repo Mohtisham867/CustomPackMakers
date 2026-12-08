@@ -37,9 +37,6 @@ const GableBoxesWithWindow = () => {
 
     const productImages = [
         { src: productImg, alt: "Gable Boxes With Window - Main View" },
-        { src: productImg, alt: "Gable Boxes With Window - High Angle" },
-        { src: productImg, alt: "Gable Boxes With Window - Packaging Detail" },
-        { src: productImg, alt: "Gable Boxes With Window - Presentation" },
         { src: customHeroImage, alt: "Gable Boxes With Window - Lifestyle" },
     ];
 

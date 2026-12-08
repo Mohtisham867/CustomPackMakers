@@ -30,7 +30,6 @@ const CBDDisplayBoxes = () => {
         { src: displayImg, alt: "Cannabis Retail Display - Dispensary Setup" },
         { src: productImg, alt: "Custom CBD Packaging - Detail View" },
         { src: healthImg, alt: "Wellness Counter Display Integration" },
-        { src: heroImg, alt: "Tincture Display Box - Side View" },
     ];
 
     const faqs = [

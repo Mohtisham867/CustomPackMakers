@@ -37,9 +37,6 @@ const PillowBoxesWithWindow = () => {
 
     const productImages = [
         { src: productImg, alt: "Pillow Boxes With Window - Main View" },
-        { src: productImg, alt: "Pillow Boxes With Window - High Angle" },
-        { src: productImg, alt: "Pillow Boxes With Window - Packaging Detail" },
-        { src: productImg, alt: "Pillow Boxes With Window - Presentation" },
         { src: customHeroImage, alt: "Pillow Boxes With Window - Lifestyle" },
     ];
 

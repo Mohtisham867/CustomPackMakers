@@ -37,10 +37,6 @@ const BubbleMailers = () => {
 
     const productImages = [
         { src: heroImg, alt: "Bubble Mailers - Main View" },
-        { src: heroImg, alt: "Bubble Mailers - Side Angle" },
-        { src: heroImg, alt: "Bubble Mailers - Open Box View" },
-        { src: heroImg, alt: "Bubble Mailers - Detail Shot" },
-        { src: heroImg, alt: "Bubble Mailers - Lifestyle Shot" },
     ];
 
     return (
@@ -150,7 +146,7 @@ const BubbleMailers = () => {
                                 />
                             </div>
 
-                            <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
+                            {productImages.length > 1 && <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
                                 {productImages.map((image, index) => (
                                     <button
                                         key={index}
@@ -167,7 +163,7 @@ const BubbleMailers = () => {
                                         />
                                     </button>
                                 ))}
-                            </div>
+                            </div>}
                         </div>
 
                         {/* RIGHT SIDE: Sticky Quote Form */}

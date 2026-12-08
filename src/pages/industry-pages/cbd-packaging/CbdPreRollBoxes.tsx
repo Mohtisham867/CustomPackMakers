@@ -35,10 +35,6 @@ const CbdPreRollBoxes = () => {
 
     const productImages = [
         { src: cbdPreRollBoxes, alt: "CBD Pre-Roll Boxes - Main View" },
-        { src: cbdPreRollBoxes, alt: "CBD Pre-Roll Boxes - Angle View" },
-        { src: cbdPreRollBoxes, alt: "CBD Pre-Roll Boxes - Detail View" },
-        { src: cbdPreRollBoxes, alt: "CBD Pre-Roll Boxes - Open View" },
-        { src: cbdPreRollBoxes, alt: "CBD Pre-Roll Boxes - Bottom View" },
     ];
 
     return (
@@ -146,7 +142,7 @@ const CbdPreRollBoxes = () => {
                                     className="w-full h-full object-cover"
                                 />
                             </div>
-                            <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
+                            {productImages.length > 1 && <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
                                 {productImages.map((image, index) => (
                                     <button
                                         key={index}
@@ -163,7 +159,7 @@ const CbdPreRollBoxes = () => {
                                         />
                                     </button>
                                 ))}
-                            </div>
+                            </div>}
                         </div>
 
                         <div className="lg:col-span-5 lg:sticky lg:top-24">

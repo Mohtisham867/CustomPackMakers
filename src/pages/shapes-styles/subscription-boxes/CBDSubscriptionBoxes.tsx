@@ -35,10 +35,6 @@ const CBDSubscriptionBoxes = () => {
 
     const productImages = [
         { src: heroImage, alt: "CBD Subscription Boxes - Main View" },
-        { src: heroImage, alt: "CBD Subscription Boxes - Interior View" },
-        { src: heroImage, alt: "CBD Subscription Boxes - Open Box" },
-        { src: heroImage, alt: "CBD Subscription Boxes - Detail Shot" },
-        { src: heroImage, alt: "CBD Subscription Boxes - Lifestyle" },
     ];
 
     return (
@@ -146,7 +142,7 @@ const CBDSubscriptionBoxes = () => {
                                     className="w-full h-full object-cover"
                                 />
                             </div>
-                            <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
+                            {productImages.length > 1 && <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
                                 {productImages.map((image, index) => (
                                     <button
                                         key={index}
@@ -156,7 +152,7 @@ const CBDSubscriptionBoxes = () => {
                                         <img src={image.src} alt={`Thumbnail ${index + 1}`} className="w-full h-full object-cover" />
                                     </button>
                                 ))}
-                            </div>
+                            </div>}
                         </div>
 
                         <div className="lg:col-span-5 lg:sticky lg:top-24">

@@ -75,9 +75,6 @@ const MoisturizerJar = () => {
     const productImages = [
         { src: moisturizerJar, alt: "Moisturizer Jar - Premium" },
         { src: heroImage, alt: "Moisturizer Jar - Hero" },
-        { src: glassCreamJars, alt: "Moisturizer Jar - Alternative 1" },
-        { src: jarsWithPump, alt: "Moisturizer Jar - Alternative 2" },
-        { src: moisturizerJar, alt: "Moisturizer Jar - Main" },
     ];
 
     useEffect(() => {

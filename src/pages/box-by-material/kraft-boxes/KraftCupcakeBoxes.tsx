@@ -38,10 +38,6 @@ const KraftCupcakeBoxes = () => {
 
     const productImages = [
         { src: kraftCupcakeHero, alt: "Kraft Cupcake Boxes - Bakery Display" },
-        { src: kraftCupcakeHero, alt: "Kraft Cupcake Boxes - Individual View" },
-        { src: kraftCupcakeHero, alt: "Kraft Cupcake Boxes - Multi-Pack View" },
-        { src: kraftCupcakeHero, alt: "Kraft Cupcake Boxes - Insert Detail" },
-        { src: kraftCupcakeHero, alt: "Kraft Cupcake Boxes - Open View" },
     ];
 
     return (
@@ -158,7 +154,7 @@ const KraftCupcakeBoxes = () => {
                                     className="w-full h-full object-cover"
                                 />
                             </div>
-                            <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
+                            {productImages.length > 1 && <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
                                 {productImages.map((image, index) => (
                                     <button
                                         key={index}
@@ -175,7 +171,7 @@ const KraftCupcakeBoxes = () => {
                                         />
                                     </button>
                                 ))}
-                            </div>
+                            </div>}
                         </div>
 
                         {/* RIGHT SIDE: Sticky Quote Form */}

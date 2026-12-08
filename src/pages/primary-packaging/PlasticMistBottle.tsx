@@ -75,9 +75,6 @@ const PlasticMistBottle = () => {
     const productImages = [
         { src: plasticMistBottle, alt: "Plastic Mist Bottle - Premium" },
         { src: heroImage, alt: "Plastic Mist Bottle - Hero" },
-        { src: plasticShampooBottle, alt: "Plastic Mist Bottle - Alternative 1" },
-        { src: plasticLotionBottle, alt: "Plastic Mist Bottle - Alternative 2" },
-        { src: plasticMistBottle, alt: "Plastic Mist Bottle - Main" },
     ];
 
     useEffect(() => {

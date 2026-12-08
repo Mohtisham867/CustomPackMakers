@@ -33,16 +33,16 @@ import { Plus, Minus } from "lucide-react";
 // Image Imports
 import FAQimage from "@/assets/FAQ-image.webp";
 import mainLipGloss from "@/assets/industry/cosmetic-boxes/Custom Lip Gloss Boxes.webp";
+import lavenderLipGlossCarton from "@/assets/industry/cosmetic-boxes/lip-gloss-carton-lavender-window.webp";
+import coralLipGlossCarton from "@/assets/industry/cosmetic-boxes/lip-gloss-carton-coral.webp";
 
 const CustomLipGlossBoxes = () => {
     const [selectedImage, setSelectedImage] = useState(0);
 
     const productImages = [
-        { src: mainLipGloss, alt: "Custom Lip Gloss Box - Chic Front" },
-        { src: mainLipGloss, alt: "Custom Lip Gloss Box - Window Display" },
-        { src: mainLipGloss, alt: "Custom Lip Gloss Box - Holographic View" },
-        { src: mainLipGloss, alt: "Custom Lip Gloss Box - Detailed Texture" },
-        { src: mainLipGloss, alt: "Custom Lip Gloss Box - Retail Setup" },
+        { src: lavenderLipGlossCarton, alt: "Lavender lip gloss window carton on ivory" },
+        { src: coralLipGlossCarton, alt: "Coral lip gloss carton on light gray" },
+        { src: mainLipGloss, alt: "Custom lip gloss box packaging example" },
     ];
 
 
@@ -153,20 +153,22 @@ const CustomLipGlossBoxes = () => {
 
                         {/* LEFT SIDE: Product Gallery */}
                         <div className="lg:col-span-7 space-y-6">
-                            {/* Large Main Image - 4:3 aspect ratio, object-cover */}
+                            {/* Selected gallery image */}
                             <div className="relative w-full max-w-lg mx-auto overflow-hidden rounded-lg shadow-sm border border-border bg-white" style={{ aspectRatio: '4/3' }}>
                                 <img
                                     src={productImages[selectedImage].src}
                                     alt={productImages[selectedImage].alt}
-                                    className="w-full h-full object-cover"
+                                    className="w-full h-full object-contain"
                                 />
                             </div>
 
-                            {/* Thumbnail Row — 5 images, aligned to main image width */}
                             <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
                                 {productImages.map((image, index) => (
                                     <button
                                         key={index}
+                                        type="button"
+                                        aria-label={image.alt}
+                                        aria-pressed={selectedImage === index}
                                         onClick={() => setSelectedImage(index)}
                                         className={`relative w-full aspect-square overflow-hidden rounded-md border transition-all duration-200 ${selectedImage === index
                                             ? 'border-primary shadow-md ring-2 ring-primary/20'
@@ -175,7 +177,7 @@ const CustomLipGlossBoxes = () => {
                                     >
                                         <img
                                             src={image.src}
-                                            alt={`Thumbnail ${index + 1}`}
+                                            alt=""
                                             className="w-full h-full object-cover"
                                         />
                                     </button>

@@ -75,9 +75,6 @@ const GlassCreamJars = () => {
     const productImages = [
         { src: glassCreamJars, alt: "Glass Cream Jars - Premium" },
         { src: heroImage, alt: "Glass Cream Jars - Hero" },
-        { src: moisturizerJar, alt: "Glass Cream Jars - Alternative 1" },
-        { src: glassCandleJars, alt: "Glass Cream Jars - Alternative 2" },
-        { src: glassCreamJars, alt: "Glass Cream Jars - Main" },
     ];
 
     useEffect(() => {

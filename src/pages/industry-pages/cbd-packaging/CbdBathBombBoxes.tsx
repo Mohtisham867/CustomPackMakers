@@ -35,10 +35,6 @@ const CbdBathBombBoxes = () => {
 
     const productImages = [
         { src: cbdBathBombBoxes, alt: "CBD Bath Bomb Boxes - Main View" },
-        { src: cbdBathBombBoxes, alt: "CBD Bath Bomb Boxes - Angle View" },
-        { src: cbdBathBombBoxes, alt: "CBD Bath Bomb Boxes - Detail View" },
-        { src: cbdBathBombBoxes, alt: "CBD Bath Bomb Boxes - Open View" },
-        { src: cbdBathBombBoxes, alt: "CBD Bath Bomb Boxes - Bottom View" },
     ];
 
     return (
@@ -146,7 +142,7 @@ const CbdBathBombBoxes = () => {
                                     className="w-full h-full object-cover"
                                 />
                             </div>
-                            <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
+                            {productImages.length > 1 && <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
                                 {productImages.map((image, index) => (
                                     <button
                                         key={index}
@@ -163,7 +159,7 @@ const CbdBathBombBoxes = () => {
                                         />
                                     </button>
                                 ))}
-                            </div>
+                            </div>}
                         </div>
 
                         <div className="lg:col-span-5 lg:sticky lg:top-24">

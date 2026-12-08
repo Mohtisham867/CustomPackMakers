@@ -40,10 +40,6 @@ const CardboardGiftBoxes = () => {
     // Product images for gallery
     const productImages = [
         { src: heroImage, alt: "Cardboard Gift Boxes - Main View" },
-        { src: heroImage, alt: "Cardboard Gift Boxes - Side Angle" },
-        { src: heroImage, alt: "Cardboard Gift Boxes - Open Box View" },
-        { src: heroImage, alt: "Cardboard Gift Boxes - Detail Shot" },
-        { src: heroImage, alt: "Cardboard Gift Boxes - Lifestyle Shot" },
     ];
 
     return (
@@ -164,8 +160,7 @@ const CardboardGiftBoxes = () => {
                                 />
                             </div>
 
-                            {/* Thumbnail Row — 5 images, aligned to main image width */}
-                            <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
+                            {productImages.length > 1 && <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
                                 {productImages.map((image, index) => (
                                     <button
                                         key={index}
@@ -182,7 +177,7 @@ const CardboardGiftBoxes = () => {
                                         />
                                     </button>
                                 ))}
-                            </div>
+                            </div>}
                         </div>
 
                         {/* RIGHT SIDE: Sticky Quote Form - Compact & Styled */}

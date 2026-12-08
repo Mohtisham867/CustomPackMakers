@@ -30,7 +30,6 @@ const CounterDisplayBoxes = () => {
         { src: displayImg, alt: "Point of Sale Display - Retail Setup" },
         { src: productImg, alt: "Custom Counter Box - Tiered View" },
         { src: healthImg, alt: "Health Supplement Counter Display" },
-        { src: heroImg, alt: "Countertop Box - Side Profile" },
     ];
 
     const faqs = [

@@ -39,10 +39,6 @@ const KraftCorrugatedBoxes = () => {
     // Dynamic images array (using the main image for all thumbnails as per common practice in this repo when specific variants aren't provided)
     const productImages = [
         { src: kraftCorrugatedHero, alt: "Kraft Corrugated Boxes - Industrial Strength View" },
-        { src: kraftCorrugatedHero, alt: "Kraft Corrugated Boxes - Durable Flat View" },
-        { src: kraftCorrugatedHero, alt: "Kraft Corrugated Boxes - Stackable View" },
-        { src: kraftCorrugatedHero, alt: "Kraft Corrugated Boxes - Sustainable Material" },
-        { src: kraftCorrugatedHero, alt: "Kraft Corrugated Boxes - Shipping Ready" },
     ];
 
     return (
@@ -159,7 +155,7 @@ const KraftCorrugatedBoxes = () => {
                                     className="w-full h-full object-cover"
                                 />
                             </div>
-                            <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
+                            {productImages.length > 1 && <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
                                 {productImages.map((image, index) => (
                                     <button
                                         key={index}
@@ -176,7 +172,7 @@ const KraftCorrugatedBoxes = () => {
                                         />
                                     </button>
                                 ))}
-                            </div>
+                            </div>}
                         </div>
 
                         {/* RIGHT SIDE: Sticky Quote Form */}

@@ -39,10 +39,6 @@ const LipBalmBoxes = () => {
 
     const productImages = [
         { src: mainLipBalm, alt: "Custom Lip Balm Box - Chic Front" },
-        { src: mainLipBalm, alt: "Custom Lip Balm Box - Bulk Display View" },
-        { src: mainLipBalm, alt: "Custom Lip Balm Box - Glossy Finish" },
-        { src: mainLipBalm, alt: "Custom Lip Balm Box - Detail Texture" },
-        { src: mainLipBalm, alt: "Custom Lip Balm Box - Retail Setup" },
     ];
 
 
@@ -162,8 +158,7 @@ const LipBalmBoxes = () => {
                                 />
                             </div>
 
-                            {/* Thumbnail Row — 5 images, aligned to main image width */}
-                            <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
+                            {productImages.length > 1 && <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
                                 {productImages.map((image, index) => (
                                     <button
                                         key={index}
@@ -180,7 +175,7 @@ const LipBalmBoxes = () => {
                                         />
                                     </button>
                                 ))}
-                            </div>
+                            </div>}
                         </div>
 
                         {/* RIGHT SIDE: Sticky Quote Form - Compact & Styled */}

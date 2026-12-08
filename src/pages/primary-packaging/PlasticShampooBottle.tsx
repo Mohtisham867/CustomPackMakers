@@ -75,9 +75,6 @@ const PlasticShampooBottle = () => {
     const productImages = [
         { src: plasticShampooBottle, alt: "Plastic Shampoo Bottle - Premium" },
         { src: heroImage, alt: "Plastic Shampoo Bottle - Hero" },
-        { src: plasticLotionBottle, alt: "Plastic Shampoo Bottle - Alternative 1" },
-        { src: plasticMistBottle, alt: "Plastic Shampoo Bottle - Alternative 2" },
-        { src: plasticShampooBottle, alt: "Plastic Shampoo Bottle - Main" },
     ];
 
     useEffect(() => {

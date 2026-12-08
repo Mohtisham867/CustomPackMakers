@@ -40,10 +40,6 @@ const ChineseTakeoutBoxes = () => {
     // Product images for gallery
     const productImages = [
         { src: heroImage, alt: "Chinese Takeout Boxes - Main View" },
-        { src: heroImage, alt: "Chinese Takeout Boxes - Side Angle" },
-        { src: heroImage, alt: "Chinese Takeout Boxes - Open Box View" },
-        { src: heroImage, alt: "Chinese Takeout Boxes - Detail Shot" },
-        { src: heroImage, alt: "Chinese Takeout Boxes - Lifestyle Shot" },
     ];
 
     return (
@@ -162,8 +158,7 @@ const ChineseTakeoutBoxes = () => {
                                 />
                             </div>
 
-                            {/* Thumbnail Row — 5 images, aligned to main image width */}
-                            <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
+                            {productImages.length > 1 && <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
                                 {productImages.map((image, index) => (
                                     <button
                                         key={index}
@@ -180,7 +175,7 @@ const ChineseTakeoutBoxes = () => {
                                         />
                                     </button>
                                 ))}
-                            </div>
+                            </div>}
                         </div>
 
                         {/* RIGHT SIDE: Sticky Quote Form - Compact & Styled */}

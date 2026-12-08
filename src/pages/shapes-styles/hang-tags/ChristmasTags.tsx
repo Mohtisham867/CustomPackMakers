@@ -23,9 +23,6 @@ const ChristmasTags = () => {
     const overviewTitle = "Christmas Tags That Add Festive Magic to Every Gift and Package";
     const productImages = [
         { src: productHero, alt: "Christmas Tags - Main View" },
-        { src: productHero, alt: "Christmas Tags - Detail" },
-        { src: productHero, alt: "Christmas Tags - Assorted" },
-        { src: productHero, alt: "Christmas Tags - Printed" },
         { src: hangTagsHero, alt: "Christmas Tags - Lifestyle" },
     ];
     const faqs = [

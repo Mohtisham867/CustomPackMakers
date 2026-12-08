@@ -39,10 +39,6 @@ const SerumBoxes = () => {
 
     const productImages = [
         { src: mainSerum, alt: "Custom Serum Box - Elegant Design" },
-        { src: mainSerum, alt: "Custom Serum Box - Medical Aesthetic" },
-        { src: mainSerum, alt: "Custom Serum Box - Open View" },
-        { src: mainSerum, alt: "Custom Serum Box - Shelf Display" },
-        { src: mainSerum, alt: "Custom Serum Box - Detail" },
     ];
 
 
@@ -162,8 +158,7 @@ const SerumBoxes = () => {
                                 />
                             </div>
 
-                            {/* Thumbnail Row — 5 images, aligned to main image width */}
-                            <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
+                            {productImages.length > 1 && <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
                                 {productImages.map((image, index) => (
                                     <button
                                         key={index}
@@ -180,7 +175,7 @@ const SerumBoxes = () => {
                                         />
                                     </button>
                                 ))}
-                            </div>
+                            </div>}
                         </div>
 
                         {/* RIGHT SIDE: Sticky Quote Form - Compact & Styled */}

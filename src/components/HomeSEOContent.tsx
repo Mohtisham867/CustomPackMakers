@@ -6,7 +6,7 @@ export const HomeSEOContent = () => {
 
                 {/* Main Heading Outside the Box */}
                 <h2 className="text-3xl md:text-4xl font-bold text-black mb-8 leading-tight">
-                    The Ultimate Guide to Premium Custom Packaging Solutions
+                    A Guide to Custom Packaging
                 </h2>
 
                 {/* Scrollable Content Box - Visible Scrollbar */}
@@ -22,18 +22,18 @@ export const HomeSEOContent = () => {
                             [&>ul]:list-disc [&>ul]:pl-6 [&>ul]:space-y-3 [&>li]:text-gray-800 [&>li]:text-[15px]">
 
                         <p className="mt-0">
-                            In the rapidly evolving landscape of modern retail and e-commerce, packaging has transcended its traditional role as a mere vessel for transport. It has emerged as a powerful marketing tool, a tangible touchpoint for brand identity, and a critical component of the customer experience. At CustomPackMakers, we recognize that the moment a customer receives their package is a moment of truth—a pivotal interaction that can solidify brand loyalty or leave a lasting impression of indifference. That is why we are dedicated to engineering premium custom packaging solutions that do more than just protect; they perform.
+                            CustomPackMakers makes custom boxes for retail products, e-commerce orders, and gifts. Start with the product dimensions, weight, and how the box will be displayed or shipped. Those details narrow down the box styles and materials that make sense for your order.
                         </p>
                         <p>
-                            From the structural integrity of the box to the tactile quality of the finish, every detail communicates a message about your brand's values and commitment to quality. Whether you are launching a luxury cosmetic line, a subscription box service, or a high-volume retail product, our comprehensive suite of packaging services is designed to meet your specific needs with precision, creativity, and scalability.
+                            A lightweight cosmetic product might fit a printed folding carton, while a subscription kit may need a sturdier corrugated mailer. For gift packaging, a rigid box with an insert can keep contents in place and present them neatly.
                         </p>
 
-                        <h3>The Psychology of Unboxing: Creating Emotional Connections</h3>
+                        <h3>Designing the Unboxing Experience</h3>
                         <p>
-                            The "unboxing experience" is not just a buzzword; it is a psychological phenomenon driven by anticipation and reward. When a customer opens a well-crafted package, dopamine is released, creating a positive emotional association with the brand. This experience is amplified by thoughtful design elements such as easy-open tabs, printed interiors, and high-quality textures.
+                            Decide how the box should open and how the product should sit inside it. Easy-open tabs, fitted inserts, and printed instructions can make the product easier to unpack and use.
                         </p>
                         <p>
-                            Research shows that premium packaging stimulates the reward centers of the brain, making the product inside appear more valuable. By investing in custom packaging, you are essentially investing in the perceived value of your product. A plain brown box says "utility," but a custom-printed, soft-touch box with gold foil stamping says "luxury," "care," and "exclusivity." At CustomPackMakers, we help you leverage these psychological triggers to turn one-time buyers into lifelong brand advocates who are eager to share their unboxing experiences on social media.
+                            Match the finish to the design and budget. A printed kraft mailer works for a simple presentation. Soft-touch lamination or foil stamping can highlight a logo or add texture to a gift box.
                         </p>
 
                         <h3>Material Excellence: The Foundation of Quality</h3>

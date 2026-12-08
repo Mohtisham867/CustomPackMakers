@@ -30,7 +30,6 @@ const CigaretteDisplayBoxes = () => {
         { src: displayImg, alt: "Tobacco Retail Display - Convenience Store Setup" },
         { src: productImg, alt: "Custom Cigarette Packaging - Detail View" },
         { src: vapeImg, alt: "Vape & Cigarette Display Integration" },
-        { src: heroImg, alt: "Cigarette Carton Display - Side View" },
     ];
 
     const faqs = [

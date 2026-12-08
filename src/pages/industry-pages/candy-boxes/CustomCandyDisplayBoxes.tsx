@@ -38,9 +38,6 @@ const CustomCandyDisplayBoxes = () => {
 
     const productImages = [
         { src: candyDisplayBoxes, alt: "Custom Candy Display Boxes - Main View" },
-        { src: candyDisplayBoxes, alt: "Custom Candy Display Boxes - Tiered View" },
-        { src: candyDisplayBoxes, alt: "Custom Candy Display Boxes - Retail Shot" },
-        { src: candyDisplayBoxes, alt: "Custom Candy Display Boxes - Detail" },
         { src: heroImage, alt: "Custom Candy Display Boxes - Lifestyle" },
     ];
 

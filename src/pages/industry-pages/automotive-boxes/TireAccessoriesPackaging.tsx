@@ -33,7 +33,6 @@ import tireaccessories1 from "@/assets/industry/automotive-boxes/tire-accessorie
 import tireaccessories2 from "@/assets/industry/automotive-boxes/tire-accessories-packaging/img-2.webp";
 import tireaccessories3 from "@/assets/industry/automotive-boxes/tire-accessories-packaging/img-3.webp";
 import tireaccessories4 from "@/assets/industry/automotive-boxes/tire-accessories-packaging/img-4.webp";
-import tireaccessories5 from "@/assets/industry/automotive-boxes/tire-accessories-packaging/img-4.webp";
 import tireaccessories6 from "@/assets/industry/automotive-boxes/tire-accessories-packaging/img-whychoose.webp";
 import tireaccessories7 from "@/assets/industry/automotive-boxes/tire-accessories-packaging/img-4.webp";
 
@@ -49,7 +48,6 @@ const TireAccessoriesPackaging = () => {
         { src: tireaccessories2, alt: "Wheel Nut Packaging" },
         { src: tireaccessories3, alt: "Tire Repair Kit Box - Open" },
         { src: tireaccessories4, alt: "Hubcap Packaging Box" },
-        { src: tireaccessories5, alt: "Branded Tire Accessories" },
     ];
 
     return (

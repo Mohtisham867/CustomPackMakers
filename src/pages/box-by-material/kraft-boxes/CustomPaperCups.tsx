@@ -38,10 +38,6 @@ const CustomPaperCups = () => {
 
     const productImages = [
         { src: heroImg, alt: "Custom Paper Cups - Main View" },
-        { src: heroImg, alt: "Custom Paper Cups - Stack View" },
-        { src: heroImg, alt: "Custom Paper Cups - Detail Print" },
-        { src: heroImg, alt: "Custom Paper Cups - Recyclable Logo" },
-        { src: heroImg, alt: "Custom Paper Cups - For Cold Content" },
     ];
 
     return (
@@ -149,7 +145,7 @@ const CustomPaperCups = () => {
                                     className="w-full h-full object-cover"
                                 />
                             </div>
-                            <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
+                            {productImages.length > 1 && <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
                                 {productImages.map((image, index) => (
                                     <button
                                         key={index}
@@ -166,7 +162,7 @@ const CustomPaperCups = () => {
                                         />
                                     </button>
                                 ))}
-                            </div>
+                            </div>}
                         </div>
 
                         <div className="lg:col-span-5 lg:sticky lg:top-24">

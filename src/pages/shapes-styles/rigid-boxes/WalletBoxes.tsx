@@ -29,13 +29,7 @@ import { Plus, Minus } from "lucide-react";
 
 
 // Reusing existing images 
-import customShoeBoxes from "@/assets/industry/apparel-boxes/custom-shoe-boxes.webp";
-import shoeBox1 from "@/assets/industry/apparel-boxes/shoe-boxes/shoe 1.webp";
-import shoeBox2 from "@/assets/industry/apparel-boxes/shoe-boxes/shoe 2.webp";
-import shoeBox3 from "@/assets/industry/apparel-boxes/shoe-boxes/shoe 3.webp";
-import shoeBox4 from "@/assets/industry/apparel-boxes/shoe-boxes/shoe-4.webp";
-import shoeBox5 from "@/assets/industry/apparel-boxes/shoe-boxes/deferent.webp";
-import shoeBoxHero from "@/assets/industry/apparel-boxes/shoe-boxes/shoe 5.webp";
+import productImage from "@/assets/material/rigid-boxes/wallet-boxes-v2.webp";
 
 //FAQ image
 import FAQimage from "@/assets/FAQ-image.webp";
@@ -48,11 +42,7 @@ export default function WalletBoxes() {
 
     // Product images for gallery
     const productImages = [
-        { src: shoeBox1, alt: "Custom Wallet Boxes - Main View" },
-        { src: shoeBox2, alt: "Custom Wallet Boxes - Side Angle" },
-        { src: shoeBox3, alt: "Custom Wallet Boxes - Open Box View" },
-        { src: shoeBox4, alt: "Custom Wallet Boxes - Detail Shot" },
-        { src: shoeBoxHero, alt: "Custom Wallet Boxes - Lifestyle Shot" },
+        { src: productImage, alt: "Custom Wallet Boxes - Main View" },
     ];
 
     return (
@@ -131,7 +121,7 @@ export default function WalletBoxes() {
                         <div className="lg:col-span-5 relative w-full h-[300px] md:h-[400px] overflow-hidden rounded-xl shadow-2xl bg-muted group">
                             <div className="absolute inset-0 bg-gradient-to-br from-gray-100 to-gray-200">
                                 <img
-                                    src={shoeBoxHero} // Placeholder
+                                    src={productImage}
                                     alt="Custom Wallet Boxes Hero"
                                     className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                                 />
@@ -179,8 +169,7 @@ export default function WalletBoxes() {
                                 />
                             </div>
 
-                            {/* Thumbnail Row — 5 images, aligned to main image width */}
-                            <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
+                            {productImages.length > 1 && <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
                                 {productImages.map((image, index) => (
                                     <button
                                         key={index}
@@ -197,7 +186,7 @@ export default function WalletBoxes() {
                                         />
                                     </button>
                                 ))}
-                            </div>
+                            </div>}
                         </div>
 
                         {/* RIGHT SIDE: Sticky Quote Form - Compact & Styled */}
@@ -441,7 +430,7 @@ export default function WalletBoxes() {
                             {/* Square image container */}
                             <div className="relative w-full max-w-[480px] rounded-3xl overflow-hidden shadow-2xl" style={{ aspectRatio: '1/1' }}>
                                 <img
-                                    src={customShoeBoxes} // Placeholder
+                                    src={productImage}
                                     alt="Premium Custom Wallet Box Packaging"
                                     className="w-full h-full object-cover"
                                 />
@@ -482,7 +471,7 @@ export default function WalletBoxes() {
                         <div className="relative group">
                             <div className="relative aspect-[4/3] w-full overflow-hidden rounded-[2.5rem] border border-primary/20 shadow-2xl transform transition-transform duration-700 hover:scale-[1.02]">
                                 <img
-                                    src={shoeBox5} // Placeholder
+                                    src={productImage}
                                     alt="Differentiate Your Accessories"
                                     className="w-full h-full object-cover"
                                 />

@@ -37,10 +37,6 @@ const GlovesBoxes = () => {
 
     const productImages = [
         { src: glovesBoxes, alt: "Custom Gloves Boxes - Main View" },
-        { src: glovesBoxes, alt: "Custom Gloves Boxes - Side Angle" },
-        { src: glovesBoxes, alt: "Custom Gloves Boxes - Open Box View" },
-        { src: glovesBoxes, alt: "Custom Gloves Boxes - Detail Shot" },
-        { src: glovesBoxes, alt: "Custom Gloves Boxes - Lifestyle Shot" },
     ];
 
     return (
@@ -155,7 +151,7 @@ const GlovesBoxes = () => {
                                 />
                             </div>
 
-                            <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
+                            {productImages.length > 1 && <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
                                 {productImages.map((image, index) => (
                                     <button
                                         key={index}
@@ -172,7 +168,7 @@ const GlovesBoxes = () => {
                                         />
                                     </button>
                                 ))}
-                            </div>
+                            </div>}
                         </div>
 
                         <div className="lg:col-span-5 lg:sticky lg:top-24">

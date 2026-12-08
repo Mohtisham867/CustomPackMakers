@@ -75,9 +75,6 @@ const PaperTubes = () => {
     const productImages = [
         { src: paperTubes, alt: "Paper Tubes - Premium" },
         { src: heroImage, alt: "Paper Tubes - Hero" },
-        { src: customPreRollTubes, alt: "Paper Tubes - Alternative 1" },
-        { src: glassCandleJars, alt: "Paper Tubes - Alternative 2" },
-        { src: paperTubes, alt: "Paper Tubes - Main" },
     ];
 
     useEffect(() => {

@@ -37,10 +37,6 @@ const VinylRecordMailers = () => {
 
     const productImages = [
         { src: heroImg, alt: "Vinyl Record Mailers - Main View" },
-        { src: heroImg, alt: "Vinyl Record Mailers - Side Angle" },
-        { src: heroImg, alt: "Vinyl Record Mailers - Open Box View" },
-        { src: heroImg, alt: "Vinyl Record Mailers - Detail Shot" },
-        { src: heroImg, alt: "Vinyl Record Mailers - Lifestyle Shot" },
     ];
 
     return (
@@ -149,7 +145,7 @@ const VinylRecordMailers = () => {
                                 />
                             </div>
 
-                            <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
+                            {productImages.length > 1 && <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
                                 {productImages.map((image, index) => (
                                     <button
                                         key={index}
@@ -166,7 +162,7 @@ const VinylRecordMailers = () => {
                                         />
                                     </button>
                                 ))}
-                            </div>
+                            </div>}
                         </div>
 
                         <div className="lg:col-span-5 lg:sticky lg:top-24">

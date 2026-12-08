@@ -38,10 +38,6 @@ const KraftBags = () => {
 
     const productImages = [
         { src: kraftBags, alt: "Kraft Bags - Retail Shopping" },
-        { src: kraftBags, alt: "Kraft Bags - Twisted Handle Detail" },
-        { src: kraftBags, alt: "Kraft Bags - Various Sizes" },
-        { src: kraftBags, alt: "Kraft Bags - Bottom Reinforcement" },
-        { src: kraftBags, alt: "Kraft Bags - Lifestyle View" },
     ];
 
     return (
@@ -97,7 +93,7 @@ const KraftBags = () => {
                                     className="w-full h-full object-contain p-8 transition-transform duration-500 group-hover:scale-105"
                                 />
                             </div>
-                            <div className="grid grid-cols-5 gap-2">
+                            {productImages.length > 1 && <div className="grid grid-cols-5 gap-2">
                                 {productImages.map((img, idx) => (
                                     <button
                                         key={idx}
@@ -108,7 +104,7 @@ const KraftBags = () => {
                                         <img src={img.src} alt={img.alt} className="w-full h-full object-cover" />
                                     </button>
                                 ))}
-                            </div>
+                            </div>}
                         </div>
 
                         {/* Product Info */}

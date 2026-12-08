@@ -30,7 +30,6 @@ const BrochureDisplayHolder = () => {
         { src: displayImg, alt: "Brochure Display - Retail Setup" },
         { src: counterImg, alt: "Brochure Display - Counter Placement" },
         { src: cardImg, alt: "Brochure Display - Cardboard Construction" },
-        { src: heroImg, alt: "Brochure Display - Detail View" },
     ];
 
     const faqs = [

@@ -39,10 +39,6 @@ const GableBoxesWithWindow = () => {
     const productTitle = "Gable Boxes With Window";
     const productImages = [
         { src: productHero, alt: "Gable Boxes With Window - Main View" },
-        { src: productHero, alt: "Gable Boxes With Window - Product Visibility" },
-        { src: productHero, alt: "Gable Boxes With Window - Detail View" },
-        { src: productHero, alt: "Gable Boxes With Window - Side View" },
-        { src: productHero, alt: "Gable Boxes With Window - Group View" },
     ];
 
     const overviewTitle = "Innovative Gable Boxes with Custom Window Cut-Outs";
@@ -158,7 +154,7 @@ const GableBoxesWithWindow = () => {
                                 />
                             </div>
 
-                            <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
+                            {productImages.length > 1 && <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
                                 {productImages.map((image, index) => (
                                     <button
                                         key={index}
@@ -175,7 +171,7 @@ const GableBoxesWithWindow = () => {
                                         />
                                     </button>
                                 ))}
-                            </div>
+                            </div>}
                         </div>
 
                         {/* RIGHT SIDE: Sticky Quote Form */}

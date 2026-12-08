@@ -39,10 +39,6 @@ const FoundationBoxes = () => {
 
     const productImages = [
         { src: mainFoundation, alt: "Custom Foundation Box - Elite Glass Display" },
-        { src: mainFoundation, alt: "Custom Foundation Box - Leak-Proof View" },
-        { src: mainFoundation, alt: "Custom Foundation Box - Matte Texture" },
-        { src: mainFoundation, alt: "Custom Foundation Box - Metallic Detail" },
-        { src: mainFoundation, alt: "Custom Foundation Box - Bulk Retail Set" },
     ];
 
 
@@ -162,8 +158,7 @@ const FoundationBoxes = () => {
                                 />
                             </div>
 
-                            {/* Thumbnail Row — 5 images, aligned to main image width */}
-                            <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
+                            {productImages.length > 1 && <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
                                 {productImages.map((image, index) => (
                                     <button
                                         key={index}
@@ -180,7 +175,7 @@ const FoundationBoxes = () => {
                                         />
                                     </button>
                                 ))}
-                            </div>
+                            </div>}
                         </div>
 
                         {/* RIGHT SIDE: Sticky Quote Form - Compact & Styled */}

@@ -83,7 +83,6 @@ const GlassSerumBottle = () => {
         { src: frostedSerum, alt: "Glass Serum Bottle - Frosted" },
         { src: amberSerum, alt: "Glass Serum Bottle - Amber" },
         { src: heroImage, alt: "Glass Serum Bottle - Main" },
-        { src: glassSerumBottle, alt: "Glass Serum Bottle - Premium" },
     ];
 
     useEffect(() => {

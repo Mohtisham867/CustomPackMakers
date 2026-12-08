@@ -23,9 +23,6 @@ const JewelryHangTags = () => {
     const overviewTitle = "Jewelry Hang Tags That Reflect the Value and Elegance of Your Pieces";
     const productImages = [
         { src: productHero, alt: "Jewelry Hang Tags - Main View" },
-        { src: productHero, alt: "Jewelry Hang Tags - Detail" },
-        { src: productHero, alt: "Jewelry Hang Tags - Luxury" },
-        { src: productHero, alt: "Jewelry Hang Tags - Printed" },
         { src: hangTagsHero, alt: "Jewelry Hang Tags - Lifestyle" },
     ];
     const faqs = [

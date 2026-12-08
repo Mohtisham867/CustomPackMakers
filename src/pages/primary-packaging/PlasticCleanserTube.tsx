@@ -75,9 +75,6 @@ const PlasticCleanserTube = () => {
     const productImages = [
         { src: plasticCleanserTube, alt: "Plastic Cleanser Tube - Premium" },
         { src: heroImage, alt: "Plastic Cleanser Tube - Hero" },
-        { src: plasticShampooBottle, alt: "Plastic Cleanser Tube - Alternative 1" },
-        { src: plasticLotionBottle, alt: "Plastic Cleanser Tube - Alternative 2" },
-        { src: plasticCleanserTube, alt: "Plastic Cleanser Tube - Main" },
     ];
 
     useEffect(() => {

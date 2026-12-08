@@ -60,10 +60,6 @@ const CustomHempCigaretteBoxes = () => {
 
     const productImages = [
         { src: productHero, alt: "Custom Hemp Cigarette Boxes Main" },
-        { src: productHero, alt: "Eco-friendly Hemp Packaging View" },
-        { src: productHero, alt: "Natural Kraft Hemp Box View" },
-        { src: productHero, alt: "Sustainable Hemp Cigarette Case" },
-        { src: productHero, alt: "Biodegradable Tobacco Box View" },
     ];
 
     useEffect(() => {
@@ -144,13 +140,13 @@ const CustomHempCigaretteBoxes = () => {
                             <div className="relative w-full max-w-lg mx-auto overflow-hidden rounded-lg shadow-sm border border-border bg-white" style={{ aspectRatio: '4/3' }}>
                                 <img src={productImages[selectedImage].src} alt={productImages[selectedImage].alt} className="w-full h-full object-cover" />
                             </div>
-                            <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
+                            {productImages.length > 1 && <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
                                 {productImages.map((img, i) => (
                                     <button key={i} onClick={() => setSelectedImage(i)} className={`relative w-full aspect-square overflow-hidden rounded-md border transition-all duration-200 ${selectedImage === i ? 'border-primary shadow-md ring-2 ring-primary/20' : 'border-slate-200 hover:border-slate-300'}`}>
                                         <img src={img.src} alt={`Thumbnail ${i + 1}`} className="w-full h-full object-cover" />
                                     </button>
                                 ))}
-                            </div>
+                            </div>}
                         </div>
                         <div className="lg:col-span-5 lg:sticky lg:top-24">
                             <Card className="shadow-lg border-slate-200 bg-slate-50/50 backdrop-blur-sm overflow-hidden">

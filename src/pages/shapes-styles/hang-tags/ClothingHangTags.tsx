@@ -23,9 +23,6 @@ const ClothingHangTags = () => {
     const overviewTitle = "Clothing Hang Tags That Elevate Your Apparel Brand at First Glance";
     const productImages = [
         { src: productHero, alt: "Clothing Hang Tags - Main View" },
-        { src: productHero, alt: "Clothing Hang Tags - Detail" },
-        { src: productHero, alt: "Clothing Hang Tags - Folded" },
-        { src: productHero, alt: "Clothing Hang Tags - Printed" },
         { src: hangTagsHero, alt: "Clothing Hang Tags - Lifestyle" },
     ];
     const faqs = [

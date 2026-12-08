@@ -37,9 +37,6 @@ const HalloweenWindowBoxes = () => {
 
     const productImages = [
         { src: productImg, alt: "Halloween Window Boxes - Main View" },
-        { src: productImg, alt: "Halloween Window Boxes - High Angle" },
-        { src: productImg, alt: "Halloween Window Boxes - Packaging Detail" },
-        { src: productImg, alt: "Halloween Window Boxes - Presentation" },
         { src: customHeroImage, alt: "Halloween Window Boxes - Lifestyle" },
     ];
 

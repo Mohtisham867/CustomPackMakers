@@ -62,10 +62,6 @@ const VinylStickers = () => {
 
   const productImages = [
     { src: heroImg, alt: "Vinyl Stickers - View 1" },
-    { src: heroImg, alt: "Vinyl Stickers - View 2" },
-    { src: heroImg, alt: "Vinyl Stickers - View 3" },
-    { src: heroImg, alt: "Vinyl Stickers - View 4" },
-    { src: heroImg, alt: "Vinyl Stickers - View 5" },
   ];
 
   return (
@@ -194,7 +190,7 @@ const VinylStickers = () => {
                 />
               </div>
 
-              <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
+              {productImages.length > 1 && <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
                 {productImages.map((image, index) => (
                   <button
                     key={index}
@@ -212,7 +208,7 @@ const VinylStickers = () => {
                     />
                   </button>
                 ))}
-              </div>
+              </div>}
             </div>
 
             {/* Quote Card */}

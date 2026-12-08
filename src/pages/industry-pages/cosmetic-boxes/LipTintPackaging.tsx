@@ -39,10 +39,6 @@ const LipTintPackaging = () => {
 
     const productImages = [
         { src: mainLipTint, alt: "Custom Lip Tint Package - Chic Front" },
-        { src: mainLipTint, alt: "Custom Lip Tint Package - Leak-Proof View" },
-        { src: mainLipTint, alt: "Custom Lip Tint Package - Glossy Finish" },
-        { src: mainLipTint, alt: "Custom Lip Tint Package - Detail Texture" },
-        { src: mainLipTint, alt: "Custom Lip Tint Package - Retail Setup" },
     ];
 
 
@@ -162,8 +158,7 @@ const LipTintPackaging = () => {
                                 />
                             </div>
 
-                            {/* Thumbnail Row — 5 images, aligned to main image width */}
-                            <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
+                            {productImages.length > 1 && <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
                                 {productImages.map((image, index) => (
                                     <button
                                         key={index}
@@ -180,7 +175,7 @@ const LipTintPackaging = () => {
                                         />
                                     </button>
                                 ))}
-                            </div>
+                            </div>}
                         </div>
 
                         {/* RIGHT SIDE: Sticky Quote Form - Compact & Styled */}

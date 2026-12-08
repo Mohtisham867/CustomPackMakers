@@ -37,9 +37,6 @@ const DankVapePackaging = () => {
 
     const productImages = [
         { src: productImage, alt: "Dank Vape Packaging - Main View" },
-        { src: productImage, alt: "Dank Vape Packaging - Side Angle" },
-        { src: productImage, alt: "Dank Vape Packaging - Open Box View" },
-        { src: productImage, alt: "Dank Vape Packaging - Detail Shot" },
         { src: heroImage, alt: "Dank Vape Packaging - Lifestyle Shot" },
     ];
 

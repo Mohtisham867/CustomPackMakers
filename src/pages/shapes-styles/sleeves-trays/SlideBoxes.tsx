@@ -16,24 +16,14 @@ import { RelatedProductSleevesTrays } from "@/components/RelatedProductSleevesTr
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { Plus, Minus } from "lucide-react";
 
-import heroImage from "@/assets/industry/apparel-boxes/custom-shoe-boxes.webp";
-import img1 from "@/assets/industry/apparel-boxes/shoe-boxes/shoe 1.webp";
-import img2 from "@/assets/industry/apparel-boxes/shoe-boxes/shoe 2.webp";
-import img3 from "@/assets/industry/apparel-boxes/shoe-boxes/shoe 3.webp";
-import img4 from "@/assets/industry/apparel-boxes/shoe-boxes/shoe-4.webp";
-import img5 from "@/assets/industry/apparel-boxes/shoe-boxes/deferent.webp";
-import imgHero from "@/assets/industry/apparel-boxes/shoe-boxes/shoe 5.webp";
+import productImage from "@/assets/shape-style/sleeves-and-trays/slide-boxes.webp";
 import FAQimage from "@/assets/FAQ-image.webp";
 
 const SlideBoxes = () => {
     const [selectedImage, setSelectedImage] = useState(0);
 
     const productImages = [
-        { src: img1, alt: "Slide Boxes - Main View" },
-        { src: img2, alt: "Slide Boxes - Side Angle" },
-        { src: img3, alt: "Slide Boxes - Open Box View" },
-        { src: img4, alt: "Slide Boxes - Detail Shot" },
-        { src: imgHero, alt: "Slide Boxes - Lifestyle Shot" },
+        { src: productImage, alt: "Slide Boxes - Main View" },
     ];
 
     return (
@@ -99,7 +89,7 @@ const SlideBoxes = () => {
                         <div className="lg:col-span-5 relative w-full h-[300px] md:h-[400px] overflow-hidden rounded-xl shadow-2xl bg-muted group">
                             <div className="absolute inset-0 bg-gradient-to-br from-gray-100 to-gray-200">
                                 <img
-                                    src={imgHero}
+                                    src={productImage}
                                     alt="Slide Boxes Hero"
                                     className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
                                 />
@@ -137,7 +127,7 @@ const SlideBoxes = () => {
                                 />
                             </div>
 
-                            <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
+                            {productImages.length > 1 && <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
                                 {productImages.map((image, index) => (
                                     <button
                                         key={index}
@@ -151,7 +141,7 @@ const SlideBoxes = () => {
                                         />
                                     </button>
                                 ))}
-                            </div>
+                            </div>}
                         </div>
 
                         <div className="lg:col-span-5 lg:sticky lg:top-24">
@@ -323,7 +313,7 @@ const SlideBoxes = () => {
                         <div className="relative flex items-center justify-center py-8">
                             <div className="relative w-full max-w-[480px] rounded-3xl overflow-hidden shadow-2xl" style={{ aspectRatio: '1/1' }}>
                                 <img
-                                    src={heroImage}
+                                    src={productImage}
                                     alt="Premium Custom Packaging"
                                     className="w-full h-full object-cover"
                                 />
@@ -346,7 +336,7 @@ const SlideBoxes = () => {
                         <div className="relative group">
                             <div className="relative aspect-[4/3] w-full overflow-hidden rounded-[2.5rem] border border-primary/20 shadow-2xl transform transition-transform duration-700 hover:scale-[1.02]">
                                 <img
-                                    src={img5}
+                                    src={productImage}
                                     alt="Differentiate Your Brand"
                                     className="w-full h-full object-cover"
                                 />

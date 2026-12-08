@@ -31,10 +31,6 @@ import { Plus, Minus } from "lucide-react";
 
 // Product images
 import holographicMylarBags from "@/assets/material/holographic-boxes/holographic-mylar-bags.webp";
-import placeholder1 from "@/assets/material/holographic-boxes/holographic-boxes-hero.webp";
-import placeholder2 from "@/assets/material/holographic-boxes/holographic-mylar-bags.webp";
-import placeholder3 from "@/assets/material/holographic-boxes/holographic-bags.webp";
-import placeholder4 from "@/assets/material/holographic-boxes/holographic-foiling-boxes.webp";
 
 // FAQ image
 import FAQimage from "@/assets/FAQ-image.webp";
@@ -44,10 +40,6 @@ const HolographicMylarBagsMaterial = () => {
 
     const productImages = [
         { src: holographicMylarBags, alt: "Custom Holographic Mylar Bags - Main View" },
-        { src: placeholder1, alt: "Custom Holographic Mylar Bags - Angle" },
-        { src: placeholder2, alt: "Custom Holographic Mylar Bags - Detail" },
-        { src: placeholder3, alt: "Custom Holographic Mylar Bags - Close up" },
-        { src: placeholder4, alt: "Custom Holographic Mylar Bags - Lifestyle" },
     ];
 
     return (
@@ -168,8 +160,7 @@ const HolographicMylarBagsMaterial = () => {
                                 />
                             </div>
 
-                            {/* Thumbnail Row — 5 images, aligned to main image width */}
-                            <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
+                            {productImages.length > 1 && <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
                                 {productImages.map((image, index) => (
                                     <button
                                         key={index}
@@ -186,7 +177,7 @@ const HolographicMylarBagsMaterial = () => {
                                         />
                                     </button>
                                 ))}
-                            </div>
+                            </div>}
                         </div>
 
                         {/* RIGHT SIDE: Sticky Quote Form - Compact & Styled */}

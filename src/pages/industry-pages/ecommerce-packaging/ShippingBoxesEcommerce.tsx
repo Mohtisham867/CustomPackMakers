@@ -37,10 +37,6 @@ const ShippingBoxesEcommerce = () => {
 
     const productImages = [
         { src: productHero, alt: "Shipping Boxes - Main View" },
-        { src: productHero, alt: "Shipping Boxes - Side Angle" },
-        { src: productHero, alt: "Shipping Boxes - Open Box View" },
-        { src: productHero, alt: "Shipping Boxes - Detail Shot" },
-        { src: productHero, alt: "Shipping Boxes - Lifestyle Shot" },
     ];
 
     return (
@@ -141,7 +137,7 @@ const ShippingBoxesEcommerce = () => {
                                     className="w-full h-full object-cover"
                                 />
                             </div>
-                            <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
+                            {productImages.length > 1 && <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
                                 {productImages.map((image, index) => (
                                     <button
                                         key={index}
@@ -158,7 +154,7 @@ const ShippingBoxesEcommerce = () => {
                                         />
                                     </button>
                                 ))}
-                            </div>
+                            </div>}
                         </div>
 
                         <div className="lg:col-span-5 lg:sticky lg:top-24">

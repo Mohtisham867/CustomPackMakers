@@ -40,10 +40,6 @@ const DeliveryBoxes = () => {
     // Product images for gallery
     const productImages = [
         { src: heroImage, alt: "Delivery Boxes - Main View" },
-        { src: heroImage, alt: "Delivery Boxes - Stacked View" },
-        { src: heroImage, alt: "Delivery Boxes - Open Box View" },
-        { src: heroImage, alt: "Delivery Boxes - Detail Shot" },
-        { src: heroImage, alt: "Delivery Boxes - Custom Branding" },
     ];
 
     return (
@@ -155,7 +151,7 @@ const DeliveryBoxes = () => {
                                     className="w-full h-full object-cover"
                                 />
                             </div>
-                            <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
+                            {productImages.length > 1 && <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
                                 {productImages.map((image, index) => (
                                     <button
                                         key={index}
@@ -172,7 +168,7 @@ const DeliveryBoxes = () => {
                                         />
                                     </button>
                                 ))}
-                            </div>
+                            </div>}
                         </div>
 
                         <div className="lg:col-span-5 lg:sticky lg:top-24">

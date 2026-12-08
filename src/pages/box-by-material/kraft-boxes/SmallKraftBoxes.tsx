@@ -38,10 +38,6 @@ const SmallKraftBoxes = () => {
 
     const productImages = [
         { src: smallKraftHero, alt: "Small Kraft Boxes - Jewelry Style" },
-        { src: smallKraftHero, alt: "Small Kraft Boxes - Keepsake View" },
-        { src: smallKraftHero, alt: "Small Kraft Boxes - Texture Detailed" },
-        { src: smallKraftHero, alt: "Small Kraft Boxes - Stacked Unit" },
-        { src: smallKraftHero, alt: "Small Kraft Boxes - Gift Set View" },
     ];
 
     return (
@@ -158,7 +154,7 @@ const SmallKraftBoxes = () => {
                                     className="w-full h-full object-cover"
                                 />
                             </div>
-                            <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
+                            {productImages.length > 1 && <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
                                 {productImages.map((image, index) => (
                                     <button
                                         key={index}
@@ -175,7 +171,7 @@ const SmallKraftBoxes = () => {
                                         />
                                     </button>
                                 ))}
-                            </div>
+                            </div>}
                         </div>
 
                         {/* RIGHT SIDE: Sticky Quote Form */}

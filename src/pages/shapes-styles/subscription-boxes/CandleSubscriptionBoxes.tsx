@@ -35,10 +35,6 @@ const CandleSubscriptionBoxes = () => {
 
     const productImages = [
         { src: heroImage, alt: "Candle Subscription Boxes - Main View" },
-        { src: heroImage, alt: "Candle Subscription Boxes - Interior View" },
-        { src: heroImage, alt: "Candle Subscription Boxes - Open Box" },
-        { src: heroImage, alt: "Candle Subscription Boxes - Detail Shot" },
-        { src: heroImage, alt: "Candle Subscription Boxes - Lifestyle" },
     ];
 
     return (
@@ -155,7 +151,7 @@ const CandleSubscriptionBoxes = () => {
                                 />
                             </div>
 
-                            <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
+                            {productImages.length > 1 && <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
                                 {productImages.map((image, index) => (
                                     <button
                                         key={index}
@@ -172,7 +168,7 @@ const CandleSubscriptionBoxes = () => {
                                         />
                                     </button>
                                 ))}
-                            </div>
+                            </div>}
                         </div>
 
                         {/* RIGHT SIDE: Quote Form */}

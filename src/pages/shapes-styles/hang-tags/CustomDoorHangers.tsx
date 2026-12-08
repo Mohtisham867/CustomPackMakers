@@ -39,9 +39,6 @@ const CustomDoorHangers = () => {
 
     const productImages = [
         { src: productHero, alt: "Custom Door Hangers - Main View" },
-        { src: productHero, alt: "Custom Door Hangers - Detail" },
-        { src: productHero, alt: "Custom Door Hangers - Die Cut" },
-        { src: productHero, alt: "Custom Door Hangers - Printed" },
         { src: hangTagsHero, alt: "Custom Door Hangers - Lifestyle" },
     ];
 

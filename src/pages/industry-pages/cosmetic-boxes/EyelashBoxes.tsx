@@ -39,10 +39,6 @@ const EyelashBoxes = () => {
 
     const productImages = [
         { src: mainEyelash, alt: "Custom Eyelash Box - Luxury Front" },
-        { src: mainEyelash, alt: "Custom Eyelash Box - Window Display" },
-        { src: mainEyelash, alt: "Custom Eyelash Box - Internal Tray" },
-        { src: mainEyelash, alt: "Custom Eyelash Box - Foil Logo" },
-        { src: mainEyelash, alt: "Custom Eyelash Box - Bulk Retail" },
     ];
 
 
@@ -162,8 +158,7 @@ const EyelashBoxes = () => {
                                 />
                             </div>
 
-                            {/* Thumbnail Row — 5 images, aligned to main image width */}
-                            <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
+                            {productImages.length > 1 && <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
                                 {productImages.map((image, index) => (
                                     <button
                                         key={index}
@@ -180,7 +175,7 @@ const EyelashBoxes = () => {
                                         />
                                     </button>
                                 ))}
-                            </div>
+                            </div>}
                         </div>
 
                         {/* RIGHT SIDE: Sticky Quote Form - Compact & Styled */}

@@ -30,7 +30,6 @@ const CardboardDisplayBoxes = () => {
         { src: displayImg, alt: "Retail Cardboard Packaging - Shelf Ready" },
         { src: productImg, alt: "Sustainable Product Display - Detail" },
         { src: countertopImg, alt: "Compact Cardboard Countertop Display" },
-        { src: heroImg, alt: "Custom Printed Cardboard Box - Flat View" },
     ];
 
     const faqs = [

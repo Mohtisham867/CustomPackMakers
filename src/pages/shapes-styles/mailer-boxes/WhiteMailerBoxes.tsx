@@ -37,10 +37,6 @@ const WhiteMailerBoxes = () => {
 
     const productImages = [
         { src: heroImg, alt: "White Mailer Boxes - Main View" },
-        { src: heroImg, alt: "White Mailer Boxes - Side Angle" },
-        { src: heroImg, alt: "White Mailer Boxes - Open Box View" },
-        { src: heroImg, alt: "White Mailer Boxes - Detail Shot" },
-        { src: heroImg, alt: "White Mailer Boxes - Lifestyle Shot" },
     ];
 
     return (
@@ -149,7 +145,7 @@ const WhiteMailerBoxes = () => {
                                 />
                             </div>
 
-                            <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
+                            {productImages.length > 1 && <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
                                 {productImages.map((image, index) => (
                                     <button
                                         key={index}
@@ -166,7 +162,7 @@ const WhiteMailerBoxes = () => {
                                         />
                                     </button>
                                 ))}
-                            </div>
+                            </div>}
                         </div>
 
                         <div className="lg:col-span-5 lg:sticky lg:top-24">

@@ -75,9 +75,6 @@ const PlasticLotionBottle = () => {
     const productImages = [
         { src: plasticLotionBottle, alt: "Plastic Lotion Bottle - Premium" },
         { src: heroImage, alt: "Plastic Lotion Bottle - Hero" },
-        { src: plasticShampooBottle, alt: "Plastic Lotion Bottle - Alternative 1" },
-        { src: jarsWithPump, alt: "Plastic Lotion Bottle - Alternative 2" },
-        { src: plasticLotionBottle, alt: "Plastic Lotion Bottle - Main" },
     ];
 
     useEffect(() => {
