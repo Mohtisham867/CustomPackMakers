@@ -123,7 +123,7 @@ const PaperBagsWithHandles = () => {
                         Industry-Leading Paper Bags With Handles
                     </h2>
                     <div className="text-muted-foreground leading-relaxed text-[15px] space-y-4 max-w-5xl">
-                        <p>Discover our premium custom paper bags manufactured precisely to elevate your brand presence effortlessly. Combining heavy-duty reinforced materials, breathtaking full-color custom printing, and stunning luxury finishes, we ensure maximum consumer impact and reliable structural durability universally. Our precision-engineered bags deliver sustainable packaging solutions that perfectly adapt to upscale retail environments, extensive corporate gifting, and demanding foodservice operations flawlessly. We utilize exclusive kraft materials rigorously tested for absolute endurance. Ultimately, our custom printed paper carriers completely transform your standard packaging strategy into a phenomenal marketing asset capturing continuous consumer attention naturally.</p>
+                        <p>These bags are designed for shop purchases held by flat or twisted paper handles. Use your packed dimensions to determine the finished bag size.</p>
                     </div>
                 </div>
             </section>
@@ -273,9 +273,7 @@ const PaperBagsWithHandles = () => {
                                     <h3 className="text-lg font-bold text-slate-900 mb-2 tracking-tight">
                                         Exceptional Material Endurance
                                     </h3>
-                                    <p className="text-sm text-slate-500 leading-relaxed">
-                                        We engineer every single bag utilizing exceedingly robust premium kraft materials alongside highly fortified structural adhesives perfectly. This exceptional construction guarantees maximum load bearing capacity, thoroughly eliminating any frustrating tearing risks during rigorous transit universally.
-                                    </p>
+                                    <p className="text-sm text-slate-500 leading-relaxed">Check handle comfort and reinforcement with a packed sample.</p>
                                 </div>
                             </div>
 
@@ -294,9 +292,7 @@ const PaperBagsWithHandles = () => {
                                     <h3 className="text-lg font-bold text-slate-900 mb-2 tracking-tight">
                                         Exquisite Visual Finishes
                                     </h3>
-                                    <p className="text-sm text-slate-500 leading-relaxed">
-                                        Customize your phenomenal carriers utilizing spectacular high-resolution printing alongside magnificent hot foil stamping and elegant spot UV coatings beautifully. These striking visual configurations immediately capture consumer attention, instantly elevating your perceived product value dramatically.
-                                    </p>
+                                    <p className="text-sm text-slate-500 leading-relaxed">Leave clearance around the handle attachment points when placing a large logo.</p>
                                 </div>
                             </div>
 
@@ -315,9 +311,7 @@ const PaperBagsWithHandles = () => {
                                     <h3 className="text-lg font-bold text-slate-900 mb-2 tracking-tight">
                                         Unmatched Sustainability Standards
                                     </h3>
-                                    <p className="text-sm text-slate-500 leading-relaxed">
-                                        Our specialized manufacturing heavily utilizes completely biodegradable substrates paired directly alongside premium eco-friendly soy-based inks responsibly. This proactive packaging approach significantly minimizes overall ecological footprints while perfectly aligning your corporate identity securely alongside modern consumer expectations.
-                                    </p>
+                                    <p className="text-sm text-slate-500 leading-relaxed">Ask how the finished bag for shop purchases held by flat or twisted paper handles can be disposed of locally. Check how coatings, windows or other additions affect the options.</p>
                                 </div>
                             </div>
                         </div>
@@ -373,9 +367,7 @@ const PaperBagsWithHandles = () => {
                             <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight">
                                 Transform Conventional Carries into <span className="text-primary">Stunning Billboards</span>
                             </h2>
-                            <p className="text-base text-slate-600 leading-relaxed max-w-xl">
-                                Never underestimate the phenomenal marketing potential inherently contained within premium custom packaging. Our elite team crafts stunning custom paper bags expertly designed precisely to differentiate your specific products instantly across highly competitive retail landscapes. By deploying gorgeous ultra-high-resolution custom graphics seamlessly alongside luxurious tactile structural finishes, we effectively guarantee your branded bags aggressively demand consumer attention effortlessly. Step away definitively from completely forgettable generic paper carriers immediately and enthusiastically upgrade toward flawlessly manufactured masterpieces rigorously engineered to captivate audiences entirely, ensuring your unique brand story dominates every single transaction beautifully.
-                            </p>
+                            <p className="text-base text-slate-600 leading-relaxed max-w-xl">When requesting a quote for shop purchases held by flat or twisted paper handles, include the bag measurements, expected order quantity and details of how you close or carry the bag.</p>
                         </div>
                     </div>
                 </div>

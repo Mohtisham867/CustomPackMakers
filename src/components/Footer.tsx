@@ -1,4 +1,4 @@
-import { Package, Mail, Phone, MapPin, Facebook, Twitter, Instagram, Linkedin, ShieldCheck, Star, Award, CreditCard } from "lucide-react";
+import { Package, Mail, ShieldCheck, Star, Award, CreditCard } from "lucide-react";
 import logo from "@/assets/logo.webp";
 import googleReviewsBadge from "@/assets/google_reviews_badge.webp";
 import trustpilotBadge from "@/assets/trustpilot_reviews_badge.webp";
@@ -22,20 +22,6 @@ export const Footer = () => {
             <p className="text-muted-foreground text-sm leading-relaxed">
               CustomPackMakers makes printed boxes for retail, shipping, and gifts. Choose the size, material, and finish that suit your product.
             </p>
-            <div className="flex gap-3 pt-2">
-              <a href="#" className="bg-white border border-border hover:border-primary hover:text-primary p-2 rounded-lg transition-all duration-300 shadow-sm hover:shadow-md">
-                <Facebook className="h-5 w-5" />
-              </a>
-              <a href="#" className="bg-white border border-border hover:border-primary hover:text-primary p-2 rounded-lg transition-all duration-300 shadow-sm hover:shadow-md">
-                <Twitter className="h-5 w-5" />
-              </a>
-              <a href="#" className="bg-white border border-border hover:border-primary hover:text-primary p-2 rounded-lg transition-all duration-300 shadow-sm hover:shadow-md">
-                <Instagram className="h-5 w-5" />
-              </a>
-              <a href="#" className="bg-white border border-border hover:border-primary hover:text-primary p-2 rounded-lg transition-all duration-300 shadow-sm hover:shadow-md">
-                <Linkedin className="h-5 w-5" />
-              </a>
-            </div>
           </div>
 
           {/* Quick Links */}
@@ -44,8 +30,8 @@ export const Footer = () => {
             <ul className="space-y-2 text-sm">
               <li><Link to="/" className="block py-2 text-muted-foreground hover:text-primary hover:translate-x-1 transition-all">Home</Link></li>
               <li><Link to="/packaging-hub" className="block py-2 text-muted-foreground hover:text-primary hover:translate-x-1 transition-all">Packaging Hub</Link></li>
-              <li><Link to="/insights" className="block py-2 text-muted-foreground hover:text-primary hover:translate-x-1 transition-all">Insights</Link></li>
-              <li><Link to="/contact" className="block py-2 text-muted-foreground hover:text-primary hover:translate-x-1 transition-all">Contact Us</Link></li>
+              <li><Link to="/packaging-hub#knowledge-center" className="block py-2 text-muted-foreground hover:text-primary hover:translate-x-1 transition-all">Insights</Link></li>
+              <li><a href="mailto:sales@custompackmakers.com" className="block py-2 text-muted-foreground hover:text-primary hover:translate-x-1 transition-all">Contact Us</a></li>
               <li><Link to="/privacy-policy" className="block py-2 text-muted-foreground hover:text-primary hover:translate-x-1 transition-all">Privacy Policy</Link></li>
               {/* <li><Link to="/terms-of-service" className="block py-2 text-muted-foreground hover:text-primary hover:translate-x-1 transition-all">Terms of Service</Link></li> */}
               {/* <li><a href="#quote" className="block py-2 text-muted-foreground hover:text-primary hover:translate-x-1 transition-all">Get a Quote</a></li> */}
@@ -56,11 +42,11 @@ export const Footer = () => {
           <div className="space-y-4">
             <h3 className="font-bold text-lg">Popular Products</h3>
             <ul className="space-y-2 text-sm">
-              <li><Link to="/categories/candle-boxes" className="block py-2 text-muted-foreground hover:text-primary hover:translate-x-1 transition-all">Candle Boxes</Link></li>
-              <li><Link to="/categories/display-boxes" className="block py-2 text-muted-foreground hover:text-primary hover:translate-x-1 transition-all">Display Boxes</Link></li>
-              <li><Link to="/categories/mailer-boxes" className="block py-2 text-muted-foreground hover:text-primary hover:translate-x-1 transition-all">Mailer Boxes</Link></li>
-              <li><Link to="/categories/soap-boxes" className="block py-2 text-muted-foreground hover:text-primary hover:translate-x-1 transition-all">Soap Boxes</Link></li>
-              <li><Link to="/categories/tuck-boxes" className="block py-2 text-muted-foreground hover:text-primary hover:translate-x-1 transition-all">Tuck Boxes</Link></li>
+              <li><Link to="/industries/candle-boxes" className="block py-2 text-muted-foreground hover:text-primary hover:translate-x-1 transition-all">Candle Boxes</Link></li>
+              <li><Link to="/industries/display-boxes" className="block py-2 text-muted-foreground hover:text-primary hover:translate-x-1 transition-all">Display Boxes</Link></li>
+              <li><Link to="/industries/mailer-boxes" className="block py-2 text-muted-foreground hover:text-primary hover:translate-x-1 transition-all">Mailer Boxes</Link></li>
+              <li><Link to="/industries/soap-boxes" className="block py-2 text-muted-foreground hover:text-primary hover:translate-x-1 transition-all">Soap Boxes</Link></li>
+              <li><Link to="/industries/tuck-boxes" className="block py-2 text-muted-foreground hover:text-primary hover:translate-x-1 transition-all">Tuck Boxes</Link></li>
             </ul>
           </div>
 
@@ -68,20 +54,6 @@ export const Footer = () => {
           <div className="space-y-4">
             <h3 className="font-bold text-lg">Contact Us</h3>
             <ul className="space-y-3 text-sm">
-              <li className="flex items-start gap-3 py-1">
-                <div className="bg-primary/10 p-2 rounded-full shrink-0">
-                  <MapPin className="h-4 w-4 text-primary" />
-                </div>
-                <span className="text-muted-foreground mt-1">123 Packaging Street, Design City, DC 12345</span>
-              </li>
-              <li className="flex items-center gap-3 py-1">
-                <div className="bg-primary/10 p-2 rounded-full shrink-0">
-                  <Phone className="h-4 w-4 text-primary" />
-                </div>
-                <a href="tel:+15551234567" className="text-muted-foreground hover:text-primary transition-colors py-1">
-                  +1 (555) 123-4567
-                </a>
-              </li>
               <li className="flex items-center gap-3 py-1">
                 <div className="bg-primary/10 p-2 rounded-full shrink-0">
                   <Mail className="h-4 w-4 text-primary" />

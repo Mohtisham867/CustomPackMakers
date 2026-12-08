@@ -290,9 +290,7 @@ const StraightTuckWithCustomizeWindow = () => {
                                 </div>
                                 <div>
                                     <h3 className="text-lg font-bold text-slate-900 mb-2 tracking-tight">Tailored Perfection</h3>
-                                    <p className="text-sm text-slate-500 leading-relaxed">
-                                        No two footwear lines are identical, and neither are our solutions. We engineer <strong>custom branded footwear packaging</strong> to your exact SKU dimensions, with precision-cut tissue inserts, heel cradles, and bespoke structural forms that eliminate movement and protect finish. Your brand's packaging spec, executed flawlessly at scale.
-                                    </p>
+                                    <p className="text-sm text-slate-500 leading-relaxed">Position the window on the display face and put both tuck flaps along the opposite panel. Check that the contents stay aligned with the cutout after handling.</p>
                                 </div>
                             </div>
                             <div className="w-full h-px bg-slate-100" />
@@ -306,9 +304,7 @@ const StraightTuckWithCustomizeWindow = () => {
                                 </div>
                                 <div>
                                     <h3 className="text-lg font-bold text-slate-900 mb-2 tracking-tight">Eco-Friendly Elegance</h3>
-                                    <p className="text-sm text-slate-500 leading-relaxed">
-                                        Today's footwear buyers expect sustainability without sacrificing premium aesthetics. Our FSC-certified, recyclable <strong>wholesale apparel boxes</strong> deliver the same luxury look and structural performance, while reducing your brand's environmental footprint and meeting the ESG expectations of modern retail partners and conscious consumers.
-                                    </p>
+                                    <p className="text-sm text-slate-500 leading-relaxed">Leave room for the copy below or beside the window and keep important artwork clear of the die cut.</p>
                                 </div>
                             </div>
                         </div>
@@ -351,9 +347,7 @@ const StraightTuckWithCustomizeWindow = () => {
                             <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight">
                                 Differentiate Your <span className="text-primary">Straight Tuck</span> From Others
                             </h2>
-                            <p className="text-base text-slate-600 leading-relaxed max-w-xl">
-                                At CustomPackMakers, we understand that your packaging is the first physical touchpoint for your customers. To ensure your brand stands out, we utilize state-of-the-art manufacturing processes combined with premium offset and digital printing techniques. Our team of experts works closely with you to determine the perfect box dimensions, ensuring a snug fit and maximum protection. By integrating distinctive features like custom textures, high-end finishes, and sustainable materials, we help you create a world-class unboxing experience that builds lasting brand loyalty and drives repeat purchases.
-                            </p>
+                            <p className="text-base text-slate-600 leading-relaxed max-w-xl">For straight tuck with customize window, review a fully printed prototype so you can check your opening instructions and artwork against the fold lines.</p>
                         </div>
                     </div>
                 </div>

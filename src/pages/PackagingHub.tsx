@@ -164,11 +164,7 @@ const PackagingHub = () => {
                             variant="outline"
                             className="text-black border-black/20 hover:bg-white/10 hover:text-white px-10 py-7 rounded-full text-lg backdrop-blur-sm transition-all hover:scale-105"
                             onClick={() => {
-                                const searchInput = document.getElementById('search-input');
-                                if (searchInput) {
-                                    searchInput.focus();
-                                    searchInput.scrollIntoView({ behavior: 'smooth', block: 'center' });
-                                }
+                                document.getElementById('browse-products')?.scrollIntoView({ behavior: 'smooth' });
                             }}
                         >
                             Browse Products
@@ -197,7 +193,7 @@ const PackagingHub = () => {
             </div>
 
             {/* Main Knowledge Center Components */}
-            <main>
+            <main id="knowledge-center" className="scroll-mt-40">
                 <PackagingGuide />
                 <BoxAnatomy />
                 <PrintingTechnologies />
@@ -206,7 +202,7 @@ const PackagingHub = () => {
                 <Sustainability />
 
                 {/* Browse Products Section */}
-                <section className="py-24 bg-white">
+                <section id="browse-products" className="scroll-mt-40 py-24 bg-white">
                     <div className="container mx-auto px-4">
                         <div className="text-center mb-16">
                             <h2 className="text-4xl font-bold text-slate-900 mb-4">Browse by Category</h2>

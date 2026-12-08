@@ -4,7 +4,7 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { toast } from "sonner";
-import emailjs from "@emailjs/browser";
+import { emailDraftMessage, submitQuoteRequest } from "@/lib/quote-request";
 
 export const QuoteForm = () => {
   const [isSubmitting, setIsSubmitting] = useState(false);
@@ -33,11 +33,13 @@ export const QuoteForm = () => {
     try {
       // Prepare template parameters for large form
       const templateParams = {
-        to_email: import.meta.env.VITE_RECEIVER_EMAIL,
         from_name: formData.name,
         from_email: formData.email,
         phone_number: formData.phone,
         material: formData.materials || "N/A",
+        company_name: formData.companyName,
+        card_thickness: formData.cardThickness,
+        extra_finishing: formData.extraFinishing,
         dimensions: `${formData.length || "N/A"} x ${formData.width || "N/A"} x ${formData.height || "N/A"} ${formData.dimensionUnit || ""}`.trim(),
         printing: formData.printingSides || "N/A",
         lamination: formData.glossyLamination || "N/A",
@@ -45,12 +47,11 @@ export const QuoteForm = () => {
         message: formData.message || "No additional message",
       };
 
-      await emailjs.send(
-        import.meta.env.VITE_EMAILJS_SERVICE_ID,
-        import.meta.env.VITE_EMAILJS_TEMPLATE_ID,
-        templateParams,
-        import.meta.env.VITE_EMAILJS_PUBLIC_KEY
-      );
+      const result = await submitQuoteRequest(templateParams, formData.file);
+      if (result === "draft") {
+        toast.info(emailDraftMessage);
+        return;
+      }
 
       toast.success("Quote request submitted! We'll contact you within 24 hours.");
 
@@ -84,7 +85,7 @@ export const QuoteForm = () => {
     const file = e.target.files?.[0];
     if (file) {
       setFormData({ ...formData, file });
-      toast.success(`File "${file.name}" attached successfully`);
+      toast.info(`Selected "${file.name}". Attach it to the email draft before sending.`);
     }
   };
 
