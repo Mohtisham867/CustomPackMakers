@@ -8,6 +8,7 @@ All colors MUST be HSL.
 
 @layer base {
   :root {
+    --site-header-height: 106px;
     --background: 0 0% 100%;
     --foreground: 210 24% 16%;
 
@@ -49,6 +50,12 @@ All colors MUST be HSL.
     --feature-2: 150 70% 45%;
     --feature-3: 280 70% 55%;
     --feature-4: 30 95% 55%;
+  }
+
+  @media (min-width: 768px) {
+    :root {
+      --site-header-height: 147px;
+    }
   }
 
   .dark {
@@ -93,6 +100,27 @@ All colors MUST be HSL.
   body {
     @apply bg-background text-foreground antialiased;
   }
+}
+
+/* Keep breadcrumb rows compact, including rows below listing-page banners. */
+div:has(> nav[aria-label="breadcrumb"]) {
+  padding-block: 0.375rem;
+}
+
+/* Reserve the fixed header height on pages that start with a breadcrumb. */
+[data-site-header] + div:has(> div > nav[aria-label="breadcrumb"]),
+[data-site-header] + main:has(> div > div > nav[aria-label="breadcrumb"]) {
+  margin-top: var(--site-header-height);
+}
+
+div:has(> div > nav[aria-label="breadcrumb"]) + :is(section, main):has(h1) {
+  padding-top: 0.75rem;
+}
+
+/* Bring an image that sits below the heading and description closer to the copy. */
+div:has(> div > nav[aria-label="breadcrumb"]) + :is(section, main) div:has(> h1) > :is(img, div:has(> img, > div > img)) {
+  margin-top: 1rem;
+  padding-top: 0;
 }
 
 @layer utilities {

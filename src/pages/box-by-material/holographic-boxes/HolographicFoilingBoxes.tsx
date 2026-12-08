@@ -454,7 +454,7 @@ const HolographicFoilingBoxesMaterial = () => {
                         <div className="relative group">
                             <div className="relative aspect-[4/3] w-full overflow-hidden rounded-[2.5rem] border border-primary/20 shadow-2xl transform transition-transform duration-700 hover:scale-[1.02]">
                                 <img
-                                    src={productImages[1].src}
+                                    src={holographicFoilingBoxes}
                                     alt="Differentiate Your Brand"
                                     className="w-full h-full object-cover"
                                 />

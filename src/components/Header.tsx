@@ -215,7 +215,7 @@ export const Header = () => {
     { label: "Custom Rigid Boxes", href: "/industries/rigid-boxes" },
   ];
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 bg-background">
+    <header data-site-header className="fixed top-0 left-0 right-0 z-50 bg-background">
       {/* Promotional Banner with Marquee */}
       <div className="bg-primary text-primary-foreground overflow-hidden relative h-[35px] flex items-center">
         <div className="flex animate-marquee whitespace-nowrap">
