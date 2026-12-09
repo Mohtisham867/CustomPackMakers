@@ -97,8 +97,8 @@ const EmptyVapeCartridgeBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 Custom <span className="text-primary">Empty Cartridge</span> Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom empty cartridge boxes with printed artwork.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Fit sealed product packs by length and width with empty cartridge boxes. Set aside clear space for product and label details.
                             </p>
                             <div className="pt-2">
                                 <Button

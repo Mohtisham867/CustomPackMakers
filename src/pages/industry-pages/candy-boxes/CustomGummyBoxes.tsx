@@ -90,8 +90,8 @@ const CustomGummyBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Custom</span> Gummy Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom gummy boxes with die-cut windows.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Sort sealed sweets by flavor and pack size with gummy boxes. Pick a print design for your range of sweets.
                             </p>
                             <div className="pt-2">
                                 <Button

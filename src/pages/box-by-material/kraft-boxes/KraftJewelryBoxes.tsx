@@ -87,8 +87,8 @@ const KraftJewelryBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Kraft</span> Jewelry Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Kraft jewelry boxes with fitted inserts.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Present small pieces on inserts that fit each set with kraft jewelry boxes. Choose a print layout that suits the kraft finish.
                             </p>
                             <div className="pt-2">
                                 <Button

@@ -88,8 +88,8 @@ const GiftBoxes = () => {
                             <h1 className="text-4xl md:text-5xl font-bold text-foreground">
                                 Gift Boxes
                             </h1>
-                            <p className="text-[16px] text-muted-foreground leading-relaxed">
-                                Printed gift boxes in rigid, drawer, and folding styles, sized for your items.
+                            <p className="text-[16px] text-muted-foreground leading-relaxed catalog-intro">
+                                Pack gifts in printed boxes sized for single items or sets. Check lid and insert options to see how each gift will sit inside.
                             </p>
                             <div className="pt-4 lg:pt-0">
                                 <div className="relative w-full max-w-[480px] h-[300px] overflow-hidden rounded-lg shadow-lg bg-muted mx-auto lg:mx-0">

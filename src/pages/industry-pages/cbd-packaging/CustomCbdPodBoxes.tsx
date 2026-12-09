@@ -85,8 +85,8 @@ const CustomCbdPodBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 Custom <span className="text-primary">CBD Pod</span> Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom CBD pod boxes with magnetic lids and child-resistant closure options.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use CBD pod boxes to size cartons around the sealed pod pack. Lay out the product name and label details before printing.
                             </p>
                             <div className="pt-2">
                                 <Button

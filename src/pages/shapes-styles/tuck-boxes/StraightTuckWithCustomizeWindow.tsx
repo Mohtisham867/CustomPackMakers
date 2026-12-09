@@ -82,8 +82,8 @@ const StraightTuckWithCustomizeWindow = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Straight Tuck</span> Window Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Straight tuck window boxes with a choice of sizes and finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use straight tuck window boxes to show part of the item through a front cutout. Check the product size and room inside the flaps.
                             </p>
                             <div className="pt-2">
                                 <Button

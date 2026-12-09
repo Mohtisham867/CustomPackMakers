@@ -87,8 +87,8 @@ const BubbleMailers = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Bubble</span> Mailers
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Bubble mailers with printed artwork.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose bubble mailers to send flat items with a layer of padding around them. Plan the artwork around the lid and fold lines.
                             </p>
                             <div className="pt-2">
                                 <Button

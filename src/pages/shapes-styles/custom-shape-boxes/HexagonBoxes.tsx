@@ -92,8 +92,8 @@ const HexagonBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Hexagon</span> Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Differentiate your products with the multifaceted elegance of hexagon boxes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose hexagon boxes to display goods in a carton with six printed sides. Check the usable space around the shape before ordering.
                             </p>
                             <div className="pt-2">
                                 <Button

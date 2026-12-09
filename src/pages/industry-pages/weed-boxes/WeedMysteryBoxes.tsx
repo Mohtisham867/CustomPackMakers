@@ -97,8 +97,8 @@ const WeedMysteryBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 Custom <span className="text-primary">Weed Mystery</span> Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom weed mystery boxes with child-resistant closure options and printed artwork.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use weed mystery boxes to pack surprise items together with room for a note. Plan space for each sealed item and its label.
                             </p>
                             <div className="pt-2">
                                 <Button

@@ -100,8 +100,8 @@ const FavorBoxes = () => {
                                 Custom <span className="text-primary">Favor</span> Boxes
                             </h1>
                             {/* STRICTLY 30-35 WORDS */}
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom favor boxes with a choice of sizes and finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose favor boxes to give each guest a small gift in its own pack. Leave room for tissue and a short card.
                             </p>
                             <div className="pt-2">
                                 <Button

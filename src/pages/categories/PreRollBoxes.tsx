@@ -85,8 +85,8 @@ const PreRollBoxes = () => {
                             <h1 className="text-4xl md:text-5xl font-bold text-foreground">
                                 Pre Roll Boxes
                             </h1>
-                            <p className="text-[16px] text-muted-foreground leading-relaxed">
-                                Custom cartons and inserts sized for individual pre-roll tubes or retail sets.
+                            <p className="text-[16px] text-muted-foreground leading-relaxed catalog-intro">
+                                Compare cartons, trays, and label formats for sealed pre-roll packs. Choose a size and layout that fit the number of items in each pack.
                             </p>
                             <div className="pt-4 lg:pt-0">
                                 <div className="relative w-full max-w-[480px] h-[300px] overflow-hidden rounded-lg shadow-lg bg-muted mx-auto lg:mx-0">

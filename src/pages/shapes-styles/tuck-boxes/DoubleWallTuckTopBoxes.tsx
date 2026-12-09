@@ -82,8 +82,8 @@ const DoubleWallTuckTopBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Double Wall</span> Tuck Top
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Double wall tuck top with a choice of sizes and finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Pack items in a box with folded side walls and a tuck lid. Plan the print to stay clear of the folds.
                             </p>
                             <div className="pt-2">
                                 <Button

@@ -92,8 +92,8 @@ const WhiteKraftBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">White</span> Kraft Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                White kraft boxes with a choice of sizes and finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose white kraft boxes to print bright colors against a pale paper surface. Use the kraft surface for your logo and product details.
                             </p>
                             <div className="pt-2">
                                 <Button

@@ -99,8 +99,8 @@ const CameraPackaging = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Camera</span> Packaging
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Camera packaging with a choice of sizes and finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use camera packaging to hold the camera body apart from cables and accessories. Mark the model and contents on the outer panel.
                             </p>
                             <div className="pt-2">
                                 <Button

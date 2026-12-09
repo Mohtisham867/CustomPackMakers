@@ -133,8 +133,8 @@ const CustomPreRollTubes = () => {
                             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground">
                                 Custom Pre Roll Tubes
                             </h1>
-                            <p className="text-[16px] text-muted-foreground leading-relaxed px-4 lg:px-0">
-                                Custom pre roll tubes with child-resistant closure options and printed artwork.
+                            <p className="text-[16px] text-muted-foreground leading-relaxed px-4 lg:px-0 catalog-intro">
+                                Match the tube length to each sealed pre-roll pack. Share the cap type and space for print when you ask about sizes.
                             </p>
                             <div className="pt-4 flex justify-center lg:justify-start">
                                 <div className="relative w-full max-w-[480px] h-[300px] overflow-hidden rounded-lg shadow-lg bg-muted flex items-center justify-center">

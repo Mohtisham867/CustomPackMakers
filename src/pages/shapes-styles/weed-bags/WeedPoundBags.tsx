@@ -102,8 +102,8 @@ const WeedPoundBags = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 Custom <span className="text-primary">Pound</span> Weed Bags
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Large-format, heavy-duty packaging for bulk storage and wholesale distribution.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use pound weed bags to size a pouch around the packs and their label details. Allow space for batch details and printed labels.
                             </p>
                             <div className="pt-2">
                                 <Button

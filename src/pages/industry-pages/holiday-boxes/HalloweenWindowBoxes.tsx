@@ -83,8 +83,8 @@ const HalloweenWindowBoxes = () => {
                                 Halloween <span className="text-primary">Window</span> Boxes
                             </h1>
                             {/* STRICTLY 30-35 WORDS */}
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                We manufacture frighteningly printed, structurally durable holiday packaging.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Show wrapped treats through a cutout with a Halloween shape. Leave a panel for the print and a spot for a tag.
                             </p>
                             <div className="pt-2">
                                 <Button size="lg" className="rounded-full bg-primary hover:bg-primary/90 text-primary-foreground px-8 py-6 text-lg font-medium shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300"

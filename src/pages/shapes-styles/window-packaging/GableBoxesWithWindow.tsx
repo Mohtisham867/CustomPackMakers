@@ -90,8 +90,8 @@ const GableBoxesWithWindow = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Gable Boxes</span> With Window
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Convenient carrier boxes matched with highly transparent front windows.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose gable boxes with window to show the contents through a cutout below the handle. Keep text and logos clear of the window edge.
                             </p>
                             <div className="pt-2">
                                 <Button

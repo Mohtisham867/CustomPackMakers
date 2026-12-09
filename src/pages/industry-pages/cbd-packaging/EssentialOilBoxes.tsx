@@ -85,8 +85,8 @@ const EssentialOilBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 Custom <span className="text-primary">Essential Oil</span> Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom essential oil boxes with printed artwork and folding paperboard.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use essential oil boxes to hold small bottles upright with room around the cap. Print the name and pack size on the carton.
                             </p>
                             <div className="pt-2">
                                 <Button

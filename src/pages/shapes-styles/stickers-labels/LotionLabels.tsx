@@ -118,8 +118,8 @@ const LotionLabels = () => {
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                 <span className="text-primary">Custom</span> Lotion Labels
               </h1>
-              <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                Custom lotion labels with printed artwork.
+              <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                Show scent names and product details on bottles with lotion labels. Choose an adhesive and label size for the surface.
               </p>
               <Button
                 size="lg"

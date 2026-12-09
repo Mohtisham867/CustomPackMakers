@@ -90,8 +90,8 @@ const PaperStickers = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Custom</span> Paper Stickers
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom paper stickers with printed artwork.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose paper stickers to seal wraps or add a printed mark to boxes. Pick the shape and finish that suit the pack.
                             </p>
                             <div className="pt-2">
                                 <Button

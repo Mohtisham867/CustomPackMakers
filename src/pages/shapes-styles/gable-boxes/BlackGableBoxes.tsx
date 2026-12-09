@@ -92,8 +92,8 @@ const BlackGableBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Black</span> Gable Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Black gable boxes with built-in handles and matte finish options.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use black gable boxes to carry small gifts in a handled box with a dark finish. Pick a base size that suits what goes inside.
                             </p>
                             <div className="pt-2">
                                 <Button

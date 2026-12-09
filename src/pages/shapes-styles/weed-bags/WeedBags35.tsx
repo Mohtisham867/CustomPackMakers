@@ -102,8 +102,8 @@ const WeedBags35 = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 Custom <span className="text-primary">3.5g</span> Weed Bags
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom 3.5g weed bags with a choice of sizes and finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose 3.5g weed bags to fit a small sealed pack with room for labeling. Share the bag size and label dimensions for a quote.
                             </p>
                             <div className="pt-2">
                                 <Button

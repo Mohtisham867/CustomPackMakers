@@ -104,8 +104,8 @@ const HatBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Custom</span> Hat Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Wholesale custom packaging designed to protect and display hats of all styles.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use hat boxes to give hats room around the crown and brim. Print the size and style on the outer panel.
                             </p>
                             <div className="pt-2">
                                 <Button

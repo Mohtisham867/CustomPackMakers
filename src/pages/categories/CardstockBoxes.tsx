@@ -74,8 +74,8 @@ const CardstockBoxes = () => {
                             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground">
                                 Custom Cardstock Boxes
                             </h1>
-                            <p className="text-muted-foreground leading-relaxed text-[16px] px-4 lg:px-0">
-                                Printed cardstock cartons for lightweight retail items. Choose a box style and finish.
+                            <p className="text-muted-foreground leading-relaxed text-[16px] px-4 lg:px-0 catalog-intro">
+                                Use light card for small retail packs. Pick a fold or cutout, then add the print for your own range.
                             </p>
                             <div className="flex justify-center lg:justify-start">
                                 <div className="w-full max-w-[480px] h-[300px] bg-gray-200 rounded-lg shadow-lg flex items-center justify-center overflow-hidden">

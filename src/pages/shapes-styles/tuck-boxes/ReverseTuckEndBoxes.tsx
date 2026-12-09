@@ -82,8 +82,8 @@ const ReverseTuckEndBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 Custom <span className="text-primary">Reverse Tuck</span> Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom reverse tuck boxes with closure options and folding formats.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose reverse tuck boxes to close the top and bottom tabs from opposite sides. Check the product size and room inside the flaps.
                             </p>
                             <div className="pt-2">
                                 <Button

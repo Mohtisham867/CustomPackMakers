@@ -103,8 +103,8 @@ const CarAccessoriesBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Custom</span> Car Accessories Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Premium packaging solutions for car interior and exterior accessories.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose car accessories boxes to group small add-ons and fitting parts for display. Share your part measurements for a closer fit.
                             </p>
                             <div className="pt-2">
                                 <Button

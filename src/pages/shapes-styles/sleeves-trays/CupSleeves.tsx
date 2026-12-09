@@ -72,8 +72,8 @@ const CupSleeves = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Cup</span> Sleeves
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Cup sleeves with sizes tailored to your product.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use cup sleeves to add a separate grip around hot drink cups. Measure the filled pack before choosing the sleeve size.
                             </p>
                             <div className="pt-2">
                                 <Button

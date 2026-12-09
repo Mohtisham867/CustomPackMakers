@@ -89,8 +89,8 @@ const CustomPaperFoodBags = () => {
                                 Custom <span className="text-primary">Paper Food</span> Bags
                             </h1>
                             {/* STRICTLY 30-35 WORDS */}
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom paper food bags with printed artwork.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose paper food bags to pack bakery and takeaway orders by portion size. Size the pack for how customers will carry the order.
                             </p>
                             <div className="pt-2">
                                 <Button

@@ -98,8 +98,8 @@ const VapeBoxes = () => {
                             <h1 className="text-4xl md:text-5xl font-bold text-foreground">
                                 Vape Boxes
                             </h1>
-                            <p className="text-[16px] text-muted-foreground leading-relaxed">
-                                Printed cartons for devices, cartridges, and kits, with room for inserts and labeling.
+                            <p className="text-[16px] text-muted-foreground leading-relaxed catalog-intro">
+                                Find cartons and trays for sealed packs in your range. Share the sizes and space you need to fit the label text.
                             </p>
                             <div className="pt-4 lg:pt-0">
                                 <div className="relative w-full max-w-[480px] h-[300px] overflow-hidden rounded-lg shadow-lg bg-muted mx-auto lg:mx-0">

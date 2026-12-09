@@ -99,8 +99,8 @@ const PreRollPackagingLabels = () => {
                                 Pre Roll <span className="text-primary">Packaging</span> Labels
                             </h1>
                             {/* STRICTLY 30-35 WORDS */}
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Pre roll packaging labels with tamper-evident options and printed artwork.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Fit the label to the surface of each sealed pack with pre roll packaging labels. Choose a layout with space for required label details.
                             </p>
                             <div className="pt-2">
                                 <Button

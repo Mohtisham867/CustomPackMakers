@@ -103,8 +103,8 @@ const MarkerBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Custom</span> Marker Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom marker boxes with printed artwork.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use marker boxes to sort markers by color so sets are easy to check. Pick a layout that suits the full set.
                             </p>
                             <div className="pt-2">
                                 <Button

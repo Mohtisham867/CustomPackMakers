@@ -118,8 +118,8 @@ const PrivateLabelPackaging = () => {
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                 <span className="text-primary">Custom</span> Private Label Packaging
               </h1>
-              <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                Custom private label packaging with printed artwork.
+              <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                Put your brand on cartons or labels that fit your range. Send the pack size and your art to plan the print.
               </p>
               <Button
                 size="lg"

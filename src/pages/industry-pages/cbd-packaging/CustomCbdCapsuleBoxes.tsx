@@ -85,8 +85,8 @@ const CustomCbdCapsuleBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 Custom <span className="text-primary">CBD Capsule</span> Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom CBD capsule boxes with child-resistant closure options.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose CBD capsule boxes to fit the bottle and leave space for serving details. Share the closed container size when requesting a quote.
                             </p>
                             <div className="pt-2">
                                 <Button

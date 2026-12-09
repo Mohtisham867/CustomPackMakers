@@ -72,8 +72,8 @@ const CustomConeSleeve = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Custom</span> Cone Sleeve
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom cone sleeve with sizes tailored to your product.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use a cone sleeve to wrap the cone and leave the top ready to serve. Choose print placement around folds and edges.
                             </p>
                             <div className="pt-2">
                                 <Button

@@ -99,8 +99,8 @@ const CDCovers = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">CD</span> Covers
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                CD covers with printed artwork.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose CD covers to present cover art on a slim wrap. Place model and part details where buyers can see them.
                             </p>
                             <div className="pt-2">
                                 <Button

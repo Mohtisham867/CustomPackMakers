@@ -70,8 +70,8 @@ const CookieLabels = () => {
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                 <span className="text-primary">Custom</span> Cookie Labels
               </h1>
-              <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                Custom cookie labels with printed artwork.
+              <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                Use cookie labels to mark each bag with its flavor and batch. Keep the print clear at the size you order.
               </p>
               <Button 
                 size="lg" 

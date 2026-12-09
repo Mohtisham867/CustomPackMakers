@@ -70,8 +70,8 @@ const BathBombLabels = () => {
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                 <span className="text-primary">Custom</span> Bath Bomb Labels
               </h1>
-              <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                Custom bath bomb labels with printed artwork.
+              <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                Choose bath bomb labels to mark each wrap with the scent and bath directions. Match the stock and finish to how people use it.
               </p>
               <Button 
                 size="lg" 

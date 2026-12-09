@@ -94,8 +94,8 @@ const FlipTopBoxesWithMagneticClosureMaterial = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Premium</span> Flip Top Boxes With Magnetic Closure
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Flip Top Boxes With Magnetic Closure sized for your products.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Close the hinged lid of a rigid box with a magnetic clasp. Pick the board, lid fit, and print for your gift.
                             </p>
                             <div className="pt-2">
                                 <Button

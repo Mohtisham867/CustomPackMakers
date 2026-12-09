@@ -72,8 +72,8 @@ const CustomBowlSleeves = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Custom</span> Bowl Sleeves
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom bowl sleeves with sizes tailored to your product.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Fit a paper band around a bowl for serving with bowl sleeves. Pick a fit that keeps the parts in place.
                             </p>
                             <div className="pt-2">
                                 <Button

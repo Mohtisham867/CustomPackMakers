@@ -167,8 +167,8 @@ const StickersAndLabels = () => {
                             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground">
                                 Custom Stickers & Labels
                             </h1>
-                            <p className="text-[16px] text-muted-foreground leading-relaxed px-4 lg:px-0">
-                                Custom labels and stickers for packaging, jars, bottles, and retail displays.
+                            <p className="text-[16px] text-muted-foreground leading-relaxed px-4 lg:px-0 catalog-intro">
+                                Print tags and stickers for jars, bags, and boxes. Pick a shape and finish that work with the surface and your art.
                             </p>
                             <div className="pt-4 flex justify-center lg:justify-start">
                                 <div className="relative w-full max-w-[480px] h-[300px] overflow-hidden rounded-lg shadow-lg">

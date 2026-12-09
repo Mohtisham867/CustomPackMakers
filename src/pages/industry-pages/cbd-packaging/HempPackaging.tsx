@@ -85,8 +85,8 @@ const HempPackaging = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 Sustainable <span className="text-primary">Hemp</span> Packaging
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Sustainable hemp packaging with printed artwork.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Compare hemp stock for small boxes and wraps. Pick a fit for the goods and use the front panel for print.
                             </p>
                             <div className="pt-2">
                                 <Button

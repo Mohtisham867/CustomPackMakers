@@ -99,8 +99,8 @@ const ChocolateBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 Luxury <span className="text-primary">Chocolate</span> Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Luxury chocolate boxes with a choice of sizes and finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Arrange wrapped sweets, bars, or truffles by piece count with luxury chocolate boxes. Print the flavor and pack count on the box.
                             </p>
                             <div className="pt-2">
                                 <Button

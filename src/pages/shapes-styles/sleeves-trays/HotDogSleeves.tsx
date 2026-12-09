@@ -72,8 +72,8 @@ const HotDogSleeves = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Hot</span> Dog Sleeves
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Hot dog sleeves with sizes tailored to your product.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use hot dog sleeves to hold one serving in a wrap that opens at the top. Choose print placement around folds and edges.
                             </p>
                             <div className="pt-2">
                                 <Button

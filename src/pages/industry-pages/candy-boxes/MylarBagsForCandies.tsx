@@ -99,8 +99,8 @@ const MylarBagsForCandies = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Custom</span> Mylar Bags For Candies
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom mylar bags for candies with closure options.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Fit the pouch to a fill size and closure with Mylar bags for candies. Use the front panel to show the flavor.
                             </p>
                             <div className="pt-2">
                                 <Button

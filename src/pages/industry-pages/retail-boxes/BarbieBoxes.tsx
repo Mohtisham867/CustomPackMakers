@@ -100,8 +100,8 @@ const BarbieBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Custom</span> Barbie Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Elevate your product presentation with iconic custom Barbie boxes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Box dolls with room for the figure and its extras. Use art you can print and plan how it will show on pack.
                             </p>
                             <div className="pt-2">
                                 <Button

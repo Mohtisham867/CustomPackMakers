@@ -98,8 +98,8 @@ const LuxuryJewelryBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Luxury</span> Jewelry Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Luxury jewelry boxes with a choice of sizes and finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use luxury jewelry boxes to present small pieces on inserts that fit each set. Pick a finish that fits the piece and setting.
                             </p>
                             <div className="pt-2">
                                 <Button

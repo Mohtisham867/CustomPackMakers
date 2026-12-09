@@ -90,8 +90,8 @@ const CircleLabels = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Custom</span> Circle Labels
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom circle labels with your preferred size and print.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose circle labels to set artwork within a round label for lids or cartons. Pick the shape and finish that suit the pack.
                             </p>
                             <div className="pt-2">
                                 <Button

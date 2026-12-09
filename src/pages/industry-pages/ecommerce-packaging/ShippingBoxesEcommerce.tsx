@@ -81,8 +81,8 @@ const ShippingBoxesEcommerce = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 Shipping Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Shipping boxes with corrugated board and reinforced structure.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose shipping boxes to ship orders with room for padding and a label. Allow for any padding needed before dispatch.
                             </p>
                             <div className="pt-2">
                                 <Button

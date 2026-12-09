@@ -118,8 +118,8 @@ const PackagingLabels = () => {
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                 <span className="text-primary">Custom</span> Packaging Labels
               </h1>
-              <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                Custom packaging labels with printed artwork.
+              <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                Use packaging labels to mark boxes with an item name, count, or code. Choose an adhesive and label size for the surface.
               </p>
               <Button
                 size="lg"

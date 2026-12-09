@@ -99,8 +99,8 @@ const CandyAppleBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Custom</span> Candy Apple Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom candy apple boxes with die-cut windows and clear display options.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use candy apple boxes to leave room for a coated apple and stick. Pick a print design for your range of sweets.
                             </p>
                             <div className="pt-2">
                                 <Button

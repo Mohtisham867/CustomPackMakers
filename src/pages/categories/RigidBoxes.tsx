@@ -89,8 +89,8 @@ const RigidBoxes = () => {
                             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground">
                                 Rigid Boxes
                             </h1>
-                            <p className="text-muted-foreground leading-relaxed text-[16px] px-4 lg:px-0">
-                                Rigid gift and retail boxes with fitted inserts and lift-off or magnetic lids.
+                            <p className="text-muted-foreground leading-relaxed text-[16px] px-4 lg:px-0 catalog-intro">
+                                Pack gifts, jewelry, or sets in rigid boxes that hold their shape. Compare lift-off lids, flip tops, and trays for your product.
                             </p>
                             <div className="max-w-lg">
                                 <div className="flex justify-center lg:justify-start">

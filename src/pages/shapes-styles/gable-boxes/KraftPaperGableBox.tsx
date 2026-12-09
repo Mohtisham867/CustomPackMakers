@@ -92,8 +92,8 @@ const KraftPaperGableBox = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Kraft Paper</span> Gable Box
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Embrace the natural aesthetic with our sustainable kraft paper gable packaging.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use a kraft paper gable box to carry orders or favors in a handled kraft pack. Pick a base size that suits what goes inside.
                             </p>
                             <div className="pt-2">
                                 <Button

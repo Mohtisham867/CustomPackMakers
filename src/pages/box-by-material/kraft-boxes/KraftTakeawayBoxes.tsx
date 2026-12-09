@@ -92,8 +92,8 @@ const KraftTakeawayBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Kraft</span> Takeaway Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Kraft takeaway boxes with a choice of sizes and finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose kraft takeaway boxes to pack meals to go in sizes that match portions. Use the kraft surface for your logo and product details.
                             </p>
                             <div className="pt-2">
                                 <Button

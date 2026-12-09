@@ -104,8 +104,8 @@ const SparePartsBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Custom</span> Spare Parts Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom spare parts boxes with a choice of sizes and finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use spare parts boxes to sort replacement parts by model and size. Print the right model and size on the box.
                             </p>
                             <div className="pt-2">
                                 <Button

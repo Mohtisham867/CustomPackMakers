@@ -101,8 +101,8 @@ const CustomShapeBoxes = () => {
                             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground">
                                 Custom Shape Boxes
                             </h1>
-                            <p className="text-[16px] text-muted-foreground leading-relaxed px-4 lg:px-0">
-                                Custom hexagon, square, triangle, and other shapes sized for your products.
+                            <p className="text-[16px] text-muted-foreground leading-relaxed px-4 lg:px-0 catalog-intro">
+                                Try a cube, a hexagon, or a box cut to fit. Pick a shape that fits your goods and looks right on the shelf.
                             </p>
                             <div className="pt-4 flex justify-center lg:justify-start">
                                 <div className="relative w-full max-w-[480px] h-[300px] overflow-hidden rounded-lg shadow-lg">

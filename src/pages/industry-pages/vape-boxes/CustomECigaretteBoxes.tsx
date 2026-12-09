@@ -97,8 +97,8 @@ const CustomECigaretteBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 Custom <span className="text-primary">E-Cigarette</span> Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom e-cigarette boxes with a choice of sizes and finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose e-cigarette boxes to fit sealed packs and leave space for print details. Set aside clear space for product and label details.
                             </p>
                             <div className="pt-2">
                                 <Button

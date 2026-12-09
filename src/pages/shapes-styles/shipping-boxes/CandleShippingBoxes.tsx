@@ -93,8 +93,8 @@ const CandleShippingBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Candle</span> Shipping Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Candle shipping boxes with corrugated board and reinforced structure.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose candle shipping boxes to leave room to pad jars before dispatch. Match the outside dimensions to how you send orders.
                             </p>
                             <div className="pt-2">
                                 <Button

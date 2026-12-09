@@ -95,8 +95,8 @@ const CustomSoapWrappingPaper = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 Custom <span className="text-primary">Soap Wrapping</span> Paper
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom soap wrapping paper with grease-resistant options.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use soap wrapping paper to wrap each bar with space for scent and weight details. Pick paper and print to suit your soap range.
                             </p>
                             <div className="pt-2">
                                 <Button

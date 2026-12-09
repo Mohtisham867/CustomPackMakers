@@ -92,8 +92,8 @@ const CustomDieCutBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Custom</span> Die-Cut Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom die-cut boxes with a choice of sizes and finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose die-cut boxes to cut the carton around an unusual product shape. Check the usable space around the shape before ordering.
                             </p>
                             <div className="pt-2">
                                 <Button

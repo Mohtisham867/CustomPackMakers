@@ -104,8 +104,8 @@ const HoodiePackaging = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Custom</span> Hoodie Packaging
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Durable, stylish, and perfect for e-commerce shipping or retail display.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use hoodie packaging to fit folded hoodies without flattening the hood. Print the size and style on the outer panel.
                             </p>
                             <div className="pt-2">
                                 <Button

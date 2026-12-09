@@ -102,8 +102,8 @@ const CustomBoardGameBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 Custom <span className="text-primary">Board Game Boxes</span>
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom board game boxes with rigid board.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use board game boxes to hold boards, cards, and game pieces in one set. Leave room for the rules and a contents list.
                             </p>
                             <div className="pt-2">
                                 <Button

@@ -63,7 +63,7 @@ const JewelryHangTags = () => {
                         <div className="lg:col-span-7 space-y-6">
                             <div className="w-20 h-1.5 bg-primary rounded-full"></div>
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight"><span className="text-primary">Custom</span> Jewelry Hang Tags</h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">Custom jewelry hang tags with your preferred size and print.</p>
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">Show material or price on a tag sized for jewelry with jewelry hang tags. Leave room for print near the hole or cutout.</p>
                             <div className="pt-2">
                                 <Button size="lg" className="rounded-full bg-primary hover:bg-primary/90 text-primary-foreground px-8 py-6 text-lg font-medium shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300" onClick={() => document.getElementById('quote-form')?.scrollIntoView({ behavior: 'smooth' })}>Get a Quote</Button>
                             </div>

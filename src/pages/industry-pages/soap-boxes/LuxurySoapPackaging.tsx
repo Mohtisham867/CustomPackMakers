@@ -94,8 +94,8 @@ const LuxurySoapPackaging = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 Luxury <span className="text-primary">Soap</span> Packaging
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Luxury soap packaging with a choice of sizes and finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Fit each bar and leave room to show its scent with luxury soap packaging. Choose a size that suits the cut of each bar.
                             </p>
                             <div className="pt-2">
                                 <Button

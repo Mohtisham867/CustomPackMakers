@@ -85,8 +85,8 @@ const CbdChocolateBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 Custom <span className="text-primary">CBD Chocolate</span> Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom CBD chocolate boxes with child-resistant closure options and printed artwork.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Pack wrapped CBD sweets in boxes sized by each set. Use the front panel for the name, flavor, and pack count.
                             </p>
                             <div className="pt-2">
                                 <Button

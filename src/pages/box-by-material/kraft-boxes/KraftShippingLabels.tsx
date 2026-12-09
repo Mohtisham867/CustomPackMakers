@@ -92,8 +92,8 @@ const KraftShippingLabels = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Kraft</span> Shipping Labels
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Seal your packages with a professional touch that matches your values.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use kraft shipping labels to mark parcels with a label sized for each pack. Match the stock and print to your product or order.
                             </p>
                             <div className="pt-2">
                                 <Button

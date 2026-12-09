@@ -87,8 +87,8 @@ const ChristmasBoxes = () => {
               <h1 className="text-4xl md:text-5xl font-bold text-foreground">
                 Christmas Boxes
               </h1>
-              <p className="text-muted-foreground leading-relaxed text-base" style={{ fontSize: '16px' }}>
-                Printed boxes for Christmas gifts, treats, and seasonal retail displays.
+              <p className="text-muted-foreground leading-relaxed text-base catalog-intro">
+                Pack treats and gifts in boxes with festive prints. Find gift bags, card tags, and advent packs for your holiday range.
               </p>
               <div className="pt-4 lg:pt-0">
                 <div className="relative w-full max-w-[480px] h-[300px] overflow-hidden rounded-lg shadow-lg bg-muted mx-auto lg:mx-0">

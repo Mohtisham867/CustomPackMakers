@@ -130,8 +130,8 @@ const CannabisTinctureBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Custom</span> Cannabis Tincture Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom cannabis tincture boxes with child-resistant closure options.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use cannabis tincture boxes to fit a dropper bottle with room around its cap. Plan space for your artwork and label details.
                             </p>
                             <div className="pt-2">
                                 <Button

@@ -94,8 +94,8 @@ const CreditCardBoxesMaterial = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Premium</span> Credit Card Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Premium credit card boxes with your preferred size and print.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use credit card boxes to seat cards in a fitted tray inside a gift box. Leave enough room for an insert or a note.
                             </p>
                             <div className="pt-2">
                                 <Button

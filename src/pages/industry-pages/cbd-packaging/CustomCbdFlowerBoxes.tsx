@@ -88,8 +88,8 @@ const CustomCbdFlowerBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 Custom <span className="text-primary">CBD Flower</span> Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom CBD flower boxes with child-resistant closure options and matte finish options.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose CBD flower boxes to size the outer box around sealed packs. Print the name and pack size on the carton.
                             </p>
                             <div className="pt-2">
                                 <Button

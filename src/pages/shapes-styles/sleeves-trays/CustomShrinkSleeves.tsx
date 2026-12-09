@@ -72,8 +72,8 @@ const CustomShrinkSleeves = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Custom</span> Shrink Sleeves
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom shrink sleeves with sizes tailored to your product.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Fit wraparound artwork to the shape of a bottle with shrink sleeves. Measure the filled pack before choosing the sleeve size.
                             </p>
                             <div className="pt-2">
                                 <Button

@@ -72,8 +72,8 @@ const RollEndTray = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Roll</span> End Tray
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Roll end tray with a choice of sizes and finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose a roll end tray to use folded ends to form a tray with firm sides. Measure the filled pack before choosing the sleeve size.
                             </p>
                             <div className="pt-2">
                                 <Button

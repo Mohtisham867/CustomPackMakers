@@ -87,8 +87,8 @@ const KraftBubbleMailers = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Kraft Bubble</span> Mailers
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Kraft bubble mailers with a choice of sizes and finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use kraft bubble mailers to mail small goods in a padded kraft envelope. Plan the artwork around the lid and fold lines.
                             </p>
                             <div className="pt-2">
                                 <Button

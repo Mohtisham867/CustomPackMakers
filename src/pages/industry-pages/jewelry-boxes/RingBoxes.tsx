@@ -98,8 +98,8 @@ const RingBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 Custom <span className="text-primary">Ring</span> Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Present your rings in stunning custom rigid boxes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use ring boxes to present a ring upright and keep the band steady. Print your brand mark on the lid or base.
                             </p>
                             <div className="pt-2">
                                 <Button

@@ -100,8 +100,8 @@ const CardboardGiftBoxes = () => {
                                 Custom <span className="text-primary">Cardboard</span> Gift Boxes
                             </h1>
                             {/* STRICTLY 30-35 WORDS */}
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom cardboard gift boxes with your preferred size and print.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use cardboard gift boxes to present a gift with room for tissue or an insert. Pick a size for the gift and any wrapping.
                             </p>
                             <div className="pt-2">
                                 <Button

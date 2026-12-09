@@ -74,8 +74,8 @@ const WeedBoxes = () => {
                             <h1 className="text-4xl md:text-5xl font-bold text-foreground">
                                 Weed Boxes
                             </h1>
-                            <p className="text-[16px] text-muted-foreground leading-relaxed">
-                                Custom outer cartons for sealed weed containers and retail product sets.
+                            <p className="text-[16px] text-muted-foreground leading-relaxed catalog-intro">
+                                Find cartons and gift boxes sized for sealed items in your range. Compare single packs and layouts with room for several items.
                             </p>
                             <div className="pt-4 lg:pt-0">
                                 <div className="relative w-full max-w-[480px] h-[300px] overflow-hidden rounded-lg shadow-lg bg-muted mx-auto lg:mx-0">

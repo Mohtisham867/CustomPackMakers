@@ -94,8 +94,8 @@ const ToolKitBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Custom</span> Tool Kit Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom tool kit boxes with fitted inserts.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use tool kit boxes to lay out each tool in an easy-to-check set. Put the part number where staff can find it.
                             </p>
                             <div className="pt-2">
                                 <Button

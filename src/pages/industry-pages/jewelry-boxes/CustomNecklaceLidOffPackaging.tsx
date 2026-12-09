@@ -98,8 +98,8 @@ const CustomNecklaceLidOffPackaging = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 Custom <span className="text-primary">Necklace Lid-Off</span> Packaging
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom necklace lid-off packaging with rigid board.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use necklace lid-off packaging to keep the pendant in view and the chain in place. Choose an insert color that suits the piece.
                             </p>
                             <div className="pt-2">
                                 <Button

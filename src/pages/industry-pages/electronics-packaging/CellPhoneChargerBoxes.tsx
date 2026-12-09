@@ -99,8 +99,8 @@ const CellPhoneChargerBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Cell Phone Charger</span> Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Cell phone charger boxes with a choice of sizes and finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose cell phone charger boxes to organize chargers with a separate space for cables. Share the product dimensions to plan the fit.
                             </p>
                             <div className="pt-2">
                                 <Button

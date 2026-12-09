@@ -90,8 +90,8 @@ const PreRollPackagingLabels = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Custom</span> Pre Roll Packaging Labels
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom pre roll packaging labels with your preferred size and print.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Fit the label to the surface of each sealed pack with pre roll packaging labels. Keep the print clear at the size you order.
                             </p>
                             <div className="pt-2">
                                 <Button

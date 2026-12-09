@@ -100,8 +100,8 @@ const CustomPrintedGiftBoxes = () => {
                                 Custom <span className="text-primary">Printed</span> Gift Boxes
                             </h1>
                             {/* STRICTLY 30-35 WORDS */}
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Make a powerful, lasting first impression with our premium custom printed gift boxes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use printed gift boxes to present a gift with room for tissue or an insert. Pick a print design that suits the occasion.
                             </p>
                             <div className="pt-2">
                                 <Button

@@ -153,8 +153,8 @@ const CuteCoffeeCups = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Cute</span> Coffee Cups
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Cute coffee cups with a choice of sizes and finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use cute coffee cups to serve drinks in cups with a playful printed design. Match the cup size to each drink on offer.
                             </p>
                             <div className="pt-2">
                                 <Button

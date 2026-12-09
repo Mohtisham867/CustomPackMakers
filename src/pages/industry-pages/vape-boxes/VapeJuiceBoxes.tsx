@@ -97,8 +97,8 @@ const VapeJuiceBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 Custom <span className="text-primary">Vape Juice</span> Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom vape juice boxes with a choice of sizes and finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use vape juice boxes to hold drink packs upright in grouped orders. Set aside clear space for product and label details.
                             </p>
                             <div className="pt-2">
                                 <Button

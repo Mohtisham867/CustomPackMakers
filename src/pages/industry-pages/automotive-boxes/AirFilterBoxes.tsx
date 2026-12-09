@@ -104,8 +104,8 @@ const AirFilterBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Custom</span> Air Filter Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom air filter boxes with a choice of sizes and finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Keep filter frames flat and easy to identify with air filter boxes. Leave space for a parts list and fitting notes.
                             </p>
                             <div className="pt-2">
                                 <Button

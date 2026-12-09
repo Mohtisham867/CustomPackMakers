@@ -105,8 +105,8 @@ const CustomPerfumeBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Custom</span> Perfume Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom perfume boxes with a choice of sizes and finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Size your carton to the perfume bottle and cap, with room for an insert. Choose a finish that suits the scent and artwork.
                             </p>
                             <div className="pt-2">
                                 <Button

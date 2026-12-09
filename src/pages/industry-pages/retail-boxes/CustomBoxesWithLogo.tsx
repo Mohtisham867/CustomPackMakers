@@ -101,8 +101,8 @@ const CustomBoxesWithLogo = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Custom</span> Boxes With Logo
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom boxes with logo. Choose printed artwork.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose boxes with logo to show your product and brand in a retail display. Fit the pack to each item in your range.
                             </p>
                             <div className="pt-2">
                                 <Button

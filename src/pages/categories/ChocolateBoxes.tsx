@@ -80,8 +80,8 @@ const ChocolateBoxes = () => {
                 <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-6">
                   Chocolate Boxes
                 </h1>
-                <p className="text-[16px] text-muted-foreground mb-8 leading-relaxed">
-                  Custom chocolate boxes for truffles, assorted pieces, and gift sets. Add trays or dividers.
+                <p className="text-[16px] text-muted-foreground mb-8 leading-relaxed catalog-intro">
+                  Pack bars, truffles, and gift sets in boxes sized for each piece. Choose a divider, tray, or window for your chocolate range.
                 </p>
                 <div className="relative w-full max-w-[480px] h-[300px] overflow-hidden rounded-lg shadow-lg bg-muted mx-auto lg:mx-0">
                   <img

@@ -92,8 +92,8 @@ const GableGiftBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Gable</span> Gift Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Gable gift boxes with built-in handles.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use gable gift boxes to carry gifts or snacks using the handle at the top. Compare sizes for gift orders, favors, or retail packs.
                             </p>
                             <div className="pt-2">
                                 <Button

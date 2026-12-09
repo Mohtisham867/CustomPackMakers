@@ -81,8 +81,8 @@ const EcommerceProductBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 E-commerce Product Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Versatile retail packaging optimized for e-commerce delivery.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use e-commerce product boxes to pack online orders before sending them out. Leave room for a return slip or note.
                             </p>
                             <div className="pt-2">
                                 <Button

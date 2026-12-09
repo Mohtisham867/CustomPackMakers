@@ -100,8 +100,8 @@ const GiftTags = () => {
                                 Custom Printed <span className="text-primary">Gift Tags</span>
                             </h1>
                             {/* STRICTLY 30-35 WORDS */}
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom printed gift tags with your preferred size and print.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose printed gift tags to show the sender and recipient on a printed tag. Pick a print design that suits the occasion.
                             </p>
                             <div className="pt-2">
                                 <Button

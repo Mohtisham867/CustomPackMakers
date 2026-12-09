@@ -108,8 +108,8 @@ const TuckBoxes = () => {
                             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground">
                                 Tuck Boxes
                             </h1>
-                            <p className="text-muted-foreground leading-relaxed text-[16px] px-4 lg:px-0">
-                                Folding retail cartons with tuck, snap-bottom, and other closure options.
+                            <p className="text-muted-foreground leading-relaxed text-[16px] px-4 lg:px-0 catalog-intro">
+                                Pack small goods in boxes with folded tabs. Pick a straight or reverse tuck, with a window if you want to show the item.
                             </p>
                             <div className="flex justify-center lg:justify-start">
                                 <div className="relative w-full max-w-[480px] h-[300px] overflow-hidden rounded-lg shadow-lg bg-muted">

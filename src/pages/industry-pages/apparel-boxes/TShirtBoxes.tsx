@@ -105,8 +105,8 @@ const TShirtBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Custom</span> T-Shirt Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom t-shirt boxes with a choice of sizes and finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose t-shirt boxes to pack folded tees by size and color. Print the size and style on the outer panel.
                             </p>
                             <div className="pt-2">
                                 <Button

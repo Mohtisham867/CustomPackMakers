@@ -98,8 +98,8 @@ const CustomPaperBags = () => {
                                 <h1 className="text-4xl md:text-5xl font-bold text-foreground">
                                     Custom Paper Bags
                                 </h1>
-                                <p className="text-[16px] text-muted-foreground leading-relaxed">
-                                    Custom printed paper bags for retail, food, and gifts. Choose your size and handle style.
+                                <p className="text-[16px] text-muted-foreground leading-relaxed catalog-intro">
+                                    Find paper bags for gifts, meals, and shop orders. Pick a base and handle that suit what will go in each.
                                 </p>
                             </div>
                             <div className="pt-4 lg:pt-0">

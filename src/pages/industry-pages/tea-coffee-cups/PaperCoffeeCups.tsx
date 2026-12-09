@@ -153,8 +153,8 @@ const PaperCoffeeCups = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Paper</span> Coffee Cups
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Enhance modern coffee service with high-quality custom paper cups.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose paper coffee cups to serve takeaway drinks in paper cups with your artwork. Use the outside for a café logo or design.
                             </p>
                             <div className="pt-2">
                                 <Button

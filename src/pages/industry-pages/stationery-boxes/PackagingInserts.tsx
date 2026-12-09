@@ -103,8 +103,8 @@ const PackagingInserts = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Custom</span> Packaging Inserts
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom packaging inserts with corrugated board and reinforced structure.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use packaging inserts to hold items in place and keep them apart in transit. Send product measurements so the cutouts fit each item.
                             </p>
                             <div className="pt-2">
                                 <Button

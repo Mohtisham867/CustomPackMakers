@@ -72,8 +72,8 @@ const CannabisPackaging = () => {
               <h1 className="text-4xl md:text-5xl font-bold text-foreground">
                 Cannabis Packaging
               </h1>
-              <p className="text-[16px] text-muted-foreground leading-relaxed">
-                Explore cartons, pouches, and display boxes sized for sealed cannabis products.
+              <p className="text-[16px] text-muted-foreground leading-relaxed catalog-intro">
+                Find cartons, bags, and displays for sealed cannabis packs. Pick a size and leave room for the label on each item.
               </p>
               <div className="pt-4 lg:pt-0">
                 <div className="relative w-full max-w-[480px] h-[300px] overflow-hidden rounded-lg shadow-lg bg-muted mx-auto lg:mx-0">

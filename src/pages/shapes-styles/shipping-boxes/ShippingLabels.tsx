@@ -93,8 +93,8 @@ const ShippingLabels = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Shipping</span> Labels
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Shipping labels with your preferred size and print.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use shipping labels to mark parcels with a label sized for each pack. Put shipping labels on a clear outer panel.
                             </p>
                             <div className="pt-2">
                                 <Button

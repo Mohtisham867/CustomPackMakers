@@ -101,8 +101,8 @@ const CustomDispenserBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Custom</span> Dispenser Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Our high-visibility packaging designs ensure easy product access.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose dispenser boxes to keep single units easy to reach from a display opening. Plan space for the label details your product needs.
                             </p>
                             <div className="pt-2">
                                 <Button

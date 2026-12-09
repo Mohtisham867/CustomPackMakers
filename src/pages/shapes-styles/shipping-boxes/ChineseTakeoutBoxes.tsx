@@ -94,8 +94,8 @@ const ChineseTakeoutBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Chinese Takeout</span> Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Chinese takeout boxes with corrugated board.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use Chinese takeout boxes to stack takeaway orders with room for sides and mains. Put shipping labels on a clear outer panel.
                             </p>
                             <div className="pt-2">
                                 <Button

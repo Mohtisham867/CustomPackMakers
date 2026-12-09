@@ -78,8 +78,8 @@ const PolyBubbleMailers = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Poly Bubble</span> Mailers
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Poly bubble mailers with moisture-resistant finish options.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use poly bubble mailers to mail small items in a padded film envelope. Leave room for the order slip and any padding.
                             </p>
                             <div className="pt-2">
                                 <Button

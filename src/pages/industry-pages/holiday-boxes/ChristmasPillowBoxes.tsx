@@ -83,8 +83,8 @@ const ChristmasPillowBoxes = () => {
                                 Christmas <span className="text-primary">Pillow</span> Boxes
                             </h1>
                             {/* STRICTLY 30-35 WORDS */}
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                We manufacture dazzlingly printed, uniquely curved festive packaging.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose Christmas pillow boxes to pack small items in a carton with curved ends. Pick a print for your holiday table or display.
                             </p>
                             <div className="pt-2">
                                 <Button size="lg" className="rounded-full bg-primary hover:bg-primary/90 text-primary-foreground px-8 py-6 text-lg font-medium shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300"

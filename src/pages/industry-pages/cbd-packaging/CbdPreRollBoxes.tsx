@@ -85,8 +85,8 @@ const CbdPreRollBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 Custom <span className="text-primary">Pre-Roll</span> Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom pre-roll boxes with printed artwork.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Organize sealed packs by count and length with pre-roll boxes. Lay out the product name and label details before printing.
                             </p>
                             <div className="pt-2">
                                 <Button

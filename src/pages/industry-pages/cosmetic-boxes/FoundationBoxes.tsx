@@ -92,8 +92,8 @@ const FoundationBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Custom</span> Foundation Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom foundation boxes with a choice of sizes and finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use foundation boxes to fit the bottle or tube and mark the shade. Choose a print finish that fits your beauty range.
                             </p>
                             <div className="pt-2">
                                 <Button

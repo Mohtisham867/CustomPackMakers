@@ -92,8 +92,8 @@ const SmallKraftBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Small</span> Kraft Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Big impact in a small package.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use small kraft boxes to pack small accessories or samples in a light carton. Match the stock and print to your product or order.
                             </p>
                             <div className="pt-2">
                                 <Button

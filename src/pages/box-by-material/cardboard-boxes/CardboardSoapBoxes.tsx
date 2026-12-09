@@ -94,8 +94,8 @@ const CardboardSoapBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Cardboard</span> Soap Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Cardboard soap boxes with die-cut windows.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use cardboard soap boxes to pack bars with clear space for scent details. Choose a board grade that suits the item weight.
                             </p>
                             <div className="pt-2">
                                 <Button

@@ -71,8 +71,8 @@ const HolographicBoxes = () => {
                             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground">
                                 Holographic Boxes
                             </h1>
-                            <p className="text-[16px] text-muted-foreground leading-relaxed">
-                                Reflective printed boxes and bags that bring color shifts and shine to the pack.
+                            <p className="text-[16px] text-muted-foreground leading-relaxed catalog-intro">
+                                Use a foil sheen on boxes or bags to highlight artwork as the pack catches light. Choose which parts of your design get the finish.
                             </p>
                             <div className="pt-4 flex justify-center lg:justify-start">
                                 <div className="relative w-full max-w-[480px] h-[300px] overflow-hidden rounded-lg shadow-lg">

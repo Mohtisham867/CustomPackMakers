@@ -153,8 +153,8 @@ const DisposableCoffeeCups = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Disposable</span> Coffee Cups
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Disposable coffee cups with printed artwork.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose disposable coffee cups to serve hot drinks in cups sized for busy counters. Pick a size that matches your drinks menu.
                             </p>
                             <div className="pt-2">
                                 <Button

@@ -93,8 +93,8 @@ const EightBySixByFourShippingBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">8x6x4</span> Shipping Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                8x6x4 shipping boxes with corrugated board and reinforced structure.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose 8x6x4 shipping boxes to ship orders with room for padding and a label. Match the outside dimensions to how you send orders.
                             </p>
                             <div className="pt-2">
                                 <Button

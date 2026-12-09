@@ -94,8 +94,8 @@ const FlipTopBoxesMaterial = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Premium</span> Flip Top Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Premium flip top boxes with a choice of sizes and finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose flip top boxes to lift the lid while it stays attached to the base. Plan where the box opens before laying out artwork.
                             </p>
                             <div className="pt-2">
                                 <Button

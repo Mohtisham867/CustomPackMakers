@@ -101,8 +101,8 @@ const ClamshellBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Custom</span> Clamshell Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom clamshell boxes with printed artwork.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Hold the product in a hinged pack sized for its shape. Keep space for a barcode and details shoppers can see at a glance.
                             </p>
                             <div className="pt-2">
                                 <Button

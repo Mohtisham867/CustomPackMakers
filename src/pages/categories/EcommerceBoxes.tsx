@@ -79,8 +79,8 @@ const EcommerceBoxes = () => {
                             <h1 className="text-4xl md:text-5xl font-bold text-foreground">
                                 E-Commerce
                             </h1>
-                            <p className="text-[16px] text-muted-foreground leading-relaxed">
-                                Mailers, shipping cartons, and fitted inserts for online orders and subscription kits.
+                            <p className="text-[16px] text-muted-foreground leading-relaxed catalog-intro">
+                                Pack online orders with mailers, inserts, and shipping boxes sized to your range. Plan how each order sits inside the box before it ships.
                             </p>
                             <div className="pt-4 lg:pt-0">
                                 <div className="relative w-full max-w-[480px] h-[300px] overflow-hidden rounded-lg shadow-lg bg-muted mx-auto lg:mx-0">

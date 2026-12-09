@@ -92,8 +92,8 @@ const SquareSoapBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Square</span> Soap Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Square soap boxes with a choice of sizes and finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Fit each bar and leave room to show its scent with square soap boxes. Check the usable space around the shape before ordering.
                             </p>
                             <div className="pt-2">
                                 <Button

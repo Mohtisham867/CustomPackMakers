@@ -102,8 +102,8 @@ const ZipWeedBags = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 Custom <span className="text-primary">Zip</span> Weed Bags
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom zip weed bags with printed artwork.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose zip weed bags to compare zip closures and space for product labels. Allow space for batch details and printed labels.
                             </p>
                             <div className="pt-2">
                                 <Button

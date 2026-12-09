@@ -103,8 +103,8 @@ export default function RigidGiftBoxes() {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Premium</span> Rigid Gift Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Premium rigid gift boxes with a choice of sizes and finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose rigid gift boxes to present goods in a firm box with a fitted lid. Use the lid for your logo and product name.
                             </p>
                             <div className="pt-2">
                                 <Button

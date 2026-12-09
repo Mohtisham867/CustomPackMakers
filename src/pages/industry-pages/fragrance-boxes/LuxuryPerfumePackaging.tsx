@@ -105,8 +105,8 @@ const LuxuryPerfumePackaging = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Luxury</span> Perfume Packaging
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Luxury perfume packaging with magnetic lids and closure options.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use luxury perfume packaging to display the fragrance bottle in a fitted gift insert. Add the scent name and size to the outer panel.
                             </p>
                             <div className="pt-2">
                                 <Button

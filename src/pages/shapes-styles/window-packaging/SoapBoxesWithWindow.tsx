@@ -89,8 +89,8 @@ const SoapBoxesWithWindow = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Soap Boxes</span> With Window
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Soap boxes with window. Choose a choice of sizes and finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose soap boxes with window to show the bar shape through a cutout. Position the cutout where it reveals the product.
                             </p>
                             <div className="pt-2">
                                 <Button

@@ -85,8 +85,8 @@ const CbdDisplayBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 Custom <span className="text-primary">CBD Display</span> Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom CBD display boxes with printed artwork.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use CBD display boxes to arrange sealed packs in clear rows for retail. Plan the panel size around your available display space.
                             </p>
                             <div className="pt-2">
                                 <Button

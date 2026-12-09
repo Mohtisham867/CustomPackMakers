@@ -103,8 +103,8 @@ const CustomPillBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Custom</span> Pill Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom pill boxes with child-resistant closure options.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use pill boxes to organize sealed packs by size and label space. Print the size or count where buyers can find it.
                             </p>
                             <div className="pt-2">
                                 <Button

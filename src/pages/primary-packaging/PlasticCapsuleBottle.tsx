@@ -133,8 +133,8 @@ const PlasticCapsuleBottle = () => {
                             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground">
                                 Plastic Capsule Bottle
                             </h1>
-                            <p className="text-[16px] text-muted-foreground leading-relaxed px-4 lg:px-0">
-                                Plastic capsule bottle with child-resistant closure options and closure options.
+                            <p className="text-[16px] text-muted-foreground leading-relaxed px-4 lg:px-0 catalog-intro">
+                                Pick a bottle size for the capsule count you sell. Match the cap and leave room for dose and batch details.
                             </p>
                             <div className="pt-4 flex justify-center lg:justify-start">
                                 <div className="relative w-full max-w-[480px] h-[300px] overflow-hidden rounded-lg shadow-lg bg-muted flex items-center justify-center">

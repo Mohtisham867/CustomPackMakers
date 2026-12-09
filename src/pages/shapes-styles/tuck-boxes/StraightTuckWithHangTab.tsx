@@ -82,8 +82,8 @@ const StraightTuckWithHangTab = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Straight Tuck</span> Hang Tab
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                The gold standard for premium retail hanging displays.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose straight tuck hang tab to display the carton on a retail hook or peg. Place the print where it stays visible after folding.
                             </p>
                             <div className="pt-2">
                                 <Button

@@ -102,8 +102,8 @@ const OliveOilBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Custom</span> Olive Oil Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom olive oil boxes with fitted inserts.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use olive oil boxes to fit bottles and leave space for volume and origin details. Leave space for directions and batch details.
                             </p>
                             <div className="pt-2">
                                 <Button

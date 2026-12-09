@@ -72,8 +72,8 @@ const SlideBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Slide</span> Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Slide boxes with a choice of sizes and finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use slide boxes to draw the inner tray out from the printed sleeve. Choose print placement around folds and edges.
                             </p>
                             <div className="pt-2">
                                 <Button

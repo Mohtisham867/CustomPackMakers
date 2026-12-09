@@ -94,8 +94,8 @@ const CardboardShoeBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Cardboard</span> Shoe Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Cardboard shoe boxes with your preferred size and print.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose cardboard shoe boxes to hold each pair with room around the toe and heel. Match the panel size to your artwork and label.
                             </p>
                             <div className="pt-2">
                                 <Button

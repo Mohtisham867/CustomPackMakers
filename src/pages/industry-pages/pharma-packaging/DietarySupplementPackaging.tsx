@@ -101,8 +101,8 @@ const DietarySupplementPackaging = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 Dietary Supplement <span className="text-primary">Packaging</span>
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                We engineer premium boxes protecting vitamins and nutraceuticals.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Fit bottles and packs in cartons sized for each item. Leave room for batch codes, serving sizes, and directions on the box.
                             </p>
                             <div className="pt-2">
                                 <Button

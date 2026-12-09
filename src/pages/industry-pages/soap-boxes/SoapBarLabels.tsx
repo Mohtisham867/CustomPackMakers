@@ -95,8 +95,8 @@ const SoapBarLabels = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 Custom <span className="text-primary">Soap Bar</span> Labels
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom soap bar labels with your preferred size and print.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use soap bar labels to show the scent and bar weight on wraps or cartons. Pick paper and print to suit your soap range.
                             </p>
                             <div className="pt-2">
                                 <Button

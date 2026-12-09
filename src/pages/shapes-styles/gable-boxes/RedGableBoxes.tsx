@@ -92,8 +92,8 @@ const RedGableBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Red</span> Gable Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Command attention with bold, festive red gable packaging.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use red gable boxes to carry favors in a handled box with a red finish. Compare sizes for gift orders, favors, or retail packs.
                             </p>
                             <div className="pt-2">
                                 <Button

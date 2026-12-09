@@ -96,8 +96,8 @@ const ChildResistantPackaging = () => {
                             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground">
                                 Child Resistant Packaging
                             </h1>
-                            <p className="text-[16px] text-muted-foreground leading-relaxed px-4 lg:px-0">
-                                Browse child-resistant box and bag styles. Check closure requirements for your market.
+                            <p className="text-[16px] text-muted-foreground leading-relaxed px-4 lg:px-0 catalog-intro">
+                                Find boxes and bags with child-resistant seals. Tell us the size, type of seal, and tests you need for the pack.
                             </p>
                             <div className="pt-4 flex justify-center lg:justify-start">
                                 <div className="relative w-full max-w-[480px] h-[300px] overflow-hidden rounded-lg shadow-lg">

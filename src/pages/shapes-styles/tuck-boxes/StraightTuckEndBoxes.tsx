@@ -82,8 +82,8 @@ const StraightTuckEndBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 Custom <span className="text-primary">Straight Tuck</span> Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom straight tuck boxes with a choice of sizes and finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose straight tuck boxes to close the top and bottom tabs from the same side. Check the product size and room inside the flaps.
                             </p>
                             <div className="pt-2">
                                 <Button

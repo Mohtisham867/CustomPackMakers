@@ -102,8 +102,8 @@ const CustomGolfBallBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Custom</span> Golf Ball Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Elevate your golf equipment brand with premium custom golf ball packaging.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Organize balls by count and leave room for set details with golf ball boxes. Use the outer panel for the size and pack count.
                             </p>
                             <div className="pt-2">
                                 <Button

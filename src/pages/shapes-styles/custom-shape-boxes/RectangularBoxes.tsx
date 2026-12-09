@@ -92,8 +92,8 @@ const RectangularBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Rectangular</span> Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Rectangular boxes with a choice of sizes and finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose rectangular boxes to fit long or flat products in a matching carton. Plan where your brand mark sits on the finished box.
                             </p>
                             <div className="pt-2">
                                 <Button

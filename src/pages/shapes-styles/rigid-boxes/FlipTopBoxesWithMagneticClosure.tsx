@@ -103,8 +103,8 @@ export default function FlipTopBoxesWithMagneticClosure() {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Premium</span> Flip Top Boxes with Magnetic Closure
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Premium flip top boxes with magnetic closure. Choose a choice of sizes and finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Present a gift in a rigid box with a magnetic flip lid. Plan room for an insert and print your design on the lid.
                             </p>
                             <div className="pt-2">
                                 <Button

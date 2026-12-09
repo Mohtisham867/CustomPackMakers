@@ -92,8 +92,8 @@ const LargeGableBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Large</span> Gable Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Large gable boxes with a choice of sizes and finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose large gable boxes to carry bigger gift sets with a handle built into the lid. Use the panels below the handle for your artwork.
                             </p>
                             <div className="pt-2">
                                 <Button

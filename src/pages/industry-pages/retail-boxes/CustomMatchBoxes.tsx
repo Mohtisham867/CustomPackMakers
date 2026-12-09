@@ -102,8 +102,8 @@ const CustomMatchBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Custom</span> Match Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom match boxes with printed artwork.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use match boxes to fit the inner tray and leave room for brand artwork. Choose print that suits where the pack will sit.
                             </p>
                             <div className="pt-2">
                                 <Button

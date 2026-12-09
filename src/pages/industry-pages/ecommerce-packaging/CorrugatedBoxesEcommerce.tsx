@@ -81,8 +81,8 @@ const CorrugatedBoxesEcommerce = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 Corrugated Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Corrugated boxes with a choice of sizes and finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose corrugated boxes to pack products with room for a protective layer. Leave room for a return slip or note.
                             </p>
                             <div className="pt-2">
                                 <Button

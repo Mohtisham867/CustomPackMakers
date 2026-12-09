@@ -94,8 +94,8 @@ const PaperboardBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Paperboard</span> Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Paperboard boxes with folding formats.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose paperboard boxes to pack light retail goods in a carton that arrives flat. Match the panel size to your artwork and label.
                             </p>
                             <div className="pt-2">
                                 <Button

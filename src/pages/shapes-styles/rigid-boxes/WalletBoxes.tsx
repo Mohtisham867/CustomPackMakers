@@ -103,8 +103,8 @@ export default function WalletBoxes() {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Premium</span> Wallet Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Premium wallet boxes with a choice of sizes and finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use wallet boxes to present a folded wallet with room for a care card. Plan where the box opens before laying out artwork.
                             </p>
                             <div className="pt-2">
                                 <Button

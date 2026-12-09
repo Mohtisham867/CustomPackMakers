@@ -95,8 +95,8 @@ const SoapSleeves = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 Custom <span className="text-primary">Soap</span> Sleeves
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom soap sleeves with printed artwork.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose soap sleeves to wrap each bar with a band that leaves its ends visible. Leave space for the scent name and brand mark.
                             </p>
                             <div className="pt-2">
                                 <Button

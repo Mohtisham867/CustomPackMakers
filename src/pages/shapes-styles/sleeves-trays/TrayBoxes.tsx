@@ -72,8 +72,8 @@ const TrayBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Tray</span> Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Tray boxes with a choice of sizes and finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use tray boxes to hold several pieces at the same level inside the box. Pick a fit that keeps the parts in place.
                             </p>
                             <div className="pt-2">
                                 <Button

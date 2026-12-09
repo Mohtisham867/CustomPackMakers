@@ -110,8 +110,8 @@ const KraftFoodBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Kraft</span> Food Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Kraft food boxes with a choice of sizes and finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose kraft food boxes to pack takeaway portions in food boxes sized for each dish. Check paper and finish options for your pack.
                             </p>
                             <div className="pt-2">
                                 <Button

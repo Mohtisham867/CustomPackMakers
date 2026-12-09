@@ -87,8 +87,8 @@ const VinylRecordMailers = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Vinyl Record</span> Mailers
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Secure, crush-resistant corrugated mailers tailored exclusively for vinyl records.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use vinyl record mailers to keep the sleeve flat and protect its corners in transit. Plan the artwork around the lid and fold lines.
                             </p>
                             <div className="pt-2">
                                 <Button

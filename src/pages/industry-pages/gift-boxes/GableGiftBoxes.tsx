@@ -100,8 +100,8 @@ const GableGiftBoxes = () => {
                                 Custom <span className="text-primary">Gable</span> Gift Boxes
                             </h1>
                             {/* STRICTLY 30-35 WORDS */}
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom gable gift boxes with locking bottoms and built-in handles.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Carry gifts or snacks using the handle at the top with gable gift boxes. Pick a size for the gift and any wrapping.
                             </p>
                             <div className="pt-2">
                                 <Button

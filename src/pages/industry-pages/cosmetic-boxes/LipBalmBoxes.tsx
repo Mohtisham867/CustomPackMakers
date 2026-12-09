@@ -92,8 +92,8 @@ const LipBalmBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Custom</span> Lip Balm Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom lip balm boxes with gloss finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose lip balm boxes to pack slim tubes or small tins by flavor. Share each tube or bottle size for a close fit.
                             </p>
                             <div className="pt-2">
                                 <Button

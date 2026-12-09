@@ -97,8 +97,8 @@ const MonthlyWeedBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 Custom <span className="text-primary">Monthly Weed</span> Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom monthly weed boxes with child-resistant closure options and printed artwork.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use monthly weed boxes to match the size and label layout to each sealed item. Choose a layout with room for print and labels.
                             </p>
                             <div className="pt-2">
                                 <Button

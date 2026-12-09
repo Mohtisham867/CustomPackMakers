@@ -78,8 +78,8 @@ const KraftMailerBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Kraft</span> Mailer Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Leverage the raw power of eco-friendly packaging.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose kraft mailer boxes to pack orders in a carton with a plain kraft finish. Leave room for any wrapping used in transit.
                             </p>
                             <div className="pt-2">
                                 <Button

@@ -102,8 +102,8 @@ const CustomLipGlossBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Custom</span> Lip Gloss Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom lip gloss cartons with windows, drawers, and printed finishes for your tubes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Pack gloss tubes in printed cartons sized for the cap and wand. Leave room for shade names and details shoppers can scan.
                             </p>
                             <div className="pt-2">
                                 <Button

@@ -97,8 +97,8 @@ const VapeDisplayBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 Custom <span className="text-primary">Vape Display</span> Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom vape display boxes with printed artwork.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Set sealed device packs in rows on a counter tray. Pick a width for your shelf and a spot for the logo.
                             </p>
                             <div className="pt-2">
                                 <Button

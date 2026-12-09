@@ -113,8 +113,8 @@ const KraftBags = () => {
                                 <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-4">
                                     Custom Kraft Bags
                                 </h1>
-                                <p className="text-xl text-muted-foreground leading-relaxed">
-                                    Custom kraft bags with a choice of sizes and finishes.
+                                <p className="text-xl text-muted-foreground leading-relaxed catalog-intro">
+                                    Choose kraft bags to fit each order in a bag sized for its contents. Pick a size that fits the pack and any liner.
                                 </p>
                             </div>
 

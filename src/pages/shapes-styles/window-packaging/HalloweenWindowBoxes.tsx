@@ -90,8 +90,8 @@ const HalloweenWindowBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Halloween</span> Window Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Capitalize on the holiday rush with engaging thematic packaging.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Show sweets through a cutout in a Halloween box. Pick a shape for the window and a spot for your print.
                             </p>
                             <div className="pt-2">
                                 <Button

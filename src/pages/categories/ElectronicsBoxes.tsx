@@ -94,8 +94,8 @@ const ElectronicsBoxes = () => {
                             <h1 className="text-4xl md:text-5xl font-bold text-foreground">
                                 Electronics Boxes
                             </h1>
-                            <p className="text-[16px] text-muted-foreground leading-relaxed">
-                                Custom boxes for electronics, cables, and accessories, with space for protective inserts.
+                            <p className="text-[16px] text-muted-foreground leading-relaxed catalog-intro">
+                                Pack each device in a box sized to fit. Leave space for the plug, cord, and guide that ship with it.
                             </p>
                             <div className="pt-4 lg:pt-0">
                                 <div className="relative w-full max-w-[480px] h-[300px] overflow-hidden rounded-lg shadow-lg bg-muted mx-auto lg:mx-0">

@@ -99,8 +99,8 @@ const CustomPreRollConePackaging = () => {
                                 Custom <span className="text-primary">Pre Roll</span> Cone Packaging
                             </h1>
                             {/* STRICTLY 30-35 WORDS */}
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom pre roll cone packaging with protective packing options.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Fit sealed cone packs by size and count with pre roll cone packaging. Send pack size and count when you request a quote.
                             </p>
                             <div className="pt-2">
                                 <Button

@@ -86,8 +86,8 @@ const ChildResistantJointPackaging = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Custom</span> Child Resistant Joint Packaging
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom child resistant joint packaging with a choice of sizes and finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Fit sealed packs and account for closure clearances with child resistant joint packaging. Plan the label area around the closure design.
                             </p>
                             <div className="pt-2">
                                 <Button

@@ -85,8 +85,8 @@ const WhitePaperBags = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Custom</span> White Paper Bags
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom white paper bags with a choice of sizes and finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Carry shop items or gifts in white paper bags. Use the bright surface for logos and pick handles that suit the bag size.
                             </p>
                             <div className="pt-2">
                                 <Button

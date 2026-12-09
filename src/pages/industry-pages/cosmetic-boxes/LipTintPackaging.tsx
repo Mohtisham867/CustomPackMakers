@@ -92,8 +92,8 @@ const LipTintPackaging = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Custom</span> Lip Tint Packaging
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom lip tint packaging with gloss finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose lip tint packaging to fit tint tubes with room to list each shade. Share each tube or bottle size for a close fit.
                             </p>
                             <div className="pt-2">
                                 <Button

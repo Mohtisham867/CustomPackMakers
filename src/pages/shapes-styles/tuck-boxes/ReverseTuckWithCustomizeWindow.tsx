@@ -82,8 +82,8 @@ const ReverseTuckWithCustomizeWindow = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Reverse Tuck</span> Window Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Reverse tuck window boxes with closure options.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Show part of the item through a front cutout with reverse tuck window boxes. Position the cutout where it reveals the product.
                             </p>
                             <div className="pt-2">
                                 <Button

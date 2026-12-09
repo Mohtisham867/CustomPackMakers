@@ -105,8 +105,8 @@ const GamingSubscriptionBox = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 Gaming <span className="text-primary">Subscription Box</span>
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Our durable mailers protect your loot.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Fit a mix of gaming items and printed extras with a gaming subscription box. Print the game name on the lid for easy sorting.
                             </p>
                             <div className="pt-2">
                                 <Button

@@ -97,8 +97,8 @@ const JuulPackaging = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 Custom <span className="text-primary">Juul Pod</span> Packaging
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom juul pod packaging with child-resistant closure options.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose Juul pod packaging to match the pack to the size of the sealed pod. Match printed panels to each sealed pack.
                             </p>
                             <div className="pt-2">
                                 <Button

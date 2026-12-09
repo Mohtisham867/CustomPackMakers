@@ -100,8 +100,8 @@ const ChocolateGiftBoxes = () => {
                                 Custom <span className="text-primary">Chocolate</span> Gift Boxes
                             </h1>
                             {/* STRICTLY 30-35 WORDS */}
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom chocolate gift boxes with a choice of sizes and finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Arrange wrapped sweets, bars, or truffles by piece count with chocolate gift boxes. Choose where the logo or greeting will print.
                             </p>
                             <div className="pt-2">
                                 <Button

@@ -85,8 +85,8 @@ const CustomCbdCreamBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 Custom <span className="text-primary">CBD Cream</span> Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom CBD cream boxes with printed artwork and grease-resistant options.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use CBD cream boxes to pack cream jars with clearance for the lid. Lay out the product name and label details before printing.
                             </p>
                             <div className="pt-2">
                                 <Button

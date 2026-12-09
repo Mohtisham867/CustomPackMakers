@@ -113,8 +113,8 @@ const KraftBoxesWithLids = () => {
                                 <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-4">
                                     Kraft Boxes With Lids
                                 </h1>
-                                <p className="text-xl text-muted-foreground leading-relaxed">
-                                    Kraft boxes with lids. Choose a choice of sizes and finishes.
+                                <p className="text-xl text-muted-foreground leading-relaxed catalog-intro">
+                                    Use kraft boxes with lids to lift off the lid to show the contents. Match the stock and print to your product or order.
                                 </p>
                             </div>
 

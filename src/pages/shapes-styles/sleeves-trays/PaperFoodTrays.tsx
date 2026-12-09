@@ -72,8 +72,8 @@ const PaperFoodTrays = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Paper</span> Food Trays
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Paper food trays with a choice of sizes and finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose paper food trays to serve portions in a tray sized for each dish. Plan how customers will lift or slide out the contents.
                             </p>
                             <div className="pt-2">
                                 <Button

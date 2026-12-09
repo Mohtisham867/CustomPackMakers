@@ -100,8 +100,8 @@ const ChineseTakeoutBoxes = () => {
                                 Chinese <span className="text-primary">Takeout</span> Boxes
                             </h1>
                             {/* STRICTLY 30-35 WORDS */}
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Chinese takeout boxes with grease-resistant options.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use Chinese takeout boxes to stack takeaway orders with room for sides and mains. Size the pack for how customers will carry the order.
                             </p>
                             <div className="pt-2">
                                 <Button

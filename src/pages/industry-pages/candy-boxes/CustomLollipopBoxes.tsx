@@ -90,8 +90,8 @@ const CustomLollipopBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Custom</span> Lollipop Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom lollipop boxes with a choice of sizes and finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose lollipop boxes to present the candy without bending the stick. Pick a print design for your range of sweets.
                             </p>
                             <div className="pt-2">
                                 <Button

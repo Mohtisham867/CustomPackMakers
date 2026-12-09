@@ -82,8 +82,8 @@ const BeverageBoxes = () => {
               <h1 className="text-4xl md:text-5xl font-bold text-foreground">
                 Beverage Boxes
               </h1>
-              <p className="text-muted-foreground leading-relaxed text-[16px]">
-                Packaging for bottles, cups, and drink sets. Choose a box or sleeve that fits your product.
+              <p className="text-muted-foreground leading-relaxed text-[16px] catalog-intro">
+                Find boxes for cans, bottles, and drink cartons. Choose a pack layout that suits individual sales, gift sets, or orders with several drinks.
               </p>
               <div className="pt-4 lg:pt-0">
                 <div className="relative w-full max-w-[480px] h-[300px] overflow-hidden rounded-lg shadow-lg bg-muted mx-auto lg:mx-0">

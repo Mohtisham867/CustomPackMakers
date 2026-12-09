@@ -93,8 +93,8 @@ const DoubleWallTuckFront = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Double Wall</span> Tuck Front
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Double wall tuck front with corrugated board and reinforced structure.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use double wall tuck front to fit items between folded sides and close with a tab. Put shipping labels on a clear outer panel.
                             </p>
                             <div className="pt-2">
                                 <Button

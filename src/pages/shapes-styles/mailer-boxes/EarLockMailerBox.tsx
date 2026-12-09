@@ -87,8 +87,8 @@ const EarLockMailerBox = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Ear Lock</span> Mailer Box
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Discover the industry favorite for subscription and e-commerce packaging.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use an ear lock mailer box to close the lid with side tabs that tuck into place. Choose a box size for your usual orders.
                             </p>
                             <div className="pt-2">
                                 <Button

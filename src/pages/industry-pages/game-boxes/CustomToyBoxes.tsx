@@ -104,8 +104,8 @@ const CustomToyBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 Custom <span className="text-primary">Toy Boxes</span>
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Create magical unboxing moments with our vibrant, child-safe custom toy boxes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose toy boxes to pack toys with room for any loose accessories. Print the game title where it is easy to see.
                             </p>
                             <div className="pt-2">
                                 <Button

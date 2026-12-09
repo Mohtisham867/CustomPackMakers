@@ -100,8 +100,8 @@ const DietarySupplementPackaging = () => {
                                 Custom <span className="text-primary">Supplement</span> Packaging
                             </h1>
                             {/* STRICTLY 30-35 WORDS */}
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Package your health products securely with custom printed dietary supplement packaging.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose supplement packaging to fit bottles and leave room for directions and batch codes. Use print to show your menu item or brand.
                             </p>
                             <div className="pt-2">
                                 <Button

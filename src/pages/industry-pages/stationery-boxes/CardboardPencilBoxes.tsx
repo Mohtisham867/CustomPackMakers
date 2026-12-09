@@ -103,8 +103,8 @@ const CardboardPencilBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Custom Cardboard</span> Pencil Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom cardboard pencil boxes with your preferred size and print.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use cardboard pencil boxes to fit pencil sets without crushing the tips. Choose a size that fits the longest item.
                             </p>
                             <div className="pt-2">
                                 <Button

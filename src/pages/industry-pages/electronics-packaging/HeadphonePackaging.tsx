@@ -88,8 +88,8 @@ const HeadphonePackaging = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Headphone</span> Packaging
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Showcase your premium audio gear brilliantly with our custom headphone packaging.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Pack headphones and cords in a box with space for both. Print the model on the end so stock is easy to sort.
                             </p>
                             <div className="pt-2">
                                 <Button

@@ -100,8 +100,8 @@ const GiftCardBoxes = () => {
                                 Custom <span className="text-primary">Gift Card</span> Boxes
                             </h1>
                             {/* STRICTLY 30-35 WORDS */}
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom gift card boxes with your preferred size and print.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose gift card boxes to present cards with space for a note or insert. Pick a print design that suits the occasion.
                             </p>
                             <div className="pt-2">
                                 <Button

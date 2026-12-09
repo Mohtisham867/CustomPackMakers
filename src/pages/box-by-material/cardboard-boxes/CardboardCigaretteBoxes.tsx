@@ -94,8 +94,8 @@ const CardboardCigaretteBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Cardboard</span> Cigarette Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Cardboard cigarette boxes with your preferred size and print.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose cardboard cigarette boxes to fit sealed cases by size and count. Pick a size with room for the item and an insert.
                             </p>
                             <div className="pt-2">
                                 <Button

@@ -90,8 +90,8 @@ const CustomHardCandyBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Custom</span> Hard Candy Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom hard candy boxes with moisture-resistant finish options.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use hard candy boxes to pack wrapped sweets so flavors are easy to identify. Print the flavor and pack count on the box.
                             </p>
                             <div className="pt-2">
                                 <Button

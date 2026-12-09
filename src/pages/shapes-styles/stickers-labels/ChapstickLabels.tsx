@@ -51,7 +51,7 @@ const ChapstickLabels = () => {
             <div className="lg:col-span-7 space-y-6">
               <div className="w-20 h-1.5 bg-primary rounded-full"></div>
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight"><span className="text-primary">Custom</span> Chapstick Labels</h1>
-              <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">Custom chapstick labels with printed artwork.</p>
+              <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">Use chapstick labels to mark each tube with flavor and other pack details. Match the label width to the surface it goes on.</p>
               <Button size="lg" className="rounded-full bg-primary hover:bg-primary/90 text-primary-foreground px-8 py-6 text-lg font-medium shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300" onClick={() => document.getElementById('quote-form')?.scrollIntoView({ behavior: 'smooth' })}>Get a Quote</Button>
             </div>
             <div className="lg:col-span-5 relative w-full h-[300px] md:h-[400px] overflow-hidden rounded-xl shadow-2xl bg-muted group">

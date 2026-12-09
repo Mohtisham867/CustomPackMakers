@@ -81,8 +81,8 @@ const SportsBoxes = () => {
                             <h1 className="text-4xl md:text-5xl font-bold text-foreground">
                                 Sports Boxes
                             </h1>
-                            <p className="text-[16px] text-muted-foreground leading-relaxed">
-                                Custom packs for sporting goods and equipment, sized around handles and accessories.
+                            <p className="text-[16px] text-muted-foreground leading-relaxed catalog-intro">
+                                Find boxes sized for balls and other sports goods. Match each box to the item and leave room for size or team details.
                             </p>
                             <div className="pt-4 lg:pt-0">
                                 <div className="relative w-full max-w-[480px] h-[300px] overflow-hidden rounded-lg shadow-lg bg-muted mx-auto lg:mx-0">

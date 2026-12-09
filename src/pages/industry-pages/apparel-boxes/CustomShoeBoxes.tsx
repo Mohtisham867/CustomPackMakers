@@ -110,8 +110,8 @@ const CustomShoeBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Custom</span> Shoe Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom shoe boxes with a choice of sizes and finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Pack each pair in a box sized for its sole and height. Print the size, color, and style on an easy-to-read end panel.
                             </p>
                             <div className="pt-2">
                                 <Button

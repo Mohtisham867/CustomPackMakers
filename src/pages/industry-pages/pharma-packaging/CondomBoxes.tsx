@@ -101,8 +101,8 @@ const CondomBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Custom</span> Condom Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom condom boxes with a choice of sizes and finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose condom boxes to fit sealed packs with room for product and lot details. Plan space for the label details your product needs.
                             </p>
                             <div className="pt-2">
                                 <Button

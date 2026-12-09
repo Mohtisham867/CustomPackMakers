@@ -90,8 +90,8 @@ const TableTents = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Custom</span> Table Tents
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom table tents with printed artwork.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use table tents to display a short menu or offer on both sides. Match the label width to the surface it goes on.
                             </p>
                             <div className="pt-2">
                                 <Button

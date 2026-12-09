@@ -99,8 +99,8 @@ const LuxuryPreRollPackaging = () => {
                                 Luxury <span className="text-primary">Pre Roll</span> Packaging
                             </h1>
                             {/* STRICTLY 30-35 WORDS */}
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Luxury pre roll packaging with magnetic lids and fitted inserts.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose luxury pre roll packaging to organize sealed packs by count and length. Plan the print around each item and its label.
                             </p>
                             <div className="pt-2">
                                 <Button

@@ -85,8 +85,8 @@ const Delta8ThcBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 Custom <span className="text-primary">Delta 8 THC</span> Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom delta 8 THC boxes with child-resistant closure options and printed artwork.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose delta 8 THC boxes to fit sealed containers and allocate room for label details. Print the name and pack size on the carton.
                             </p>
                             <div className="pt-2">
                                 <Button

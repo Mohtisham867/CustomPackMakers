@@ -105,8 +105,8 @@ const HatShippingBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Custom</span> Hat Shipping Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom hat shipping boxes with a choice of sizes and finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose hat shipping boxes to keep hats in shape during delivery. Print the size and style on the outer panel.
                             </p>
                             <div className="pt-2">
                                 <Button

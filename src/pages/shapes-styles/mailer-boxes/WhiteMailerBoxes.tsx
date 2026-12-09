@@ -87,8 +87,8 @@ const WhiteMailerBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">White</span> Mailer Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                White mailer boxes with reinforced structure.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose white mailer boxes to use a light outer surface for printing or labels. Leave room for any wrapping used in transit.
                             </p>
                             <div className="pt-2">
                                 <Button

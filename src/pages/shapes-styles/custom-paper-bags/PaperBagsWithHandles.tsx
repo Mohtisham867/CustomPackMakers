@@ -85,8 +85,8 @@ const PaperBagsWithHandles = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Custom</span> Paper Bags With Handles
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Discover premium paper bags with handles.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use paper bags with handles to carry purchases in a paper bag with top handles. Pick a base size that suits what goes inside.
                             </p>
                             <div className="pt-2">
                                 <Button

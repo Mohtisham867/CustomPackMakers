@@ -103,8 +103,8 @@ const MarijuanaLabels = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 Marijuana <span className="text-primary">Labels</span>
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Marijuana labels with moisture-resistant finish options.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Fit labels to jars, bags, or boxes in your range. Share the pack shape and text when you ask for a quote.
                             </p>
                             <div className="pt-2">
                                 <Button

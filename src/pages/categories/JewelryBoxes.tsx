@@ -77,8 +77,8 @@ const JewelryBoxes = () => {
                             <h1 className="text-4xl md:text-5xl font-bold text-foreground leading-tight">
                                 Custom Jewelry Boxes
                             </h1>
-                            <p className="text-lg text-muted-foreground leading-relaxed">
-                                Custom jewelry boxes for rings, necklaces, and bracelets, with fitted inserts.
+                            <p className="text-lg text-muted-foreground leading-relaxed catalog-intro">
+                                Find boxes for rings, earrings, bracelets, and necklaces. Pick a size and insert that hold each piece neatly for display or gifting.
                             </p>
                             <div className="pt-4 lg:pt-0 mx-auto lg:mx-0">
                                 <div className="relative w-full max-w-[480px] h-[300px] overflow-hidden rounded-lg shadow-lg bg-muted mx-auto lg:mx-0">

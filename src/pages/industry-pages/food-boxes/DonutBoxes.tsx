@@ -100,8 +100,8 @@ const DonutBoxes = () => {
                                 Custom <span className="text-primary">Donut</span> Boxes
                             </h1>
                             {/* STRICTLY 30-35 WORDS */}
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom donut boxes with printed artwork and grease-resistant options.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose donut boxes to arrange donuts with room for icing and toppings. Size the pack for how customers will carry the order.
                             </p>
                             <div className="pt-2">
                                 <Button

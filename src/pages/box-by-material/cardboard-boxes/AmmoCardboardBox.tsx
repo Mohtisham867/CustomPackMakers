@@ -94,8 +94,8 @@ const AmmoCardboardBox = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Ammo</span> Cardboard Box
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Ammo cardboard box with your preferred size and print.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Pick a carton that fits your retail pack. Share the size, label text, and print art when you ask for pricing.
                             </p>
                             <div className="pt-2">
                                 <Button

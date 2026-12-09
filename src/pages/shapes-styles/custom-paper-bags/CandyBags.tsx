@@ -85,8 +85,8 @@ const CandyBags = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Custom</span> Candy Bags
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom candy bags with a choice of sizes and finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use candy bags to pack wrapped sweets in sizes that suit each mix. Pick the paper color and handle style for each order.
                             </p>
                             <div className="pt-2">
                                 <Button

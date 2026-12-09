@@ -120,8 +120,8 @@ const WaterproofLabels = () => {
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                 <span className="text-primary">Custom</span> Waterproof Labels
               </h1>
-              <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                Custom waterproof labels with printed artwork.
+              <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                Choose waterproof labels to compare label stocks for products exposed to moisture. Pick the shape and finish that suit the pack.
               </p>
               <Button
                 size="lg"

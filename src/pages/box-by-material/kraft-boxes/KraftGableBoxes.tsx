@@ -87,8 +87,8 @@ const KraftGableBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Kraft</span> Gable Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Durable and stylish kraft gable boxes with built-in handles for ultimate convenience.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use kraft gable boxes to carry orders or favors in a handled kraft pack. Match the stock and print to your product or order.
                             </p>
                             <div className="pt-2">
                                 <Button

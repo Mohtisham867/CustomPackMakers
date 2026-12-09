@@ -100,8 +100,8 @@ const HempGiftBoxes = () => {
                                 Custom <span className="text-primary">Hemp</span> Gift Boxes
                             </h1>
                             {/* STRICTLY 30-35 WORDS */}
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Celebrate sustainability with premium custom hemp gift boxes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose hemp gift boxes to present gift sets with room for inserts and notes. Leave room for tissue and a short card.
                             </p>
                             <div className="pt-2">
                                 <Button

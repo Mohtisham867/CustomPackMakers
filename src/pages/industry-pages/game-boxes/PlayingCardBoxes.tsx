@@ -105,8 +105,8 @@ const PlayingCardBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 Playing <span className="text-primary">Card Boxes</span>
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Our high-quality tuck boxes offer a perfect fit and elegant finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use playing card boxes to hold a card deck snugly between stacked uses. Size the box around all pieces in the set.
                             </p>
                             <div className="pt-2">
                                 <Button

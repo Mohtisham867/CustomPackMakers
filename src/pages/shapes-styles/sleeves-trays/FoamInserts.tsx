@@ -72,8 +72,8 @@ const FoamInserts = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Foam</span> Inserts
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Foam inserts with sizes tailored to your product.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose foam inserts to hold parts apart with a cutout fitted to each piece. Pick a fit that keeps the parts in place.
                             </p>
                             <div className="pt-2">
                                 <Button

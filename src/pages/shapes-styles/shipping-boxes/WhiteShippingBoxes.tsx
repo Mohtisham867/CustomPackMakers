@@ -93,8 +93,8 @@ const WhiteShippingBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">White</span> Shipping Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                White shipping boxes with corrugated board and reinforced structure.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose white shipping boxes to ship orders with room for padding and a label. Leave room to pad the contents before closing the box.
                             </p>
                             <div className="pt-2">
                                 <Button

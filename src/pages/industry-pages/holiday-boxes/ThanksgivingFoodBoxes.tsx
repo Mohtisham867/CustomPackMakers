@@ -99,8 +99,8 @@ const ThanksgivingFoodBoxes = () => {
                                 Thanksgiving <span className="text-primary">Food</span> Boxes
                             </h1>
                             {/* STRICTLY 30-35 WORDS */}
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Thanksgiving food boxes with printed artwork.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose Thanksgiving food boxes to pack sides, desserts, or meal orders by portion. Leave room for a note or name tag.
                             </p>
                             <div className="pt-2">
                                 <Button

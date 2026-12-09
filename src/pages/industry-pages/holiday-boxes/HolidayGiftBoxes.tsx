@@ -99,8 +99,8 @@ const HolidayGiftBoxes = () => {
                                 Holiday <span className="text-primary">Gift</span> Boxes
                             </h1>
                             {/* STRICTLY 30-35 WORDS */}
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Holiday gift boxes with printed artwork.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose holiday gift boxes to present a gift with room for tissue or an insert. Pick a print for your holiday table or display.
                             </p>
                             <div className="pt-2">
                                 <Button

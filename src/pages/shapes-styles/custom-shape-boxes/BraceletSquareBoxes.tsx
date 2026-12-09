@@ -92,8 +92,8 @@ const BraceletSquareBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Bracelet</span> Square Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Bracelet square boxes with a choice of sizes and finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Hold each bracelet on a pad in a square box. Pick a lid and print that suit the piece you sell.
                             </p>
                             <div className="pt-2">
                                 <Button

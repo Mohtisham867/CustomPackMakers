@@ -98,8 +98,8 @@ const EarringBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 Custom <span className="text-primary">Earring</span> Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Showcase your earrings in customized premium rigid boxes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose earring boxes to line up a pair on a fitted insert for display. Print your brand mark on the lid or base.
                             </p>
                             <div className="pt-2">
                                 <Button

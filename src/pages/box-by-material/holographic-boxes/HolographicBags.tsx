@@ -94,8 +94,8 @@ const HolographicBagsMaterial = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Iridescent</span> Holographic Bags
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Iridescent holographic bags with a choice of sizes and finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use iridescent holographic bags to draw attention to artwork as the pack catches light. Pick which parts of the artwork catch the light.
                             </p>
                             <div className="pt-2">
                                 <Button

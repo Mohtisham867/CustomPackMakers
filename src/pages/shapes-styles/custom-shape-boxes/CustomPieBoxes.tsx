@@ -92,8 +92,8 @@ const CustomPieBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Custom</span> Pie Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom pie boxes with a choice of sizes and finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Fit the tin and leave room above the crust with pie boxes. Plan where your brand mark sits on the finished box.
                             </p>
                             <div className="pt-2">
                                 <Button

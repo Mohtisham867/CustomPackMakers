@@ -94,8 +94,8 @@ const MagneticClosureBoxesMaterial = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Premium</span> Magnetic Closure Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Magnetic Closure Boxes sized for your products.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose magnetic closure boxes to close the lid with a clasp hidden in the box. Use the lid for your logo and product name.
                             </p>
                             <div className="pt-2">
                                 <Button

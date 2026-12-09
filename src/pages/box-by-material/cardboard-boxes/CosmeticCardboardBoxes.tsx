@@ -94,8 +94,8 @@ const CosmeticCardboardBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Cosmetic</span> Cardboard Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Cosmetic cardboard boxes with your preferred size and print.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose cosmetic cardboard boxes to fit retail products in a carton sized to the pack. Match the panel size to your artwork and label.
                             </p>
                             <div className="pt-2">
                                 <Button

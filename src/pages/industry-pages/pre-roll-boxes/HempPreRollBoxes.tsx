@@ -99,8 +99,8 @@ const HempPreRollBoxes = () => {
                                 Hemp <span className="text-primary">Pre Roll</span> Boxes
                             </h1>
                             {/* STRICTLY 30-35 WORDS */}
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Hemp pre roll boxes with child-resistant closure options.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use hemp pre roll boxes to organize sealed packs by count and length. Share the pack dimensions and label area for your quote.
                             </p>
                             <div className="pt-2">
                                 <Button

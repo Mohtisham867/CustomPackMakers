@@ -92,8 +92,8 @@ const MascaraBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Custom</span> Mascara Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom mascara boxes with a choice of sizes and finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use mascara boxes to fit each tube with room around the wand cap. Add the shade or product name to the outer panel.
                             </p>
                             <div className="pt-2">
                                 <Button

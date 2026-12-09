@@ -85,8 +85,8 @@ const CustomCbdLotionBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 Custom <span className="text-primary">CBD Lotion</span> Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom CBD lotion boxes with a choice of sizes and finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose CBD lotion boxes to leave room for the bottle and its pump. Share the closed container size when requesting a quote.
                             </p>
                             <div className="pt-2">
                                 <Button

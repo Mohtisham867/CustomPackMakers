@@ -87,8 +87,8 @@ const KraftGiftBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Kraft</span> Gift Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Kraft gift boxes with a choice of sizes and finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use kraft gift boxes to present a gift with kraft paper and room for tissue. Choose a print layout that suits the kraft finish.
                             </p>
                             <div className="pt-2">
                                 <Button

@@ -92,8 +92,8 @@ const SkinCarePackaging = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Custom</span> Skin Care Packaging
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom skin care packaging with moisture-resistant finish options.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose skin care packaging to group jars, tubes, and bottles by skin care step. Add the shade or product name to the outer panel.
                             </p>
                             <div className="pt-2">
                                 <Button

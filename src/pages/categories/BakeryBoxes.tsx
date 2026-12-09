@@ -82,8 +82,8 @@ const BakeryBoxes = () => {
               <h1 className="text-4xl md:text-5xl font-bold text-foreground">
                 Bakery Boxes
               </h1>
-              <p className="text-muted-foreground leading-relaxed text-[16px]">
-                Boxes for cakes, pastries, and cookies, with window and carry-handle options.
+              <p className="text-muted-foreground leading-relaxed text-[16px] catalog-intro">
+                Pack cakes, bread, and pastries in boxes sized for each bake. Compare window boxes, tuck tops, and carry packs for counter sales.
               </p>
               <div className="pt-4 lg:pt-0">
                 <div className="relative w-full max-w-[480px] h-[300px] overflow-hidden rounded-lg shadow-lg bg-muted mx-auto lg:mx-0">

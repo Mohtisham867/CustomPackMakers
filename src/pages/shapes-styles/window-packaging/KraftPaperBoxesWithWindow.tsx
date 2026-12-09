@@ -89,8 +89,8 @@ const KraftPaperBoxesWithWindow = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Kraft Paper Boxes</span> With Window
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Eco-conscious aesthetics paired brilliantly with crystal-clear product display.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use kraft paper boxes with window to show part of the product through a cutout. Position the cutout where it reveals the product.
                             </p>
                             <div className="pt-2">
                                 <Button

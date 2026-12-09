@@ -88,8 +88,8 @@ const DankVapePackaging = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 Custom <span className="text-primary">Dank Vape</span> Packaging
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom dank vape packaging with reflective printed finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use Dank vape packaging to fit sealed devices or bottles with room for labels. Send pack size and label requirements for a quote.
                             </p>
                             <div className="pt-2">
                                 <Button

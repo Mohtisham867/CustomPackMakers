@@ -85,8 +85,8 @@ const TinctureBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 Custom <span className="text-primary">Tincture</span> Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom tincture boxes with child-resistant closure options.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use tincture boxes to fit a dropper bottle with room around its cap. Lay out the product name and label details before printing.
                             </p>
                             <div className="pt-2">
                                 <Button

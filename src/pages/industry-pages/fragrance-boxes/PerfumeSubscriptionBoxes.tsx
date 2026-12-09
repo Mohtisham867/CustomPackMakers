@@ -105,8 +105,8 @@ const PerfumeSubscriptionBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 Perfume <span className="text-primary">Subscription Boxes</span>
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Perfume subscription boxes with a choice of sizes and finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose perfume subscription boxes to group scent samples with room for test strips. Use print to set each scent apart on display.
                             </p>
                             <div className="pt-2">
                                 <Button

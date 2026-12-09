@@ -153,8 +153,8 @@ const RestaurantCoffeeCups = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Restaurant</span> Coffee Cups
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Restaurant coffee cups with printed artwork and insulated options.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use restaurant coffee cups to serve dine-in or takeaway drinks in sizes for your menu. Match the cup size to each drink on offer.
                             </p>
                             <div className="pt-2">
                                 <Button

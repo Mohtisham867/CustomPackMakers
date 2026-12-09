@@ -97,8 +97,8 @@ const WeedSubscriptionBox = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 Custom <span className="text-primary">Weed Subscription</span> Box
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom weed subscription box with child-resistant closure options and printed artwork.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose a weed subscription box to pack a recurring set with room for an order note. Plan space for each sealed item and its label.
                             </p>
                             <div className="pt-2">
                                 <Button

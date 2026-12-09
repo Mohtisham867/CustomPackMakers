@@ -96,8 +96,8 @@ const BathBombPackaging = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 Custom <span className="text-primary">Bath Bomb</span> Packaging
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom bath bomb packaging with moisture-resistant finish options.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Fit each bath bomb in a box with room around its sides. Print the scent and weight where buyers can spot them.
                             </p>
                             <div className="pt-2">
                                 <Button

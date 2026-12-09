@@ -94,8 +94,8 @@ const CardboardInserts = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Cardboard</span> Inserts
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Cardboard inserts with your preferred size and print.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose cardboard inserts to keep each item seated in its own space. Send product measurements so the cutouts fit each item.
                             </p>
                             <div className="pt-2">
                                 <Button

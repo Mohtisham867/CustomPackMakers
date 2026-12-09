@@ -92,8 +92,8 @@ const HairExtensionBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Custom</span> Hair Extension Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom hair extension boxes with die-cut windows and soft-touch finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use hair extension boxes to fit bundled lengths with room for care details. Add the shade or product name to the outer panel.
                             </p>
                             <div className="pt-2">
                                 <Button

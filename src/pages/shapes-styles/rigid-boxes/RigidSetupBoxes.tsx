@@ -103,8 +103,8 @@ export default function RigidSetupBoxes() {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Premium</span> Rigid Setup Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Premium rigid setup boxes with a choice of sizes and finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose rigid setup boxes to pack goods in a rigid box that arrives ready to fill. Leave enough room for an insert or a note.
                             </p>
                             <div className="pt-2">
                                 <Button

@@ -89,8 +89,8 @@ const PillowBoxesWithWindow = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Pillow Boxes</span> With Window
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Curvy, elegant geometry partnered with transparent display windows.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use pillow boxes with window to show a small item through a cutout on the front. Allow room around the cutout for your printed artwork.
                             </p>
                             <div className="pt-2">
                                 <Button

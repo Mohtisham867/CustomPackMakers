@@ -96,8 +96,8 @@ const CustomKraftSoapBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 Custom <span className="text-primary">Kraft Soap</span> Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom kraft soap boxes with a choice of sizes and finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Fit each bar and leave room to show its scent with kraft soap boxes. Pick paper and print to suit your soap range.
                             </p>
                             <div className="pt-2">
                                 <Button

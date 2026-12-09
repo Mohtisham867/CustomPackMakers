@@ -103,8 +103,8 @@ const CustomBookmarks = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Custom</span> Bookmarks
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom bookmarks with printed artwork and folding paperboard.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use bookmarks to print designs on a strip slim enough for books. Pick a layout that suits the full set.
                             </p>
                             <div className="pt-2">
                                 <Button

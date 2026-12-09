@@ -103,8 +103,8 @@ const BookBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Custom</span> Book Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom book boxes with kraft paper stock and reinforced structure.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use book boxes to fit the cover and spine with room for wrapping. Add the item count and type to the print.
                             </p>
                             <div className="pt-2">
                                 <Button

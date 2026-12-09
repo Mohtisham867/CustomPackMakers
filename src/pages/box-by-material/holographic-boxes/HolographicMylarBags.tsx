@@ -94,8 +94,8 @@ const HolographicMylarBagsMaterial = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Iridescent</span> Holographic Mylar Bags
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Iridescent holographic mylar bags with a choice of sizes and finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Give Mylar bags a sheen that shifts in the light. Pick where the foil goes and leave room for your print.
                             </p>
                             <div className="pt-2">
                                 <Button

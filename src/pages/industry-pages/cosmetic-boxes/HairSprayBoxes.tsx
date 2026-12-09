@@ -92,8 +92,8 @@ const HairSprayBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Custom</span> Hair Spray Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom hair spray boxes with a choice of sizes and finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use hair spray boxes to fit the bottle and protect the shape of the cap. Leave space for product details and directions.
                             </p>
                             <div className="pt-2">
                                 <Button

@@ -125,8 +125,8 @@ const CosmeticBoxes = () => {
               <h1 className="text-4xl md:text-5xl font-bold text-foreground">
                 Cosmetic Boxes
               </h1>
-              <p className="text-[16px] text-muted-foreground mb-8 leading-relaxed">
-                Printed boxes for makeup and skincare, with windows and inserts for a close fit.
+              <p className="text-[16px] text-muted-foreground mb-8 leading-relaxed catalog-intro">
+                Find boxes for makeup, serums, and skin care sets. Pick a fit for each item and leave room for its label.
               </p>
               <div className="pt-4 lg:pt-0">
                 <div className="relative w-full max-w-[480px] h-[300px] overflow-hidden rounded-lg shadow-lg bg-muted mx-auto lg:mx-0">

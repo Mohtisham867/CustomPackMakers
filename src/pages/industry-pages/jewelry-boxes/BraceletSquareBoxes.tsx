@@ -100,8 +100,8 @@ const BraceletSquareBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Bracelet</span> Square Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Bracelet square boxes with fitted inserts.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use bracelet square boxes to hold a bracelet around a cushion or insert. Leave room for a care note or gift message.
                             </p>
                             <div className="pt-2">
                                 <Button

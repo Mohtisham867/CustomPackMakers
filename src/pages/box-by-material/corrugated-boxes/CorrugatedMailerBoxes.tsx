@@ -92,8 +92,8 @@ const CorrugatedMailerBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Corrugated</span> Mailer Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Corrugated mailer boxes with a choice of sizes and finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use corrugated mailer boxes to pack orders in a fluted box with a folding lid. Match the board grade to the load inside.
                             </p>
                             <div className="pt-2">
                                 <Button

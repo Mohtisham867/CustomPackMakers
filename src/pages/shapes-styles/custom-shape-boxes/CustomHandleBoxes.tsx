@@ -92,8 +92,8 @@ const CustomHandleBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Custom</span> Handle Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom handle boxes with a choice of sizes and finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use handle boxes to carry items by a handle built into the top. Pick a board and finish for the way it will display.
                             </p>
                             <div className="pt-2">
                                 <Button

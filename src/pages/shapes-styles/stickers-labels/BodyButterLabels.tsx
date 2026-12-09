@@ -70,8 +70,8 @@ const BodyButterLabels = () => {
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                 <span className="text-primary">Custom</span> Body Butter Labels
               </h1>
-              <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                Custom body butter labels with printed artwork and grease-resistant options.
+              <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                Use body butter labels to show scents and jar sizes on the lid or side. Pick the shape and finish that suit the pack.
               </p>
               <Button 
                 size="lg" 

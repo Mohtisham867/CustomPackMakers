@@ -103,8 +103,8 @@ const MarijuanaCartridgePackaging = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 Marijuana <span className="text-primary">Cartridge</span> Packaging
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Marijuana cartridge packaging with fitted inserts.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose marijuana cartridge packaging to fit sealed product packs by length and width. Plan label space before placing your order.
                             </p>
                             <div className="pt-2">
                                 <Button

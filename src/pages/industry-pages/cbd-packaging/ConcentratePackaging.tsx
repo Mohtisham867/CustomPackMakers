@@ -85,8 +85,8 @@ const ConcentratePackaging = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 Custom <span className="text-primary">Concentrate</span> Packaging
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom concentrate packaging with child-resistant closure options and printed artwork.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use concentrate packaging to fit sealed jars with room to print pack details. Choose print placement around the space needed for labels.
                             </p>
                             <div className="pt-2">
                                 <Button

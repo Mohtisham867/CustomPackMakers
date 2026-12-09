@@ -88,8 +88,8 @@ const KraftSandwichBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Kraft</span> Sandwich Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Kraft sandwich boxes with die-cut windows and grease-resistant options.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose kraft sandwich boxes to fit each sandwich without crushing the filling. Pick a size that fits the pack and any liner.
                             </p>
                             <div className="pt-2">
                                 <Button

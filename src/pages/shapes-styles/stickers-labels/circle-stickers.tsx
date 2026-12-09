@@ -90,8 +90,8 @@ const CircleStickers = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Custom</span> Circle Stickers
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom circle stickers with your preferred size and print.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use circle stickers to seal wraps or mark orders with a round sticker. Keep the print clear at the size you order.
                             </p>
                             <div className="pt-2">
                                 <Button

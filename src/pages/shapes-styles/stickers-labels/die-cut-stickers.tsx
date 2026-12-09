@@ -90,8 +90,8 @@ const DieCutStickers = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Custom</span> Die Cut Stickers
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom die cut stickers with your preferred size and print.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose die cut stickers to follow the edge of a logo or design. Match the stock and finish to how people use it.
                             </p>
                             <div className="pt-2">
                                 <Button

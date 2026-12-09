@@ -100,8 +100,8 @@ const CustomPizzaSliceBoxes = () => {
                                 Custom <span className="text-primary">Pizza Slice</span> Boxes
                             </h1>
                             {/* STRICTLY 30-35 WORDS */}
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom pizza slice boxes with printed artwork and grease-resistant options.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use pizza slice boxes to keep one slice flat in a box sized to fit. Choose a size that matches the portions you serve.
                             </p>
                             <div className="pt-2">
                                 <Button

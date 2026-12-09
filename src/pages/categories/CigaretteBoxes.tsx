@@ -82,8 +82,8 @@ const CigaretteBoxes = () => {
               <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-6">
                 Cigarette Boxes
               </h1>
-              <p className="text-[16px] text-muted-foreground mb-8 leading-relaxed max-w-2xl">
-                Custom cigarette packs, cartons, and counter displays sized for your retail units.
+              <p className="text-[16px] text-muted-foreground mb-8 leading-relaxed max-w-2xl catalog-intro">
+                Find retail packs, cartons, and shelf trays in sizes that fit. Share the pack size and space for your label text.
               </p>
               <div className="relative w-full max-w-[480px] h-[300px] overflow-hidden rounded-lg shadow-lg bg-muted mx-auto lg:mx-0">
                 <img

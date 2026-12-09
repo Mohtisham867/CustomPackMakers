@@ -101,8 +101,8 @@ const BusinessLabels = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Custom</span> Business Labels
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom business labels with printed artwork.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose business labels to identify orders and products with clear brand details. Leave room for a barcode and clear product details.
                             </p>
                             <div className="pt-2">
                                 <Button

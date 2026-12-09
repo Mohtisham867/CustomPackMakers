@@ -85,8 +85,8 @@ const CbdHempOilBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 Custom <span className="text-primary">Hemp Oil</span> Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom hemp oil boxes with printed artwork and grease-resistant options.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use hemp oil boxes to hold oil bottles upright with room for the cap. Print the name and pack size on the carton.
                             </p>
                             <div className="pt-2">
                                 <Button

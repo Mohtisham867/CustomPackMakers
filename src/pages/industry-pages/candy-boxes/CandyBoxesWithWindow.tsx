@@ -100,8 +100,8 @@ const CandyBoxesWithWindow = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Custom</span> Candy Boxes With Window
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom candy boxes with window. Choose a choice of sizes and finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Show wrapped sweets through a cutout in the box. Place the window where it leaves space for the brand and flavor.
                             </p>
                             <div className="pt-2">
                                 <Button

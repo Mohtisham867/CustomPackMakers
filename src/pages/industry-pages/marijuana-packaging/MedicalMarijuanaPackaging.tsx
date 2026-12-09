@@ -103,8 +103,8 @@ const MedicalMarijuanaPackaging = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 Medical <span className="text-primary">Marijuana</span> Packaging
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Medical marijuana packaging with tamper-evident options.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Size the outer box around each sealed pack. Plan a spot for the brand and leave room for the label text.
                             </p>
                             <div className="pt-2">
                                 <Button

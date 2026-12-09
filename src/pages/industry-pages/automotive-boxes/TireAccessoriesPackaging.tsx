@@ -102,8 +102,8 @@ const TireAccessoriesPackaging = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Custom</span> Tire Accessories Packaging
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Specialized packaging for the wheels that keep us moving.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose tire accessories packaging to keep small caps, tools, and fittings together. Leave space for a parts list and fitting notes.
                             </p>
                             <div className="pt-2">
                                 <Button

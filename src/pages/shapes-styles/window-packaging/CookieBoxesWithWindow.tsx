@@ -89,8 +89,8 @@ const CookieBoxesWithWindow = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Cookie Boxes</span> With Window
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Cookie boxes with window. Choose clear display options.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Show the bake through a cutout in the cookie box. Place the window where shoppers can see the cookies and read the label.
                             </p>
                             <div className="pt-2">
                                 <Button

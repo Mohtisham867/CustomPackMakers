@@ -72,8 +72,8 @@ const CoffeeSleeves = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Coffee</span> Sleeves
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Coffee sleeves with sizes tailored to your product.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Add a paper grip that slides onto hot coffee cups. Match the sleeve size to your cup and keep your café logo in view.
                             </p>
                             <div className="pt-2">
                                 <Button

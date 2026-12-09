@@ -102,8 +102,8 @@ const BasketballBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Custom</span> Basketball Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Showcase your basketball equipment with high-strength custom packaging.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use basketball boxes to fit the ball and leave room for size details. Leave room for a team logo or brand mark.
                             </p>
                             <div className="pt-2">
                                 <Button

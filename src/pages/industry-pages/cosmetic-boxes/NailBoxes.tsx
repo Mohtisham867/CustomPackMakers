@@ -92,8 +92,8 @@ const NailBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Custom</span> Nail Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom nail boxes with die-cut windows.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose nail boxes to pack nail sets with room for tools and instructions. Leave space for product details and directions.
                             </p>
                             <div className="pt-2">
                                 <Button

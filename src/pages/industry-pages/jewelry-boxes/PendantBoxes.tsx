@@ -98,8 +98,8 @@ const PendantBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 Custom <span className="text-primary">Pendant</span> Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Showcase your delicate pendants in bespoke rigid boxes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use pendant boxes to pin the pendant in place and tuck the chain away. Choose an insert color that suits the piece.
                             </p>
                             <div className="pt-2">
                                 <Button

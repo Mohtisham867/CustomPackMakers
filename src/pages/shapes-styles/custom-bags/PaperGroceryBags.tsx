@@ -107,8 +107,8 @@ const PaperGroceryBags = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Custom</span> Paper Grocery Bags
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom paper grocery bags with printed artwork and kraft paper stock.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose paper grocery bags to carry grocery items with room at the base. Pick a design that fits the bag and its use.
                             </p>
                             <div className="pt-2">
                                 <Button

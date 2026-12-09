@@ -92,8 +92,8 @@ const TriangleBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Triangle</span> Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Triangle boxes with a choice of sizes and finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use triangle boxes to fit treats or gifts in a carton with angled sides. Plan where your brand mark sits on the finished box.
                             </p>
                             <div className="pt-2">
                                 <Button

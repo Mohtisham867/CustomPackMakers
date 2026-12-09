@@ -70,8 +70,8 @@ const Decals = () => {
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                 <span className="text-primary">Custom</span> Decals
               </h1>
-              <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                Custom decals with die-cut windows and printed artwork.
+              <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                Choose decals to apply artwork in a shape fitted to the surface. Pick the shape and finish that suit the pack.
               </p>
               <Button 
                 size="lg" 

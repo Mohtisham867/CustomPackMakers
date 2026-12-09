@@ -99,8 +99,8 @@ const ThanksgivingBoxes = () => {
                                 <span className="text-primary">Thanksgiving</span> Boxes
                             </h1>
                             {/* STRICTLY 30-35 WORDS */}
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Thanksgiving boxes with printed artwork.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use Thanksgiving boxes to pack holiday treats or small gifts in matching boxes. Choose the size for the gift or order.
                             </p>
                             <div className="pt-2">
                                 <Button

@@ -92,8 +92,8 @@ const CandleBoxesWithWindow = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Candle Boxes</span> With Window
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Candle boxes with window. Choose a choice of sizes and finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use candle boxes with window to show the candle label through a front cutout. Position the window where it shows the main detail.
                             </p>
                             <div className="pt-2">
                                 <Button

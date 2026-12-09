@@ -87,8 +87,8 @@ const PaperTubePackaging = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Paper</span> Tube Packaging
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Paper tube packaging with a choice of closures.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose paper tube packaging to pack small goods with room for a note. Pick a size that fits the pack and any liner.
                             </p>
                             <div className="pt-2">
                                 <Button

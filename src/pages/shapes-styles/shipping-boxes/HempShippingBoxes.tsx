@@ -93,8 +93,8 @@ const HempShippingBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Hemp</span> Shipping Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Hemp shipping boxes with corrugated board and reinforced structure.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use hemp shipping boxes to size shipper boxes to the goods and padding. Leave room to pad the contents before closing the box.
                             </p>
                             <div className="pt-2">
                                 <Button

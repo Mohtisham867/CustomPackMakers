@@ -103,8 +103,8 @@ const PencilBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Custom</span> Pencil Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom pencil boxes with printed artwork and folding paperboard.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use pencil boxes to sort pencils by set length and piece count. Pick a layout that suits the full set.
                             </p>
                             <div className="pt-2">
                                 <Button

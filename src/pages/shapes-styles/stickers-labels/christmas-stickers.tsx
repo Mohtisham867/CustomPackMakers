@@ -90,8 +90,8 @@ const ChristmasStickers = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Custom</span> Christmas Stickers
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom christmas stickers with your preferred size and print.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use Christmas stickers to seal gift wrap or mark seasonal orders. Match the label width to the surface it goes on.
                             </p>
                             <div className="pt-2">
                                 <Button

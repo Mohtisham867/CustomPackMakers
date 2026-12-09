@@ -74,8 +74,8 @@ const CorrugatedBoxes = () => {
                             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground">
                                 Custom Corrugated Boxes
                             </h1>
-                            <p className="text-muted-foreground leading-relaxed text-[16px] px-4 lg:px-0">
-                                Corrugated cartons and mailers for retail orders, shipping, and product protection.
+                            <p className="text-muted-foreground leading-relaxed text-[16px] px-4 lg:px-0 catalog-intro">
+                                Pack large or fragile goods in boxes with a fluted board. Pick the flap type and set space for your print.
                             </p>
                             <div className="flex justify-center lg:justify-start">
                                 <div className="w-full max-w-[480px] h-[300px] bg-gray-200 rounded-lg shadow-lg flex items-center justify-center overflow-hidden">

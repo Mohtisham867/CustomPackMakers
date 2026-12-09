@@ -105,8 +105,8 @@ const CustomBusinessCards = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Custom</span> Business Cards
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom business cards with printed artwork.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Present contact details on cards sized for a wallet with business cards. Pick a layout that suits the full set.
                             </p>
                             <div className="pt-2">
                                 <Button

@@ -81,8 +81,8 @@ const CustomInsertsDividers = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 Custom Inserts & Dividers
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom inserts and dividers with sizes tailored to your product.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use inserts &amp; dividers to keep each item seated in its own space. Send product measurements so the cutouts fit each item.
                             </p>
                             <div className="pt-2">
                                 <Button

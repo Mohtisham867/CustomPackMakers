@@ -113,8 +113,8 @@ const KraftTuckTopBoxes = () => {
                                 <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-4">
                                     Kraft Tuck Top Boxes
                                 </h1>
-                                <p className="text-xl text-muted-foreground leading-relaxed">
-                                    Kraft tuck top boxes with a choice of sizes and finishes.
+                                <p className="text-xl text-muted-foreground leading-relaxed catalog-intro">
+                                    Use kraft tuck top boxes to close a folding carton with a tab that slots inside. Choose a print layout that suits the kraft finish.
                                 </p>
                             </div>
 

@@ -94,8 +94,8 @@ const CardboardBoxWithInserts = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Cardboard Box</span> With Inserts
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Cardboard box with inserts. Choose your preferred size and print.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Keep the product seated in a cardboard carton with a fitted insert. Share the item dimensions so the tray can fit.
                             </p>
                             <div className="pt-2">
                                 <Button

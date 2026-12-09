@@ -153,8 +153,8 @@ const DoubleWallCoffeeCups = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Double Wall</span> Coffee Cups
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Double wall coffee cups with printed artwork and insulated options.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use double wall coffee cups to serve hot drinks in a cup with a second wall. Pick a size that matches your drinks menu.
                             </p>
                             <div className="pt-2">
                                 <Button

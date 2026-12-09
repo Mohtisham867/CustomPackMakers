@@ -151,8 +151,8 @@ const CoffeeCupsWithLids = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Coffee Cups</span> With Lids
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Coffee cups with lids. Choose a choice of sizes and finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose coffee cups with lids to pair drinks with lids sized for each cup rim. Use the outside for a café logo or design.
                             </p>
                             <div className="pt-2">
                                 <Button

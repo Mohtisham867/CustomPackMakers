@@ -87,8 +87,8 @@ const CustomPaperCups = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Custom</span> Paper Cups
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom paper cups with a choice of sizes and finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use paper cups to serve drinks with cup sizes matched to your menu. Choose a print layout that suits the kraft finish.
                             </p>
                             <div className="pt-2">
                                 <Button

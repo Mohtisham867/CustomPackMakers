@@ -97,8 +97,8 @@ const CBDVapeBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 Custom <span className="text-primary">CBD Vape</span> Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom CBD vape boxes with clear display options.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use CBD vape boxes to fit sealed devices or bottles with room for labels. Send pack size and label requirements for a quote.
                             </p>
                             <div className="pt-2">
                                 <Button

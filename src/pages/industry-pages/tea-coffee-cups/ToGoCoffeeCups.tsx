@@ -153,8 +153,8 @@ const ToGoCoffeeCups = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">To Go</span> Coffee Cups
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                To go coffee cups with insulated options.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose to go coffee cups to hand out takeaway drinks in cups with fitted lids. Pick a size that matches your drinks menu.
                             </p>
                             <div className="pt-2">
                                 <Button

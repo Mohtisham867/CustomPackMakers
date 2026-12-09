@@ -85,8 +85,8 @@ const CookieBags = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Custom</span> Cookie Bags
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom cookie bags with a choice of sizes and finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use cookie bags to pack cookies without stacking delicate decorations. Pick the paper color and handle style for each order.
                             </p>
                             <div className="pt-2">
                                 <Button

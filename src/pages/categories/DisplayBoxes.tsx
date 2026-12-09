@@ -115,8 +115,8 @@ const DisplayBoxes = () => {
                             <h1 className="text-4xl md:text-5xl font-bold text-foreground">
                                 Display Boxes
                             </h1>
-                            <p className="text-[16px] text-muted-foreground leading-relaxed">
-                                Printed counter displays sized around your product rows and available shelf space.
+                            <p className="text-[16px] text-muted-foreground leading-relaxed catalog-intro">
+                                Keep small products easy to see with trays, stands, and counter boxes. Match the display to your shelf space and stock levels.
                             </p>
                             <div className="pt-4">
                                 <div className="relative w-full max-w-[480px] h-[300px] overflow-hidden rounded-lg shadow-lg">

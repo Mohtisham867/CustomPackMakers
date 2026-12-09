@@ -81,8 +81,8 @@ const SubscriptionBoxesEcommerce = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 Subscription Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Curated packaging experiences built for recurring transit.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use subscription boxes to pack a recurring set with room for an order note. Leave room for a return slip or note.
                             </p>
                             <div className="pt-2">
                                 <Button

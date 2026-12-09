@@ -85,8 +85,8 @@ const PaperShoppingBags = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Custom</span> Paper Shopping Bags
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Discover premium paper shopping bags.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose paper shopping bags to carry shop purchases with handles sized for each bag. Pick a base size that suits what goes inside.
                             </p>
                             <div className="pt-2">
                                 <Button

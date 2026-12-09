@@ -127,6 +127,27 @@ div:has(> div > nav[aria-label="breadcrumb"]) + :is(section, main) div:has(> h1)
   padding-top: 0;
 }
 
+.catalog-intro {
+  max-inline-size: 54ch;
+  text-wrap: balance;
+}
+
+.text-center > .catalog-intro {
+  margin-inline: auto;
+}
+
+@media (max-width: 479px) {
+  .catalog-intro {
+    font-size: 0.875rem;
+  }
+}
+
+@media (max-width: 359px) {
+  .catalog-intro {
+    font-size: 0.8125rem;
+  }
+}
+
 @layer utilities {
   .gradient-primary {
     background: linear-gradient(135deg, hsl(var(--brand-gradient-start)), hsl(var(--brand-gradient-end)));

@@ -87,8 +87,8 @@ const CustomHandleBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Custom</span> Handle Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Eco-friendly kraft handle boxes designed for retail convenience.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use handle boxes to carry items by a handle built into the top. Match the stock and print to your product or order.
                             </p>
                             <div className="pt-2">
                                 <Button

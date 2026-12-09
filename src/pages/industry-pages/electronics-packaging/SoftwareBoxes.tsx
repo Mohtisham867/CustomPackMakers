@@ -88,8 +88,8 @@ const SoftwareBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Software</span> Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Package your digital solutions professionally with our custom printed software boxes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose software boxes to box printed guides and other pieces of a kit. Share the product dimensions to plan the fit.
                             </p>
                             <div className="pt-2">
                                 <Button

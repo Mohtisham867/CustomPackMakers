@@ -100,8 +100,8 @@ const MiniCerealBoxes = () => {
                                 Custom <span className="text-primary">Mini Cereal</span> Boxes
                             </h1>
                             {/* STRICTLY 30-35 WORDS */}
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Package your delicious breakfast portions with custom printed mini cereal boxes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use mini cereal boxes to group small cereal packs by flavor or serving size. Choose a size that matches the portions you serve.
                             </p>
                             <div className="pt-2">
                                 <Button

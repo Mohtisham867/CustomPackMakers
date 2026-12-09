@@ -106,8 +106,8 @@ const KraftMylarBags = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Kraft</span> Mylar Bags
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Kraft mylar bags with kraft paper stock.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use kraft Mylar bags to fit the pouch to a fill size and closure. Match the kraft stock and print to your range.
                             </p>
                             <div className="pt-2">
                                 <Button

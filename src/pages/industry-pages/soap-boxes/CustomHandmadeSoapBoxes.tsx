@@ -95,8 +95,8 @@ const CustomHandmadeSoapBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 Custom <span className="text-primary">Handmade Soap</span> Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom handmade soap boxes with a choice of sizes and finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose handmade soap boxes to fit each bar and leave room to show its scent. Pick paper and print to suit your soap range.
                             </p>
                             <div className="pt-2">
                                 <Button

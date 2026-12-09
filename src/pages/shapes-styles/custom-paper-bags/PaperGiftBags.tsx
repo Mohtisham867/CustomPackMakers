@@ -85,8 +85,8 @@ const PaperGiftBags = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Custom</span> Paper Gift Bags
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom paper gift bags with a choice of sizes and finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose paper gift bags to present gifts in bags with room for tissue. Pick a base size that suits what goes inside.
                             </p>
                             <div className="pt-2">
                                 <Button

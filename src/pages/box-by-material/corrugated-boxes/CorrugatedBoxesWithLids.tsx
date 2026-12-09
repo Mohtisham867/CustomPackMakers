@@ -92,8 +92,8 @@ const CorrugatedBoxesWithLids = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Corrugated</span> Boxes With Lids
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Corrugated boxes with lids. Choose a choice of sizes and finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose corrugated boxes with lids to pack items in a corrugated base under a fitted lid. Match the board grade to the load inside.
                             </p>
                             <div className="pt-2">
                                 <Button

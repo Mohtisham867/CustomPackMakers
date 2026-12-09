@@ -99,8 +99,8 @@ const CustomHalloweenBoxes = () => {
                                 Custom <span className="text-primary">Halloween</span> Boxes
                             </h1>
                             {/* STRICTLY 30-35 WORDS */}
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom halloween boxes with printed artwork.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Pack wrapped sweets and favors for autumn events with Halloween boxes. Pick a print for your holiday table or display.
                             </p>
                             <div className="pt-2">
                                 <Button

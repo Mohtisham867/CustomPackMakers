@@ -102,8 +102,8 @@ const TennisBallBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Custom</span> Tennis Ball Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Elevate your tennis brand with sleek, modern custom packaging.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose tennis ball boxes to group balls or tubes by set count. Leave room for a team logo or brand mark.
                             </p>
                             <div className="pt-2">
                                 <Button

@@ -100,8 +100,8 @@ const CustomPopcornBoxes = () => {
                                 Custom <span className="text-primary">Popcorn</span> Boxes
                             </h1>
                             {/* STRICTLY 30-35 WORDS */}
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom popcorn boxes with printed artwork and grease-resistant options.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose popcorn boxes to serve portions in boxes sized for single orders. Pick the format that suits your takeaway counter.
                             </p>
                             <div className="pt-2">
                                 <Button

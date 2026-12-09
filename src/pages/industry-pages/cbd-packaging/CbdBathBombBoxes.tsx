@@ -85,8 +85,8 @@ const CbdBathBombBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 Custom <span className="text-primary">Bath Bomb</span> Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom bath bomb boxes with printed artwork.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose bath bomb boxes to hold each bath bomb with space around its edges. Print the name and pack size on the carton.
                             </p>
                             <div className="pt-2">
                                 <Button

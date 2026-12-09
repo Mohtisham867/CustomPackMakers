@@ -94,8 +94,8 @@ const HolographicFoilingBoxesMaterial = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Iridescent</span> Holographic Foiling Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Iridescent holographic foiling boxes with a choice of sizes and finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Add a shifting foil sheen to logos or artwork on retail boxes. Choose the panels and highlights where you want the finish to show.
                             </p>
                             <div className="pt-2">
                                 <Button

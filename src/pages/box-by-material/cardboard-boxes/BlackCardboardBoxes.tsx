@@ -94,8 +94,8 @@ const BlackCardboardBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Black</span> Cardboard Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Black cardboard boxes with your preferred size and print.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use black cardboard boxes to give dark packaging a base for light print or foil. Choose a board grade that suits the item weight.
                             </p>
                             <div className="pt-2">
                                 <Button

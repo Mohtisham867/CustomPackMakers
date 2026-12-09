@@ -92,8 +92,8 @@ const CardboardGableBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Cardboard</span> Gable Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Cardboard gable boxes with built-in handles and corrugated board.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Carry boxed goods using a handle folded from board with cardboard gable boxes. Compare sizes for gift orders, favors, or retail packs.
                             </p>
                             <div className="pt-2">
                                 <Button

@@ -92,8 +92,8 @@ const GableBoxesWithWindow = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Window</span> Gable Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Combine the convenience of handle packaging with maximum product visibility.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Carry gifts or snacks using the handle at the top with window gable boxes. Position the cutout where it reveals the product.
                             </p>
                             <div className="pt-2">
                                 <Button

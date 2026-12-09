@@ -100,8 +100,8 @@ const ChristmasGiftBoxes = () => {
                                 Christmas <span className="text-primary">Gift</span> Boxes
                             </h1>
                             {/* STRICTLY 30-35 WORDS */}
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Elevate your seasonal gifting with premium custom Christmas gift boxes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use Christmas gift boxes to present a gift with room for tissue or an insert. Leave room for a note or name tag.
                             </p>
                             <div className="pt-2">
                                 <Button

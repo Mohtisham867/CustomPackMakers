@@ -100,8 +100,8 @@ const PaperFoodTrays = () => {
                                 Custom <span className="text-primary">Paper Food</span> Trays
                             </h1>
                             {/* STRICTLY 30-35 WORDS */}
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom paper food trays with printed artwork and folding paperboard.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose paper food trays to serve portions in a tray sized for each dish. Pick the format that suits your takeaway counter.
                             </p>
                             <div className="pt-2">
                                 <Button

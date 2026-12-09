@@ -143,8 +143,8 @@ const CompostableCoffeeCups = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Compostable</span> Coffee Cups
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Compostable coffee cups with printed artwork.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Compare cup stocks with the rules at your local compost site. Pick a size and print for the drinks you serve.
                             </p>
                             <div className="pt-2">
                                 <Button

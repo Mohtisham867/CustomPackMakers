@@ -110,8 +110,8 @@ const CardboardBoxes = () => {
                             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground">
                                 Cardboard Boxes
                             </h1>
-                            <p className="text-muted-foreground leading-relaxed text-[16px] px-4 lg:px-0">
-                                Printed cardboard boxes for retail, gifts, and shipping in the sizes your products need.
+                            <p className="text-muted-foreground leading-relaxed text-[16px] px-4 lg:px-0 catalog-intro">
+                                Pack gifts, retail goods, and orders in boxes cut to fit. Pick the board and print that suit what goes inside.
                             </p>
                             <div className="flex justify-center lg:justify-start">
                                 <div className="w-full max-w-[480px] h-[300px] bg-gray-200 rounded-lg shadow-lg flex items-center justify-center overflow-hidden">

@@ -72,8 +72,8 @@ const GiftCardSleeves = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Gift</span> Card Sleeves
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Gift card sleeves with your preferred size and print.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use gift card sleeves to cover each card with a slim sleeve and message area. Choose print placement around folds and edges.
                             </p>
                             <div className="pt-2">
                                 <Button

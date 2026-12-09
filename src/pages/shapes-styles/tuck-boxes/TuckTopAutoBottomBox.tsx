@@ -82,8 +82,8 @@ const TuckTopAutoBottomBox = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Tuck Top</span> Auto Bottom
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Tuck top auto bottom with a choice of sizes and finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose tuck top auto bottom to set up the base quickly as the carton opens. Check the product size and room inside the flaps.
                             </p>
                             <div className="pt-2">
                                 <Button

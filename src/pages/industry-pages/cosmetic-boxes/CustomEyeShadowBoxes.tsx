@@ -92,8 +92,8 @@ const CustomEyeShadowBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Custom</span> Eye Shadow Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom eye shadow boxes with die-cut windows and magnetic lids.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose eye shadow boxes to fit each compact or palette with room for print. Share each tube or bottle size for a close fit.
                             </p>
                             <div className="pt-2">
                                 <Button

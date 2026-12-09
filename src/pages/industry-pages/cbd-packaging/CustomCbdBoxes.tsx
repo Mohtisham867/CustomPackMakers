@@ -85,8 +85,8 @@ const CustomCbdBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 Bespoke <span className="text-primary">Custom CBD</span> Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Bespoke custom CBD boxes with printed artwork.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use CBD boxes to match the pack to each sealed bottle or pouch. Print the name and pack size on the carton.
                             </p>
                             <div className="pt-2">
                                 <Button

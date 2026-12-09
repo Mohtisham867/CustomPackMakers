@@ -92,8 +92,8 @@ const NailPolishBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Custom</span> Nail Polish Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom nail polish boxes with die-cut windows.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Keep small glass bottles upright inside each carton with nail polish boxes. Choose a print finish that fits your beauty range.
                             </p>
                             <div className="pt-2">
                                 <Button

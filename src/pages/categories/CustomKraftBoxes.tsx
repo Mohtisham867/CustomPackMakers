@@ -133,8 +133,8 @@ const CustomKraftBoxes = () => {
                             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground">
                                 Custom <span className="text-primary">Kraft</span> Boxes
                             </h1>
-                            <p className="text-muted-foreground leading-relaxed text-[16px] px-4 lg:px-0">
-                                Natural kraft mailers, retail cartons, and gift boxes in custom sizes.
+                            <p className="text-muted-foreground leading-relaxed text-[16px] px-4 lg:px-0 catalog-intro">
+                                Pack gifts, snacks, or shop goods in kraft boxes. Pick folds, cutouts, or handles to suit what goes in each pack.
                             </p>
                             <div className="flex justify-center lg:justify-start">
                                 <div className="w-full max-w-[480px] h-[300px] bg-gray-200 rounded-lg shadow-lg flex items-center justify-center overflow-hidden">

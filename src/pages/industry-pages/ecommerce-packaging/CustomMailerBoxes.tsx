@@ -81,8 +81,8 @@ const CustomMailerBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 Custom Mailer Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Elevate your unboxing experience with our premium custom mailer boxes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose mailer boxes to pack online orders with a lid that folds shut. Use print where customers see it when opening.
                             </p>
                             <div className="pt-2">
                                 <Button

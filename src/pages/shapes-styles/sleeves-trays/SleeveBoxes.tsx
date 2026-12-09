@@ -72,8 +72,8 @@ const SleeveBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Sleeve</span> Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Sleeve boxes with sizes tailored to your product.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose sleeve boxes to wrap the outside with a band sized to fit. Pick a fit that keeps the parts in place.
                             </p>
                             <div className="pt-2">
                                 <Button

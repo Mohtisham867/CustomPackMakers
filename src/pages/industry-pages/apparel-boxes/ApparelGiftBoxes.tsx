@@ -105,8 +105,8 @@ const ApparelGiftBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Custom</span> Apparel Gift Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom apparel gift boxes with a choice of sizes and finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Present folded clothes or accessories in a printed gift box. Pick a size that fits the set and leaves space for tissue paper.
                             </p>
                             <div className="pt-2">
                                 <Button

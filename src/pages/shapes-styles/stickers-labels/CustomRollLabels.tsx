@@ -70,8 +70,8 @@ const CustomRollLabels = () => {
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                 <span className="text-primary">Custom</span> Custom Roll Labels
               </h1>
-              <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                Custom custom roll labels with your preferred size and print.
+              <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                Order printed labels on rolls for applying by hand or machine. Share the roll direction, label dimensions, and core size you need.
               </p>
               <Button 
                 size="lg" 

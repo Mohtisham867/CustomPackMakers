@@ -86,8 +86,8 @@ const ChildResistantPreRollBox = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Custom</span> Child Resistant Pre Roll Box
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom child resistant pre roll box with a choice of sizes and finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Pack sealed pre-rolls in boxes sized for each set. Ask about closure options and leave space for the required label.
                             </p>
                             <div className="pt-2">
                                 <Button

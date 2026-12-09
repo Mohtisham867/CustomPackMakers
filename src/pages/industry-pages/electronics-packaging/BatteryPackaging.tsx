@@ -99,8 +99,8 @@ const BatteryPackaging = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Battery</span> Packaging
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Battery packaging with a choice of sizes and finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Choose battery packaging to hold packs in place and keep model details clear. Share the product dimensions to plan the fit.
                             </p>
                             <div className="pt-2">
                                 <Button

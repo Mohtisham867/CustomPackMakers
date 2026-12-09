@@ -72,8 +72,8 @@ const PackagingInserts = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Packaging</span> Inserts
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Packaging inserts with sizes tailored to your product.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Seat each item in its own slot so it stays in place. Send the item sizes so the tray can fit.
                             </p>
                             <div className="pt-2">
                                 <Button

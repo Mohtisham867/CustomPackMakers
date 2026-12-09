@@ -78,8 +78,8 @@ const BlackMailerBoxes = () => {
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight">
                                 <span className="text-primary">Black</span> Mailer Boxes
                             </h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Black mailer boxes with a choice of sizes and finishes.
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl catalog-intro">
+                                Use black mailer boxes to set light print or a label against a dark box. Leave room for the order slip and any padding.
                             </p>
                             <div className="pt-2">
                                 <Button
