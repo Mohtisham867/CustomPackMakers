@@ -86,7 +86,7 @@ const CbdHempOilBoxes = () => {
                                 Custom <span className="text-primary">Hemp Oil</span> Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Protect your premium organic extracts with our bespoke custom hemp oil boxes, featuring precision-fit internal support, oil-resistant barrier coatings, and sophisticated custom printing that ensures your glass dropper bottles command attention on every shelf.
+                                Custom hemp oil boxes with printed artwork and grease-resistant options.
                             </p>
                             <div className="pt-2">
                                 <Button

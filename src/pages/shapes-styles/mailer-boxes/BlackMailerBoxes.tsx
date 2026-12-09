@@ -79,7 +79,7 @@ const BlackMailerBoxes = () => {
                                 <span className="text-primary">Black</span> Mailer Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Command absolute attention with a bold, sophisticated arrival. Custom black mailer boxes instantly confer high-end luxury status to jewelry, electronics, and premium cosmetics while offering relentless physical transit protection.
+                                Black mailer boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

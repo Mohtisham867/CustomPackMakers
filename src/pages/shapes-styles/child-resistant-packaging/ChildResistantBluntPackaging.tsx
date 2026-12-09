@@ -87,7 +87,7 @@ const ChildResistantBluntPackaging = () => {
                                 <span className="text-primary">Custom</span> Child Resistant Blunt Packaging
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Safeguard your premium blunts within highly durable structural cases. Our certified child-resistant lock boxes expertly utilize squeeze-to-open safety buttons, fulfilling strict regulatory guidelines while commanding retail shelves identically.
+                                Custom child resistant blunt packaging with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

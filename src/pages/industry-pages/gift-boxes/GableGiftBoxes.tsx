@@ -101,7 +101,7 @@ const GableGiftBoxes = () => {
                             </h1>
                             {/* STRICTLY 30-35 WORDS */}
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Elevate your retail presentation with custom gable gift boxes. Featuring a unique integrated handle and secure auto-bottom, these convenient, grab-and-go solutions effortlessly stand out on retail shelves while ensuring maximum carrying comfort.
+                                Custom gable gift boxes with locking bottoms and built-in handles.
                             </p>
                             <div className="pt-2">
                                 <Button

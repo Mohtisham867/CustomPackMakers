@@ -72,11 +72,8 @@ const CannabisPackaging = () => {
               <h1 className="text-4xl md:text-5xl font-bold text-foreground">
                 Cannabis Packaging
               </h1>
-              <p className="text-[16px] text-muted-foreground leading-relaxed line-clamp-4">
-                Elevate your cannabis brand with our compliant, child-resistant packaging solutions.
-                From vape cartridges to flower containers, we deliver premium custom boxes that meet
-                regulatory requirements while showcasing your brand identity with professional printing
-                and secure, tamper-evident closures.
+              <p className="text-[16px] text-muted-foreground leading-relaxed">
+                Explore cartons, pouches, and display boxes sized for sealed cannabis products.
               </p>
               <div className="pt-4 lg:pt-0">
                 <div className="relative w-full max-w-[480px] h-[300px] overflow-hidden rounded-lg shadow-lg bg-muted mx-auto lg:mx-0">

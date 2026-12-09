@@ -93,7 +93,7 @@ const KraftShippingLabels = () => {
                                 <span className="text-primary">Kraft</span> Shipping Labels
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Seal your packages with a professional touch that matches your values. Our kraft shipping labels offer high-performance logistics branding with a sustainable artisan finish.
+                                Seal your packages with a professional touch that matches your values.
                             </p>
                             <div className="pt-2">
                                 <Button

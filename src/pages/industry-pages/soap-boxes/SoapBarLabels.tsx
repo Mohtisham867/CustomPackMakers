@@ -96,7 +96,7 @@ const SoapBarLabels = () => {
                                 Custom <span className="text-primary">Soap Bar</span> Labels
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                High-performance adhesive labels expertly manufactured to provide vibrant professional brand identities while delivering essential product information for artisanal soap collections.
+                                Custom soap bar labels with your preferred size and print.
                             </p>
                             <div className="pt-2">
                                 <Button

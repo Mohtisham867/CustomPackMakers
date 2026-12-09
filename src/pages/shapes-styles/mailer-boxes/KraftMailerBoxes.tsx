@@ -79,7 +79,7 @@ const KraftMailerBoxes = () => {
                                 <span className="text-primary">Kraft</span> Mailer Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Leverage the raw power of eco-friendly packaging. Custom kraft mailer boxes deliver a distinctively natural, rustic aesthetic while providing the unyielding structural corrugated strength required for demanding nationwide e-commerce shipping.
+                                Leverage the raw power of eco-friendly packaging.
                             </p>
                             <div className="pt-2">
                                 <Button

@@ -106,7 +106,7 @@ const CustomPerfumeBoxes = () => {
                                 <span className="text-primary">Custom</span> Perfume Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Elevate your signature scents with wholesale custom perfume packaging designed to offer unmatched elegance, structural protection, and a premium unboxing experience your customers will cherish forever.
+                                Custom perfume boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

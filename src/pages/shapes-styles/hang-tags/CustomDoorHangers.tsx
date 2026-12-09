@@ -94,7 +94,7 @@ const CustomDoorHangers = () => {
                                 <span className="text-primary">Custom</span> Door Hangers
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                High-impact custom door hangers engineered for marketing campaigns, hospitality, real estate, and retail — designed to command attention at every doorway.
+                                Custom door hangers with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

@@ -88,7 +88,7 @@ const CustomPaperCups = () => {
                                 <span className="text-primary">Custom</span> Paper Cups
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Premium quality, eco-conscious paper cups that showcase your brand with every sip. Heat-resistant and fully customizable for your boutique shop.
+                                Custom paper cups with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

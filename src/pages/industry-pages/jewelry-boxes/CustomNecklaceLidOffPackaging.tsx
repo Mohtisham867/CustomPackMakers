@@ -99,7 +99,7 @@ const CustomNecklaceLidOffPackaging = () => {
                                 Custom <span className="text-primary">Necklace Lid-Off</span> Packaging
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Discover elegant two-piece lid-off custom necklace boxes. Expertly crafted with specialized inserts and premium rigid board, these boxes prevent chain tangling while delivering a sophisticated and flawless unboxing experience.
+                                Custom necklace lid-off packaging with rigid board.
                             </p>
                             <div className="pt-2">
                                 <Button

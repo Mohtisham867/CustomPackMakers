@@ -86,7 +86,7 @@ const HempPackaging = () => {
                                 Sustainable <span className="text-primary">Hemp</span> Packaging
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Embrace the future of sustainability with our premium hemp packaging solutions, featuring 100% recyclable hemp-infused boards, plant-based materials, and eco-friendly custom printing that ensures your brand identity remains ethical, organic, and spectacularly professional.
+                                Sustainable hemp packaging with printed artwork.
                             </p>
                             <div className="pt-2">
                                 <Button

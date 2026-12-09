@@ -89,9 +89,7 @@ const CandleBoxes = () => {
                 Candle Boxes
               </h1>
               <p className="text-muted-foreground leading-relaxed text-[16px]">
-                Elevate your candle brand with premium custom packaging designed for protection and luxury presentation.
-                Our candle boxes feature sturdy construction to safeguard delicate wax products during shipping.
-                From elegant window displays to gift-ready rigid boxes, customize every detail to reflect.
+                Custom candle boxes for jars, tins, and gift sets, with inserts to hold each piece in place.
               </p>
               <div className="pt-4 lg:pt-0">
                 <div className="relative w-full max-w-[480px] h-[300px] overflow-hidden rounded-lg shadow-lg bg-muted mx-auto lg:mx-0">

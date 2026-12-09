@@ -83,7 +83,7 @@ const ReverseTuckWithHangTab = () => {
                                 <span className="text-primary">Reverse Tuck</span> Hang Tab
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Optimize your retail display with integrated hang tabs. The perfect solution for lightweight products requiring eye-level shelf presence.
+                                Optimize your retail display with integrated hang tabs.
                             </p>
                             <div className="pt-2">
                                 <Button

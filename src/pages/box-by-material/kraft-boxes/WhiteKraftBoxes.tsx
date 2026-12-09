@@ -93,7 +93,7 @@ const WhiteKraftBoxes = () => {
                                 <span className="text-primary">White</span> Kraft Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Pristine aesthetics meet industrial strength. Our custom white kraft boxes offer the ultimate clean, minimalist look without compromising on the high-performance protection of kraft fibers.
+                                White kraft boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

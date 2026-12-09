@@ -100,7 +100,7 @@ const CannabisSeedPackaging = () => {
                                 <span className="text-primary">Custom</span> Cannabis Seed Packaging
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Preserve seed viability and build brand authority with moisture-proof, UV-blocking seed packaging engineered for compliance and premium presentation in the legal cannabis market.
+                                Custom cannabis seed packaging with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button size="lg" className="rounded-full bg-primary hover:bg-primary/90 text-primary-foreground px-8 py-6 text-lg font-medium shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300" onClick={() => document.getElementById('quote-form')?.scrollIntoView({ behavior: 'smooth' })}>Get a Quote</Button>

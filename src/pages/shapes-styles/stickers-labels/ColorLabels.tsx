@@ -71,7 +71,7 @@ const ColorLabels = () => {
                 <span className="text-primary">Custom</span> Color Labels
               </h1>
               <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                Full-color custom labels with vivid CMYK printing, premium high-fidelity color matching, and specialty finishes for vibrant branding across product packaging and promotional labeling.
+                Custom color labels with printed artwork.
               </p>
               <Button 
                 size="lg" 

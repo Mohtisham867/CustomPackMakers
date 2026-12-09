@@ -93,7 +93,7 @@ const ChristmasGableBoxes = () => {
                                 <span className="text-primary">Christmas</span> Gable Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Festive holiday gable packaging featuring vibrant seasonal themes, integrated handles, and high-impact printing designed to make your Christmas gifts unforgettable.
+                                Christmas gable boxes with built-in handles and printed artwork.
                             </p>
                             <div className="pt-2">
                                 <Button

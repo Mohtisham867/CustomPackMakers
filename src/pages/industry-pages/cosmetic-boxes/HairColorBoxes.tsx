@@ -93,7 +93,7 @@ const HairColorBoxes = () => {
                                 <span className="text-primary">Custom</span> Hair Color Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Transform your hair color line with vibrant custom hair color boxes meticulously engineered to showcase stunning shades while protecting developer bottles and delicate dye formulations from external temperatures and potential shipping hazards.
+                                Transform your hair color line with vibrant custom hair color boxes.
                             </p>
                             <div className="pt-2">
                                 <Button

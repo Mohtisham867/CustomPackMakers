@@ -88,7 +88,7 @@ const KraftBubbleMailers = () => {
                                 <span className="text-primary">Kraft</span> Bubble Mailers
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Eco-friendly protection that travels light. Our custom kraft bubble mailers combine the rustic touch of natural paper with high-performance padding for secure, branded shipping.
+                                Kraft bubble mailers with protective packing options.
                             </p>
                             <div className="pt-2">
                                 <Button

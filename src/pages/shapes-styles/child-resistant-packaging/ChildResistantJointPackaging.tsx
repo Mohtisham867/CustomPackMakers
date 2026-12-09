@@ -87,7 +87,7 @@ const ChildResistantJointPackaging = () => {
                                 <span className="text-primary">Custom</span> Child Resistant Joint Packaging
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Prevent crushing and fulfill federal mandates instantly organizing joints within rigid certified locking packaging. Featuring intricate squeeze-and-turn mechanics completely stopping juvenile access while wrapping beautiful custom brand identities universally seamlessly.
+                                Custom child resistant joint packaging with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

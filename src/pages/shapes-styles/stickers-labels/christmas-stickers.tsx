@@ -91,7 +91,7 @@ const ChristmasStickers = () => {
                                 <span className="text-primary">Custom</span> Christmas Stickers
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Wholesale custom branded Christmas stickers engineered for seasonal unboxing joy, luxurious metallic accents, and festive packaging upgrades built to elevate your holiday sales.
+                                Custom christmas stickers with your preferred size and print.
                             </p>
                             <div className="pt-2">
                                 <Button

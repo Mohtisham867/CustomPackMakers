@@ -100,7 +100,7 @@ const HempPreRollBoxes = () => {
                             </h1>
                             {/* STRICTLY 30-35 WORDS */}
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Preserve organic quality with secure custom hemp pre-roll boxes featuring advanced smell-proof technology and airtight seals. We manufacture sustainable, child-resistant packaging that protects freshness and flawlessly elevates your unique brand identity perfectly.
+                                Hemp pre roll boxes with child-resistant closure options.
                             </p>
                             <div className="pt-2">
                                 <Button

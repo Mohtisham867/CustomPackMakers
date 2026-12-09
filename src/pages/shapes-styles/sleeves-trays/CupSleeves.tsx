@@ -73,7 +73,7 @@ const CupSleeves = () => {
                                 <span className="text-primary">Cup</span> Sleeves
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Elevate your brand with premium Cup Sleeves. Engineered for maximum protection and stunning visual appeal, our custom packaging solutions provide wholesale excellence. Get perfectly crafted, branded boxes that impress customers instantly.
+                                Cup sleeves with sizes tailored to your product.
                             </p>
                             <div className="pt-2">
                                 <Button

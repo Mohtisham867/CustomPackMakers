@@ -93,7 +93,7 @@ const GableBags = () => {
                                 <span className="text-primary">Gable</span> Bags
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                The perfect hybrid of a box and a bag. Streamlined, lightweight, and engineered with an integrated handle for the ultimate in portable retail elegance.
+                                Gable bags with built-in handles.
                             </p>
                             <div className="pt-2">
                                 <Button

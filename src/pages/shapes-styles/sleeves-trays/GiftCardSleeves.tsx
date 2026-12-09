@@ -73,7 +73,7 @@ const GiftCardSleeves = () => {
                                 <span className="text-primary">Gift</span> Card Sleeves
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Elevate your brand with premium Gift Card Sleeves. Engineered for maximum protection and stunning visual appeal, our custom packaging solutions provide wholesale excellence. Get perfectly crafted, branded boxes that impress customers instantly.
+                                Gift card sleeves with your preferred size and print.
                             </p>
                             <div className="pt-2">
                                 <Button

@@ -86,7 +86,7 @@ const CustomCbdPodBoxes = () => {
                                 Custom <span className="text-primary">CBD Pod</span> Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Modernize your vaping line with our luxury custom CBD pod boxes, featuring sleek magnetic closures, precision-cut internal slots, and child-resistant engineering that ensures your high-tech cartridges remain secure, compliant, and extraordinarily visible.
+                                Custom CBD pod boxes with magnetic lids and child-resistant closure options.
                             </p>
                             <div className="pt-2">
                                 <Button

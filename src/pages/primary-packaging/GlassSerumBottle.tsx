@@ -141,10 +141,8 @@ const GlassSerumBottle = () => {
                             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground">
                                 Glass Serum Bottle
                             </h1>
-                            <p className="text-[16px] text-muted-foreground leading-relaxed line-clamp-4 px-4 lg:px-0">
+                            <p className="text-[16px] text-muted-foreground leading-relaxed px-4 lg:px-0">
                                 Explore our premium selection of glass serum bottles and related packaging solutions.
-                                Perfect for serums, oils, and other liquid cosmetics, our bottles offer both durability
-                                and an elegant aesthetic to elevate your brand.
                             </p>
                             <div className="pt-4 flex justify-center lg:justify-start">
                                 <div className="relative w-full max-w-[480px] h-[300px] overflow-hidden rounded-lg shadow-lg bg-muted flex items-center justify-center">

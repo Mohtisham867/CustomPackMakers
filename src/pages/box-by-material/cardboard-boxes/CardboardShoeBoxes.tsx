@@ -95,7 +95,7 @@ const CardboardShoeBoxes = () => {
                                 <span className="text-primary">Cardboard</span> Shoe Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Wholesale custom cardboard shoe packaging engineered for high-impact retail presentation, optimal footwear protection, and iconic unboxing experiences.
+                                Cardboard shoe boxes with your preferred size and print.
                             </p>
                             <div className="pt-2">
                                 <Button

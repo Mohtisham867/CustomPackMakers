@@ -104,7 +104,7 @@ const CustomECigaretteBoxes = () => {
                                 <span className="text-primary text-black">Custom E-Cigarette</span> Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Our custom e-cigarette boxes provide superior protection and premium branding for your vaping products. Engineered with precision, these durable cases ensure regulatory compliance while delivering an exceptional unboxing experience for your discerning customers.
+                                Custom e-cigarette boxes with printed artwork.
                             </p>
                             <Button size="lg" className="rounded-full bg-primary hover:bg-primary/90 text-primary-foreground px-8 py-6 text-lg font-medium shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300" onClick={() => document.getElementById('quote-form')?.scrollIntoView({ behavior: 'smooth' })}>
                                 Get a Quote

@@ -83,7 +83,7 @@ const StraightTuckWithCustomizeWindow = () => {
                                 <span className="text-primary">Straight Tuck</span> Window Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Elite retail-ready packaging featuring clean, parallel straight-tuck flaps and custom die-cut windows for maximum product exposure.
+                                Straight tuck window boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

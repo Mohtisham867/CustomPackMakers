@@ -98,7 +98,7 @@ const WeedMysteryBoxes = () => {
                                 Custom <span className="text-primary">Weed Mystery</span> Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Command the retail cannabis market perfectly with custom weed mystery boxes engineered for thrilling product reveals. Our premium packaging delivers secure child-resistant features, uncompromising smell-proof technology, and luxury branding that keeps enthusiasts captivated entirely.
+                                Custom weed mystery boxes with child-resistant closure options and printed artwork.
                             </p>
                             <div className="pt-2">
                                 <Button

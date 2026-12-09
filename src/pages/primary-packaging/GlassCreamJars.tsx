@@ -133,8 +133,8 @@ const GlassCreamJars = () => {
                             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground">
                                 Glass Cream Jars
                             </h1>
-                            <p className="text-[16px] text-muted-foreground leading-relaxed line-clamp-4 px-4 lg:px-0">
-                                High-quality glass cream jars for cosmetic treatments offering superior formula protection and luxury presentation. Elevate your premium skincare line with our heavy-base glass packaging.
+                            <p className="text-[16px] text-muted-foreground leading-relaxed px-4 lg:px-0">
+                                Elevate your premium skincare line with our heavy-base glass packaging.
                             </p>
                             <div className="pt-4 flex justify-center lg:justify-start">
                                 <div className="relative w-full max-w-[480px] h-[300px] overflow-hidden rounded-lg shadow-lg bg-muted flex items-center justify-center">

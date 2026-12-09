@@ -100,8 +100,8 @@ const SleevesAndTrays = () => {
                             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground">
                                 Sleeves and Trays
                             </h1>
-                            <p className="text-[16px] text-muted-foreground leading-relaxed line-clamp-4 px-4 lg:px-0">
-                                Discover our versatile range of sleeves and tray packaging. From sliding drawer boxes to food sleeves, these solutions offer a perfect blend of functionality and premium branding opportunities for retail and food products.
+                            <p className="text-[16px] text-muted-foreground leading-relaxed px-4 lg:px-0">
+                                Paper sleeves, trays, and fitted inserts for retail packages and takeaway orders.
                             </p>
                             <div className="pt-4 flex justify-center lg:justify-start">
                                 <div className="relative w-full max-w-[480px] h-[300px] overflow-hidden rounded-lg shadow-lg">

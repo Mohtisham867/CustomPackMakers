@@ -90,7 +90,7 @@ const SoapBoxesWithWindow = () => {
                                 <span className="text-primary">Soap Boxes</span> With Window
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Let your beautiful organic textures and vivid artisanal hues speak for themselves. Structurally robust packaging built with precision viewing cutouts preserving moisture barriers and cleanliness.
+                                Soap boxes with window. Choose a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

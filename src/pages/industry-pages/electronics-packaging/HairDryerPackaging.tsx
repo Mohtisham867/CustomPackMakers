@@ -102,7 +102,7 @@ const HairDryerPackaging = () => {
                                 <span className="text-primary">Hair Dryer</span> Packaging
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Protect and present your premium styling tools with our durable, custom hair dryer packaging. Experience secure product transit, superior brand presentation, and unforgettable unboxing experiences perfectly designed to elevate your business.
+                                Hair dryer packaging with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

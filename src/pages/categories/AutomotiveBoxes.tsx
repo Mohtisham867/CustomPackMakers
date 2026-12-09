@@ -81,9 +81,7 @@ const AutomotiveBoxes = () => {
                 Automotive Boxes
               </h1>
               <p className="text-muted-foreground leading-relaxed">
-                Protect your automotive parts and accessories with our custom-designed packaging solutions.
-                Built with durable, industrial-grade materials, our automotive boxes ensure safe storage and
-                shipping of car parts, tools, and accessories.
+                Custom boxes for automotive parts and accessories. Choose a fit based on part size and weight.
               </p>
               <div className="pt-4 lg:pt-0">
                 <div className="relative w-full max-w-[480px] h-[300px] overflow-hidden rounded-lg shadow-lg bg-muted mx-auto lg:mx-0">

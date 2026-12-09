@@ -119,9 +119,7 @@ const PackagingLabels = () => {
                 <span className="text-primary">Custom</span> Packaging Labels
               </h1>
               <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                Essential custom packaging labels with high-visibility printing, strong permanent
-                adhesive, and durable construction for shipping boxes, retail packaging, and
-                product identification branding.
+                Custom packaging labels with printed artwork.
               </p>
               <Button
                 size="lg"

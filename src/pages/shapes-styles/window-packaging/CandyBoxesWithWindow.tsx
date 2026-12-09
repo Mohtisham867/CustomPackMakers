@@ -90,7 +90,7 @@ const CandyBoxesWithWindow = () => {
                                 <span className="text-primary">Candy Boxes</span> With Window
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Instantly trigger sweet cravings. Showcase bright wrappers, colorful gummies, and artisan chocolates through crystal-clear, food-safe window panes maximizing your point-of-sale impulse buys.
+                                Candy boxes with window. Choose clear display options.
                             </p>
                             <div className="pt-2">
                                 <Button

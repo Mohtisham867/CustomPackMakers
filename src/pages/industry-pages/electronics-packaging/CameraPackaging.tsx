@@ -100,7 +100,7 @@ const CameraPackaging = () => {
                                 <span className="text-primary">Camera</span> Packaging
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Safeguard fragile optics securely with our custom camera packaging. Deliver superior unboxing experiences while uncompromisingly ensuring vital photographic equipment survives extremely harsh distribution environments completely intact, maintaining crucial manufacturer standards and inspiring profound customer trust.
+                                Camera packaging with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

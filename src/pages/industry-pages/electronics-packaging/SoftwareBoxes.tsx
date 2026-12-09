@@ -89,7 +89,7 @@ const SoftwareBoxes = () => {
                                 <span className="text-primary">Software</span> Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Package your digital solutions professionally with our custom printed software boxes. We design strikingly vibrant rigid packaging accurately reflecting profound technological innovation, successfully engaging modern enterprise clients and commanding immediate crucial retail software shelf presence.
+                                Package your digital solutions professionally with our custom printed software boxes.
                             </p>
                             <div className="pt-2">
                                 <Button

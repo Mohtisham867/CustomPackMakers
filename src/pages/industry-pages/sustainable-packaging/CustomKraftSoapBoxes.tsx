@@ -112,7 +112,7 @@ const CustomKraftSoapBoxes = () => {
                                 <span className="text-primary">Custom Kraft</span> Soap Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Elevate your brand with custom kraft soap boxes crafted from 100% biodegradable materials. These eco-conscious packaging solutions combine sustainable branding with robust protection, showcasing your commitment to a plastic-free future while maintaining premium organic aesthetics.
+                                Custom kraft soap boxes with printed artwork.
                             </p>
                             <div className="pt-2">
                                 <Button

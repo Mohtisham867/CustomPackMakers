@@ -106,7 +106,7 @@ const SunglassesBoxes = () => {
                                 <span className="text-primary">Custom</span> Sunglasses Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Wholesale custom branded eyewear packaging engineered for protection, luxury appeal, and a premium retail presence built to scale with your accessories brand.
+                                Custom sunglasses boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

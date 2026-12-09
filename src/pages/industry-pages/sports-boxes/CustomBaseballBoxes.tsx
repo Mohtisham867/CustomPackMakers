@@ -103,7 +103,7 @@ const CustomBaseballBoxes = () => {
                                 <span className="text-primary">Custom</span> Baseball Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Professional-grade custom baseball packaging designed for retail impact and collector-grade protection. Featuring high-strength materials and vibrant team-style branding to elevate your sports equipment brand effortlessly.
+                                Custom baseball boxes with printed artwork.
                             </p>
                             <div className="pt-2">
                                 <Button

@@ -133,8 +133,8 @@ const CustomPreRollTubes = () => {
                             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground">
                                 Custom Pre Roll Tubes
                             </h1>
-                            <p className="text-[16px] text-muted-foreground leading-relaxed line-clamp-4 px-4 lg:px-0">
-                                Customizable pre-roll tubes for cannabis branding and protection, featuring certified child-resistant seals and UV-blocking opaque colors. Ensure your pre-rolls stay fresh, protected, and fully compliant.
+                            <p className="text-[16px] text-muted-foreground leading-relaxed px-4 lg:px-0">
+                                Custom pre roll tubes with child-resistant closure options and printed artwork.
                             </p>
                             <div className="pt-4 flex justify-center lg:justify-start">
                                 <div className="relative w-full max-w-[480px] h-[300px] overflow-hidden rounded-lg shadow-lg bg-muted flex items-center justify-center">

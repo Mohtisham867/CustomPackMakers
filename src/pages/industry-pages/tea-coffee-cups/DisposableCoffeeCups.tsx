@@ -154,7 +154,7 @@ const DisposableCoffeeCups = () => {
                                 <span className="text-primary">Disposable</span> Coffee Cups
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Serve everyday convenience wrapped in unforgettable branding. Expertly manufactured disposable coffee cups utilizing incredibly strong structural bases, flawless seam integrity, and completely edge-to-edge vibrant customization options.
+                                Disposable coffee cups with printed artwork.
                             </p>
                             <div className="pt-2">
                                 <Button

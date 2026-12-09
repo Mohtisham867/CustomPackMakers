@@ -95,7 +95,7 @@ const AmmoCardboardBox = () => {
                                 <span className="text-primary">Ammo</span> Cardboard Box
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Wholesale custom heavy-duty cardboard ammunition packaging engineered for uncompromising strength, weight-bearing performance, and tactical brand presentation.
+                                Ammo cardboard box with your preferred size and print.
                             </p>
                             <div className="pt-2">
                                 <Button

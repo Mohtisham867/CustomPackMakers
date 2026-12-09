@@ -102,7 +102,7 @@ const LighterBoxes = () => {
                                 <span className="text-primary text-black">Custom Lighter</span> Packaging Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Our custom lighter boxes provide premium protection and retail-ready branding for your brand's accessories. Engineered with clear window options and durable finishes, these sleek cases ensure a high-quality presentation for every customer.
+                                Custom lighter packaging boxes with die-cut windows and printed artwork.
                             </p>
                             <Button size="lg" className="rounded-full bg-primary hover:bg-primary/90 text-primary-foreground px-8 py-6 text-lg font-medium shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300" onClick={() => document.getElementById('quote-form')?.scrollIntoView({ behavior: 'smooth' })}>
                                 Get a Quote

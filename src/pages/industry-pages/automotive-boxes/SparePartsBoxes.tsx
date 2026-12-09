@@ -105,7 +105,7 @@ const SparePartsBoxes = () => {
                                 <span className="text-primary">Custom</span> Spare Parts Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Industrial-grade packaging engineered for the protection of heavy and critical automotive components. Reinforced structure ensures safe delivery from factory to mechanic.
+                                Custom spare parts boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

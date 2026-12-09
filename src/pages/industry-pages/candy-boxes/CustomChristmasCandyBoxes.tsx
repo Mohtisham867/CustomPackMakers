@@ -100,7 +100,7 @@ const CustomChristmasCandyBoxes = () => {
                                 <span className="text-primary">Christmas</span> Candy Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Spread holiday cheer with our wholesale custom Christmas candy boxes, specifically designed with festive graphics and premium finishes to ensure your seasonal treats become the perfect gift for every customer today.
+                                Christmas candy boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

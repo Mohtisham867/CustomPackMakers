@@ -99,7 +99,7 @@ const EarringBoxes = () => {
                                 Custom <span className="text-primary">Earring</span> Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Showcase your earrings in customized premium rigid boxes. Experience tailored velvet positioning pads and flawless structural designs that securely isolate and beautifully highlight delicate drops to brilliant studs.
+                                Showcase your earrings in customized premium rigid boxes.
                             </p>
                             <div className="pt-2">
                                 <Button

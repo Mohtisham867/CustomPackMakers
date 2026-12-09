@@ -52,7 +52,7 @@ const PrimaryPackaging = () => {
         <div className="absolute inset-0 bg-gradient-to-r from-black/70 to-black/50" />
         <div className="relative z-10 text-center text-white px-4">
           <h1 className="text-5xl md:text-6xl font-bold mb-4">Primary Packaging</h1>
-          <p className="text-xl md:text-2xl text-white/90">Durable and Aesthetic Primary Packaging Solutions</p>
+          <p className="text-xl md:text-2xl text-white/90">Primary Packaging sized for your products.</p>
         </div>
       </section>
 

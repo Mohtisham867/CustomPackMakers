@@ -154,7 +154,7 @@ const ToGoCoffeeCups = () => {
                                 <span className="text-primary">To Go</span> Coffee Cups
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Provide exceptional on-the-go convenience equipped with premium presentation. Specially designed takeaway coffee cups combining completely secure-fit leak protection, superior thermal insulation, and completely striking high-definition customization options.
+                                To go coffee cups with insulated options.
                             </p>
                             <div className="pt-2">
                                 <Button

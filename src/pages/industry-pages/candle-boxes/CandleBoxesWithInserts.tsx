@@ -110,7 +110,7 @@ const CandleBoxesWithInserts = () => {
                                 <span className="text-primary">Candle Boxes</span> with Inserts
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Precision-engineered security for your products. Our custom inserts provide a tailored fit for every vessel, eliminating movement and ensuring a safe, luxury unboxing experience.
+                                Candle boxes with inserts. Choose fitted inserts.
                             </p>
                             <div className="pt-2">
                                 <Button size="lg" className="rounded-full bg-primary hover:bg-primary/90 text-primary-foreground px-8 py-6 text-lg font-medium shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300" onClick={() => document.getElementById('quote-form')?.scrollIntoView({ behavior: 'smooth' })}>

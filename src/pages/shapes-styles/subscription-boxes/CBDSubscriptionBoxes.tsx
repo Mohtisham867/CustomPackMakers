@@ -83,7 +83,7 @@ const CBDSubscriptionBoxes = () => {
                                 <span className="text-primary">Custom</span> CBD Subscription Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Wholesale custom CBD subscription packaging designed for compliant, premium monthly deliveries that build subscriber trust and drive retention in the competitive wellness market.
+                                Custom CBD subscription boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

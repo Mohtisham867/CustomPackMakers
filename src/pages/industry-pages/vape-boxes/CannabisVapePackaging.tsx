@@ -98,7 +98,7 @@ const CannabisVapePackaging = () => {
                                 Custom <span className="text-primary">Cannabis Vape</span> Packaging
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Stand out with compliant cannabis vape packaging designed for maximum retail impact. Our premium boxes feature mandatory legal icons, secure child-resistant locks, and striking visual finishes that effortlessly elevate your entire brand narrative.
+                                Custom cannabis vape packaging with child-resistant closure options.
                             </p>
                             <div className="pt-2">
                                 <Button

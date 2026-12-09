@@ -104,7 +104,7 @@ const CustomBookmarks = () => {
                                 <span className="text-primary">Custom</span> Bookmarks
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Elevate your literary brand using our stunningly printed custom bookmarks. Designed with exceptionally thick premium paperboard and breathtaking specialty finishes, these miniature marketing tools powerfully capture reader attention while beautifully reinforcing essential corporate messaging.
+                                Custom bookmarks with printed artwork and folding paperboard.
                             </p>
                             <div className="pt-2">
                                 <Button

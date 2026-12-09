@@ -114,7 +114,7 @@ const KraftTuckTopBoxes = () => {
                                     Kraft Tuck Top Boxes
                                 </h1>
                                 <p className="text-xl text-muted-foreground leading-relaxed">
-                                    The workhorse of the retail industry, refined through sustainable engineering. Our Kraft Tuck Top Boxes provide a fast, secure, and professional packaging solution for everything from cosmetics to dry food items.
+                                    Kraft tuck top boxes with a choice of sizes and finishes.
                                 </p>
                             </div>
 

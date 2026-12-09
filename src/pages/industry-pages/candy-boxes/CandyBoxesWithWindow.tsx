@@ -101,7 +101,7 @@ const CandyBoxesWithWindow = () => {
                                 <span className="text-primary">Custom</span> Candy Boxes With Window
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Showcase your sweets with our wholesale custom candy boxes with window, specifically engineered with high-clarity patching and premium finishes to ensure maximum product visibility and breathtaking retail shelf impact for today.
+                                Custom candy boxes with window. Choose a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

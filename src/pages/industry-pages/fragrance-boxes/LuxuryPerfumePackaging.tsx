@@ -106,7 +106,7 @@ const LuxuryPerfumePackaging = () => {
                                 <span className="text-primary">Luxury</span> Perfume Packaging
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Command unmatched prestige with high-end luxury perfume packaging manufactured with impeccably rigid architecture, magnetic closures, and lavish finishes to encapsulate your brand's most exquisite master perfumer creations perfectly.
+                                Luxury perfume packaging with magnetic lids and closure options.
                             </p>
                             <div className="pt-2">
                                 <Button

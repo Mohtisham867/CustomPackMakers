@@ -93,7 +93,7 @@ const LipBalmBoxes = () => {
                                 <span className="text-primary">Custom</span> Lip Balm Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Grace your wellness brand with chic custom lip balm boxes featuring vibrant spot UV finishes and precision-fit structural sleeves that perfectly protect your delicate formulations while delivering a premium retail presence.
+                                Custom lip balm boxes with gloss finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

@@ -106,7 +106,7 @@ const TShirtBoxes = () => {
                                 <span className="text-primary">Custom</span> T-Shirt Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Wholesale custom branded t-shirt packaging engineered for durability, brand impact, and a premium unboxing experience built to scale with your clothing line.
+                                Custom t-shirt boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

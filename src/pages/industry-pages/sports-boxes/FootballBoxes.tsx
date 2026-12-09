@@ -103,7 +103,7 @@ const FootballBoxes = () => {
                                 <span className="text-primary">Custom</span> Football Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Built for the gridiron brand. Our heavy-duty custom football boxes combine oversized structural integrity with high-fidelity graphics to showcase and protect your gear from the factory to the fan.
+                                Custom football boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

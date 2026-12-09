@@ -155,7 +155,7 @@ const CustomPrintedCoffeePackaging = () => {
                                 <span className="text-primary">Custom Printed</span> Coffee Packaging
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Command shelf presence with our custom printed coffee packaging. Designed to preserve roasted flavor perfectly while turning every poured cup into an immersive, premium branded beverage experience.
+                                Command shelf presence with our custom printed coffee packaging.
                             </p>
                             <div className="pt-2">
                                 <Button

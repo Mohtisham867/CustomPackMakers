@@ -96,7 +96,7 @@ const SoapSleeves = () => {
                                 Custom <span className="text-primary">Soap</span> Sleeves
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Minimalist slip-on packaging expertly manufactured to showcase artisanal soap textures while providing essential branding surface and reliable structural protection.
+                                Custom soap sleeves with printed artwork.
                             </p>
                             <div className="pt-2">
                                 <Button

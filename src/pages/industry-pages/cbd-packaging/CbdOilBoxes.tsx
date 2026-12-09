@@ -86,7 +86,7 @@ const CbdOilBoxes = () => {
                                 Custom <span className="text-primary">CBD Oil</span> Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Protect your premium extracts with our custom CBD oil boxes, featuring secure custom-fit inserts, child-resistant safety engineering, and high-fidelity branding that communicates pharmaceutical-grade efficacy while maintaining a luxury retail presence nationwide.
+                                Custom CBD oil boxes with child-resistant closure options and printed artwork.
                             </p>
                             <div className="pt-2">
                                 <Button

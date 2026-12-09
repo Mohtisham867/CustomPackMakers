@@ -110,7 +110,7 @@ const CandleBoxesWithWindow = () => {
                                 <span className="text-primary">Candle Boxes</span> with Window
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Let your products speak for themselves. Our premium window boxes allow customers to see the beauty of your candles while maintaining the highest level of structural protection and branding.
+                                Our premium window boxes allow customers to see the beauty of your candles.
                             </p>
                             <div className="pt-2">
                                 <Button size="lg" className="rounded-full bg-primary hover:bg-primary/90 text-primary-foreground px-8 py-6 text-lg font-medium shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300" onClick={() => document.getElementById('quote-form')?.scrollIntoView({ behavior: 'smooth' })}>

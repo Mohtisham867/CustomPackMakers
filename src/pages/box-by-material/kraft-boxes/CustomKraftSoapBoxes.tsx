@@ -88,7 +88,7 @@ const CustomKraftSoapBoxes = () => {
                                 <span className="text-primary">Custom</span> Kraft Soap Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Showcase your artisan soaps with our breathable, eco-friendly kraft packaging. Natural textures and rustic charm that build trust with organic-focused customers.
+                                Custom kraft soap boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

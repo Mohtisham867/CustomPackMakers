@@ -99,7 +99,7 @@ const PendantBoxes = () => {
                                 Custom <span className="text-primary">Pendant</span> Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Showcase your delicate pendants in bespoke rigid boxes. Our premium pendant packaging utilizes specialized inserts, soft-touch finishes, and high-quality construction to perfectly frame and preserve your exquisite designs.
+                                Showcase your delicate pendants in bespoke rigid boxes.
                             </p>
                             <div className="pt-2">
                                 <Button

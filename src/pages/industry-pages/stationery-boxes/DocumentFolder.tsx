@@ -104,7 +104,7 @@ const DocumentFolder = () => {
                                 <span className="text-primary">Custom</span> Document Folders
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Keep your important paperwork organized and protected with our premium custom document folders. Featuring durable construction, professional designs, and vibrant branded graphics, these folders perfectly complement your corporate identity while ensuring maximum document security.
+                                Custom document folders with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

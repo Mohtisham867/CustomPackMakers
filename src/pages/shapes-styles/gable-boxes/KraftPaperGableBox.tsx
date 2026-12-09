@@ -93,7 +93,7 @@ const KraftPaperGableBox = () => {
                                 <span className="text-primary">Kraft Paper</span> Gable Box
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Embrace the natural aesthetic with our sustainable kraft paper gable packaging. Engineered with high-density organic fibers and integrated handles for an eco-conscious unboxing experience.
+                                Embrace the natural aesthetic with our sustainable kraft paper gable packaging.
                             </p>
                             <div className="pt-2">
                                 <Button

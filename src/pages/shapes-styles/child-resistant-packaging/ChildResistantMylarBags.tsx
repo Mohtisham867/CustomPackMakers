@@ -87,7 +87,7 @@ const ChildResistantMylarBags = () => {
                                 <span className="text-primary">Custom</span> Child Resistant Mylar Bags
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Ensure ultimate product safety without sacrificing aesthetic appeal. Our custom child-resistant mylar bags meet rigorous ASTM D3475 standards, integrating advanced smell-proof foil barriers, resealable zippers, and stunning graphical displays perfectly suited for regulatory compliance.
+                                Custom child resistant mylar bags with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

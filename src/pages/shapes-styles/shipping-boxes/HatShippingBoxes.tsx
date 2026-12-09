@@ -94,7 +94,7 @@ const HatShippingBoxes = () => {
                                 <span className="text-primary">Hat</span> Shipping Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Wholesale custom shipping boxes engineered for maximum durability, safe apparel transit, and premium unboxing experiences constructed completely from heavy-duty corrugated material.
+                                Hat shipping boxes with corrugated board and reinforced structure.
                             </p>
                             <div className="pt-2">
                                 <Button

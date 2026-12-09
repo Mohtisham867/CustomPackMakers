@@ -99,8 +99,8 @@ const GableBoxes = () => {
                             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground">
                                 Gable Boxes
                             </h1>
-                            <p className="text-[16px] text-muted-foreground leading-relaxed line-clamp-4 px-4 lg:px-0">
-                                Our gable boxes combine functionality with style, featuring a convenient built-in handle and a unique shape that stands out. Perfect for food, gifts, and retail packaging, these boxes offer a secure and attractive way to present your products.
+                            <p className="text-[16px] text-muted-foreground leading-relaxed px-4 lg:px-0">
+                                Gable cartons with built-in handles for treats, gifts, and takeaway orders.
                             </p>
                             <div className="pt-4 flex justify-center lg:justify-start">
                                 <div className="relative w-full max-w-[480px] h-[300px] overflow-hidden rounded-lg shadow-lg">

@@ -95,7 +95,7 @@ const MagneticClosureBoxesMaterial = () => {
                                 <span className="text-primary">Premium</span> Magnetic Closure Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Wholesale custom branded magnetic closure boxes engineered for luxury presentation, extreme durability, and a premium unboxing experience built to scale with your business.
+                                Magnetic Closure Boxes sized for your products.
                             </p>
                             <div className="pt-2">
                                 <Button

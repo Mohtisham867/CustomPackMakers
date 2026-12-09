@@ -95,7 +95,7 @@ const HolographicMylarBagsMaterial = () => {
                                 <span className="text-primary">Iridescent</span> Holographic Mylar Bags
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Wholesale custom branded holographic mylar bags featuring stunning rainbow effects and futuristic visual appeal to make your brand stand out instantly.
+                                Iridescent holographic mylar bags with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

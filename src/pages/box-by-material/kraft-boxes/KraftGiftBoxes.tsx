@@ -88,7 +88,7 @@ const KraftGiftBoxes = () => {
                                 <span className="text-primary">Kraft</span> Gift Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Redefining the art of giving with sustainable luxury. Our custom kraft gift boxes combine rustic charm with premium structural integrity for an unforgettable presentation.
+                                Kraft gift boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

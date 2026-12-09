@@ -94,7 +94,7 @@ const ShippingLabels = () => {
                                 <span className="text-primary">Shipping</span> Labels
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Wholesale custom shipping labels engineered for maximum adhesive strength, highly readable transit logistics, and vibrant brand recognition to complete your package presentation.
+                                Shipping labels with your preferred size and print.
                             </p>
                             <div className="pt-2">
                                 <Button

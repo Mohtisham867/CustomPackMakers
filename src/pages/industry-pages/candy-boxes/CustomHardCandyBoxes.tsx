@@ -91,7 +91,7 @@ const CustomHardCandyBoxes = () => {
                                 <span className="text-primary">Custom</span> Hard Candy Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Elevate your hard candy brand with our wholesale custom boxes, specifically engineered with moisture-resistant barriers and premium finishes to ensure clarity, freshness, and breathtaking retail display impact for your confectionery products today.
+                                Custom hard candy boxes with moisture-resistant finish options.
                             </p>
                             <div className="pt-2">
                                 <Button

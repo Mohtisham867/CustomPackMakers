@@ -93,7 +93,7 @@ const EyelashBoxes = () => {
                                 <span className="text-primary">Custom</span> Eyelash Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Grace your beauty collection with elite custom eyelash boxes featuring elegant soft-touch trays and high-clarity windows that perfectly protect your delicate lashes while delivering a world-class unboxing experience for every glamorous customer.
+                                Custom eyelash boxes with die-cut windows and soft-touch finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

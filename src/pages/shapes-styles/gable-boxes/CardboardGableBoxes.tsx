@@ -93,7 +93,7 @@ const CardboardGableBoxes = () => {
                                 <span className="text-primary">Cardboard</span> Gable Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Reinforced protection meets traditional gable design. Engineered with high-strength corrugated cardboard and integrated handles for safe, heavy-duty transport.
+                                Cardboard gable boxes with built-in handles and corrugated board.
                             </p>
                             <div className="pt-2">
                                 <Button

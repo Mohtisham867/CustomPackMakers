@@ -104,7 +104,7 @@ const MarijuanaEdiblesPackaging = () => {
                                 Marijuana <span className="text-primary">Edibles</span> Packaging
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Showcase delicious cannabis treats safely with custom manufactured compliance-ready edibles packaging. Incorporating advanced certified child-resistant locking features incredibly alongside impenetrable freshness seals securing vital cannabinoid potency beautifully indefinitely.
+                                Marijuana edibles packaging with child-resistant closure options.
                             </p>
                             <div className="pt-2">
                                 <Button

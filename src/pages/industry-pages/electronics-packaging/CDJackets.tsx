@@ -100,7 +100,7 @@ const CDJackets = () => {
                                 <span className="text-primary">CD</span> Jackets
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Showcase your digital media beautifully with our custom printed CD jackets. We merge brilliant graphic quality and exceptionally lightweight structural protection seamlessly, providing you with incredibly cost-effective options for immense promotional reach.
+                                CD jackets with printed artwork.
                             </p>
                             <div className="pt-2">
                                 <Button

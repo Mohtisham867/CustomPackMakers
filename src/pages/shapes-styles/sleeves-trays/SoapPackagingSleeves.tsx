@@ -73,7 +73,7 @@ const SoapPackagingSleeves = () => {
                                 <span className="text-primary">Soap</span> Packaging Sleeves
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Elevate your brand with premium Soap Packaging Sleeves. Engineered for maximum protection and stunning visual appeal, our custom packaging solutions provide wholesale excellence. Get perfectly crafted, branded boxes that impress customers instantly.
+                                Soap packaging sleeves with sizes tailored to your product.
                             </p>
                             <div className="pt-2">
                                 <Button

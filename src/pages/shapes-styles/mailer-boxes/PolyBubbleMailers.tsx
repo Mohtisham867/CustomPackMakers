@@ -79,7 +79,7 @@ const PolyBubbleMailers = () => {
                                 <span className="text-primary">Poly Bubble</span> Mailers
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Unbeatable weather resistance combined with excellent shock absorption. Our poly bubble mailers provide the ultimate lightweight, waterproof shipping solution for delivering apparel, cosmetics, and accessories securely in any climate.
+                                Poly bubble mailers with moisture-resistant finish options.
                             </p>
                             <div className="pt-2">
                                 <Button

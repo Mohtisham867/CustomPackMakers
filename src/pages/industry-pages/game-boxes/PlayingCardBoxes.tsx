@@ -106,7 +106,7 @@ const PlayingCardBoxes = () => {
                                 Playing <span className="text-primary">Card Boxes</span>
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Showcase your decks in premium custom playing card boxes designed for luxury and precision. Our high-quality tuck boxes offer a perfect fit and elegant finishes, ensuring a sophisticated presentation for collectors and players.
+                                Our high-quality tuck boxes offer a perfect fit and elegant finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

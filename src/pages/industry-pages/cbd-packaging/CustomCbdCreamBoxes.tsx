@@ -86,7 +86,7 @@ const CustomCbdCreamBoxes = () => {
                                 Custom <span className="text-primary">CBD Cream</span> Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Elevate your skincare line with our custom CBD cream boxes, offering luxury retail appeal, superior oil-resistant barrier protection, and fully compliant branding that establishes trust and authority in the premium CBD market.
+                                Custom CBD cream boxes with printed artwork and grease-resistant options.
                             </p>
                             <div className="pt-2">
                                 <Button

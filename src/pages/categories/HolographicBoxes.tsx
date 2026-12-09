@@ -71,9 +71,8 @@ const HolographicBoxes = () => {
                             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground">
                                 Holographic Boxes
                             </h1>
-                            <p className="text-[16px] text-muted-foreground leading-relaxed line-clamp-4">
-                                Captivate your customers with our mesmerizing holographic packaging.
-                                These iridescent boxes and bags create a stunning visual experience, perfect for beauty, tech, and luxury brands.
+                            <p className="text-[16px] text-muted-foreground leading-relaxed">
+                                Reflective printed boxes and bags that bring color shifts and shine to the pack.
                             </p>
                             <div className="pt-4 flex justify-center lg:justify-start">
                                 <div className="relative w-full max-w-[480px] h-[300px] overflow-hidden rounded-lg shadow-lg">

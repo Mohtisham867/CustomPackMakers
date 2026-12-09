@@ -96,7 +96,7 @@ const SquareSoapBoxes = () => {
                                 Custom <span className="text-primary">Square Soap</span> Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Modern geometric packaging expertly manufactured to provide perfectly symmetrical structural protection for unique soap shapes while creating a clean contemporary retail presence explicitly designed for avant-garde soap brands.
+                                Custom square soap boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

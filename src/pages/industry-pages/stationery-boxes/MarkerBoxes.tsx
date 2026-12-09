@@ -104,7 +104,7 @@ const MarkerBoxes = () => {
                                 <span className="text-primary">Custom</span> Marker Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Display and protect your premium creative tools with our durable custom marker boxes. Meticulously engineered featuring specialized organizing inserts and vibrant full-color exterior printing, these sturdy packaging solutions brilliantly showcase your dynamic artistic brands.
+                                Custom marker boxes with printed artwork.
                             </p>
                             <div className="pt-2">
                                 <Button

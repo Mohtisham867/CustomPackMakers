@@ -106,7 +106,7 @@ const HatShippingBoxes = () => {
                                 <span className="text-primary">Custom</span> Hat Shipping Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Wholesale custom branded hat packaging engineered for maximum protection, shape retention, and a premium unboxing experience built to scale with your headwear brand.
+                                Custom hat shipping boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

@@ -86,7 +86,7 @@ const CbdBathBombBoxes = () => {
                                 Custom <span className="text-primary">Bath Bomb</span> Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Showcase your therapeutic CBD infusions with our custom bath bomb boxes, featuring moisture-resistant coatings, precision structural integrity, and vibrant custom printing that ensures your self-care products stay fresh, fragrant, and remarkably alluring.
+                                Custom bath bomb boxes with printed artwork.
                             </p>
                             <div className="pt-2">
                                 <Button

@@ -102,7 +102,7 @@ const BandageBoxes = () => {
                                 <span className="text-primary">Custom</span> Bandage Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Sterile custom bandage boxes engineered for immediate clinical access and contamination prevention. Our medical-grade packaging solutions feature precision tear-away dispensing and strict structural compliance for global first-aid supply chains.
+                                Custom bandage boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

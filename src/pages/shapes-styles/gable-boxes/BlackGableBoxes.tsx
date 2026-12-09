@@ -93,7 +93,7 @@ const BlackGableBoxes = () => {
                                 <span className="text-primary">Black</span> Gable Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Command attention with sophisticated black gable packaging. Engineered with deep-pigment matte finishes and integrated handles for an elite unboxing experience.
+                                Black gable boxes with built-in handles and matte finish options.
                             </p>
                             <div className="pt-2">
                                 <Button

@@ -104,7 +104,7 @@ const MarijuanaLabels = () => {
                                 Marijuana <span className="text-primary">Labels</span>
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Instantly elevate glass concentrate jars beautifully alongside securing demanding regulatory compliance utilizing ultra-durable customized marijuana labels seamlessly. Delivering waterproof extremely strong industrial adhesives ensuring tiny crisp medical testing warning legibility remains continuously perfect effortlessly.
+                                Marijuana labels with moisture-resistant finish options.
                             </p>
                             <div className="pt-2">
                                 <Button

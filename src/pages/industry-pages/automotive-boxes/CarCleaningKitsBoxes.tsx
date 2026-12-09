@@ -105,7 +105,7 @@ const CarCleaningKitsBoxes = () => {
                                 <span className="text-primary">Custom</span> Car Cleaning Kit Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Make your car care products shine on the shelf. Our custom boxes are designed to hold heavy liquid bottles securely while offering water resistance and premium print quality.
+                                Our custom boxes are designed to hold heavy liquid bottles securely.
                             </p>
                             <div className="pt-2">
                                 <Button

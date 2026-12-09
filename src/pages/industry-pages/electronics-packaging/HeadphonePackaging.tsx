@@ -89,7 +89,7 @@ const HeadphonePackaging = () => {
                                 <span className="text-primary">Headphone</span> Packaging
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Showcase your premium audio gear brilliantly with our custom headphone packaging. We combine high-density protective interiors alongside stunning full-color exterior branding specifically designed to incredibly boost immense technological credibility and rapidly accelerate competitive retail sales.
+                                Showcase your premium audio gear brilliantly with our custom headphone packaging.
                             </p>
                             <div className="pt-2">
                                 <Button

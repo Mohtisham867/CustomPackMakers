@@ -83,7 +83,7 @@ const ChocolateSubscriptionBox = () => {
                                 <span className="text-primary">Custom</span> Chocolate Subscription Box
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Wholesale custom chocolate subscription packaging crafted to preserve freshness, elevate gifting moments, and make every monthly chocolate delivery an unforgettable sensory experience.
+                                Custom chocolate subscription box with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

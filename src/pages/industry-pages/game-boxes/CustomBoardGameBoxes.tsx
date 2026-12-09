@@ -103,7 +103,7 @@ const CustomBoardGameBoxes = () => {
                                 Custom <span className="text-primary">Board Game Boxes</span>
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Build legendary tabletop experiences with professional two-piece rigid board game boxes. Engineered for durability and high-end aesthetics, our packaging provides a permanent, secure home for your game boards, components, and miniatures.
+                                Custom board game boxes with rigid board.
                             </p>
                             <div className="pt-2">
                                 <Button

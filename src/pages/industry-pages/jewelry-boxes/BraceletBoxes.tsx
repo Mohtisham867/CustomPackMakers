@@ -99,7 +99,7 @@ const BraceletBoxes = () => {
                                 Custom <span className="text-primary">Bracelet</span> Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Protect and showcase your exquisite bracelets with our high-end custom packaging. Designed with precision interior pads and premium board construction, delivering maximum elegance and security for luxury jewelry brands.
+                                Custom bracelet boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

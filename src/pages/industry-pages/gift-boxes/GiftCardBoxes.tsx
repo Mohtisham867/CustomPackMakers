@@ -101,7 +101,7 @@ const GiftCardBoxes = () => {
                             </h1>
                             {/* STRICTLY 30-35 WORDS */}
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Elevate your brand presentation with premium custom gift card boxes. We manufacture superior, rigid, and stylish packaging solutions precisely designed to protect and display your valuable gift cards, ensuring a luxurious unboxing experience.
+                                Custom gift card boxes with your preferred size and print.
                             </p>
                             <div className="pt-2">
                                 <Button

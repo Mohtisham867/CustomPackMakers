@@ -87,7 +87,7 @@ const ChildResistantCigaretteBoxes = () => {
                                 <span className="text-primary">Custom</span> Child Resistant Cigarette Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Ensure seamless retail integration with familiar cigarette box aesthetics fortified by advanced safety mechanisms. These ASTM D3475 certified boxes utilize specialized push-and-turn locking features completely securing access from minors while delivering striking brand presentation.
+                                Custom child resistant cigarette boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

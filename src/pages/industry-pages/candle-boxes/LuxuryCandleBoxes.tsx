@@ -110,7 +110,7 @@ const LuxuryCandleBoxes = () => {
                                 <span className="text-primary">Luxury</span> Candle Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                The pinnacle of fragrance presentation. Our luxury rigid boxes are handcrafted to embody your brand's excellence, utilizing premium materials and artisan finishes for the ultimate gift experience.
+                                Luxury candle boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button size="lg" className="rounded-full bg-primary hover:bg-primary/90 text-primary-foreground px-8 py-6 text-lg font-medium shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300" onClick={() => document.getElementById('quote-form')?.scrollIntoView({ behavior: 'smooth' })}>

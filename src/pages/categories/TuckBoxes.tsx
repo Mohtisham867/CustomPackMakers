@@ -109,9 +109,7 @@ const TuckBoxes = () => {
                                 Tuck Boxes
                             </h1>
                             <p className="text-muted-foreground leading-relaxed text-[16px] px-4 lg:px-0">
-                                Discover versatile tuck boxes featuring easy-to-assemble designs with standard tuck-in flaps.
-                                Perfect for small to medium-sized products across retail and pharmaceutical industries, our tuck packaging offers convenience and reliability.
-                                From reverse tuck end to auto-lock styles, customize your packaging solution.
+                                Folding retail cartons with tuck, snap-bottom, and other closure options.
                             </p>
                             <div className="flex justify-center lg:justify-start">
                                 <div className="relative w-full max-w-[480px] h-[300px] overflow-hidden rounded-lg shadow-lg bg-muted">

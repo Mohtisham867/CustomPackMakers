@@ -93,7 +93,7 @@ const TriangleBoxes = () => {
                                 <span className="text-primary">Triangle</span> Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Step outside the standard square with our unique triangle boxes, offering a sharp, modern silhouette that ensures your brand is the most distinctive on the shelf.
+                                Triangle boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

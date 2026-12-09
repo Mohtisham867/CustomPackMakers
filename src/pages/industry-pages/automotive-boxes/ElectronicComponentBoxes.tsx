@@ -105,7 +105,7 @@ const ElectronicComponentBoxes = () => {
                                 <span className="text-primary">Custom</span> Electronic Component Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Precision packaging for sensitive automotive electronics. Engineered with anti-static materials and shock absorption to ensure critical components arrive in perfect working order.
+                                Precision packaging for sensitive automotive electronics.
                             </p>
                             <div className="pt-2">
                                 <Button

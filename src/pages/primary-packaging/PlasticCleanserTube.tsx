@@ -133,8 +133,8 @@ const PlasticCleanserTube = () => {
                             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground">
                                 Plastic Cleanser Tube
                             </h1>
-                            <p className="text-[16px] text-muted-foreground leading-relaxed line-clamp-4 px-4 lg:px-0">
-                                Our plastic cleanser tubes are designed for durability and ease of use, providing a reliable packaging solution for your skincare and beauty products. Customizable to fit your brand's aesthetic, these tubes ensure your product remains fresh, accessible, and perfectly dispensed every time.
+                            <p className="text-[16px] text-muted-foreground leading-relaxed px-4 lg:px-0">
+                                Plastic cleanser tube with a choice of closures.
                             </p>
                             <div className="pt-4 flex justify-center lg:justify-start">
                                 <div className="relative w-full max-w-[480px] h-[300px] overflow-hidden rounded-lg shadow-lg bg-muted flex items-center justify-center">

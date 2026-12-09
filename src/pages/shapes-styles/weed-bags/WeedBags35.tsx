@@ -103,7 +103,7 @@ const WeedBags35 = () => {
                                 Custom <span className="text-primary">3.5g</span> Weed Bags
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Professional eighth-ounce packaging engineered for freshness, durability, and high-impact retail presence. Perfect for your premium strains.
+                                Custom 3.5g weed bags with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

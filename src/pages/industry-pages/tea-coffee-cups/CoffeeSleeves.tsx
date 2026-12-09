@@ -154,7 +154,7 @@ const CoffeeSleeves = () => {
                                 <span className="text-primary">Coffee</span> Sleeves
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Enhance every hot pour with custom printed coffee sleeves. Expertly crafted to provide essential thermal protection while transforming standard takeaway cups into highly visible, walking advertisements for your brand's unique identity.
+                                Enhance every hot pour with custom printed coffee sleeves.
                             </p>
                             <div className="pt-2">
                                 <Button

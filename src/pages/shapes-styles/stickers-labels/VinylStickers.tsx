@@ -119,9 +119,7 @@ const VinylStickers = () => {
                 <span className="text-primary">Custom</span> Vinyl Stickers
               </h1>
               <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                Durable custom vinyl stickers with UV-protective coatings, weather-resistant
-                construction, and vibrant printing for outdoor products, vehicles, promotional
-                campaigns, and long-term branding.
+                Custom vinyl stickers with printed artwork.
               </p>
               <Button
                 size="lg"

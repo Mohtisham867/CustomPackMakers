@@ -86,7 +86,7 @@ const ConcentratePackaging = () => {
                                 Custom <span className="text-primary">Concentrate</span> Packaging
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Protect your high-potency extracts with our custom CBD concentrate packaging, featuring precision jar-holding inserts, child-resistant safety locks, and luxury custom printing that ensures your wax, shatter, and live resin command elite retail attention.
+                                Custom concentrate packaging with child-resistant closure options and printed artwork.
                             </p>
                             <div className="pt-2">
                                 <Button

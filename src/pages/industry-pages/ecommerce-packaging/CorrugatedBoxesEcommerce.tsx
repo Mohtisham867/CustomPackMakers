@@ -82,7 +82,7 @@ const CorrugatedBoxesEcommerce = () => {
                                 Corrugated Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Strong, lightweight, and incredibly versatile. Our custom corrugated boxes are engineered for superior crush resistance during e-commerce shipping, offering the perfect blend of structural integrity and brandable surface.
+                                Corrugated boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

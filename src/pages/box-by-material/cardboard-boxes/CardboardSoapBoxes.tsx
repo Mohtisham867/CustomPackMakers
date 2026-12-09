@@ -95,7 +95,7 @@ const CardboardSoapBoxes = () => {
                                 <span className="text-primary">Cardboard</span> Soap Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Wholesale custom cardboard soap packaging engineered for boutique bath brands, featuring sustainable substrates, custom die-cut windows, and moisture-resistant finishes.
+                                Cardboard soap boxes with die-cut windows.
                             </p>
                             <div className="pt-2">
                                 <Button

@@ -86,7 +86,7 @@ const CustomCbdLotionBoxes = () => {
                                 Custom <span className="text-primary">CBD Lotion</span> Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Scale your brand with luxury custom CBD lotion boxes designed for heavy bottle support, compliant labeling, and stunning shelf presence that differentiates your high-performance hemp topicals from every other retailer.
+                                Custom CBD lotion boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

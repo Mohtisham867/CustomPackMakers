@@ -78,7 +78,7 @@ const ELiquidBoxes = () => {
                                 <span className="text-primary text-black">Hemp E-Liquid</span> Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Our custom hemp e-liquid boxes deliver uncompromising protection for fragile glass and plastic vape bottles. Engineered from sustainable materials, these highly customizable cartons allow your brand to execute vibrant, compliant artwork while establishing a powerful eco-conscious presence.
+                                Hemp e-liquid boxes with a choice of sizes and finishes.
                             </p>
                             <Button size="lg" className="rounded-full bg-primary hover:bg-primary/90 text-primary-foreground px-8 py-6 text-lg font-medium shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300" onClick={() => document.getElementById('quote-form')?.scrollIntoView({ behavior: 'smooth' })}>
                                 Get a Quote

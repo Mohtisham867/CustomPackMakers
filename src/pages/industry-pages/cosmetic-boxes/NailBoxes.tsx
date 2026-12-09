@@ -93,7 +93,7 @@ const NailBoxes = () => {
                                 <span className="text-primary">Custom</span> Nail Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Grace your beauty brand with vibrant custom nail boxes featuring high-clarity windows and impact-resistant internal trays that perfectly protect your delicate press-on sets while delivering a premium retail presence for every customer.
+                                Custom nail boxes with die-cut windows.
                             </p>
                             <div className="pt-2">
                                 <Button

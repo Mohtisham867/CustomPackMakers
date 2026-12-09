@@ -93,7 +93,7 @@ const CustomBeardOilBoxes = () => {
                                 <span className="text-primary">Custom</span> Beard Oil Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Elevate your grooming brand with precision-engineered custom beard oil boxes that combine rugged durability with sophisticated aesthetics, ensuring your premium oils remain protected while delivering an unforgettable unboxing experience for modern gentlemen worldwide.
+                                Custom beard oil boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

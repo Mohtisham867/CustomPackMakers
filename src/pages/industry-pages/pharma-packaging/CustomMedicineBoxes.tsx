@@ -102,7 +102,7 @@ const CustomMedicineBoxes = () => {
                                 <span className="text-primary">Custom</span> Medicine Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Reliable custom medicine boxes engineered for maximum product protection and clear dosage communication. Our compliant pharmaceutical packaging solutions guarantee strict safety standards while brilliantly enhancing your medical brand's pharmacy presence.
+                                Our compliant pharmaceutical packaging solutions guarantee strict safety standards.
                             </p>
                             <div className="pt-2">
                                 <Button

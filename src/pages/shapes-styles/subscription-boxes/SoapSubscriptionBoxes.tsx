@@ -73,7 +73,7 @@ const SoapSubscriptionBoxes = () => {
                                 <span className="text-primary">Custom</span> Soap Subscription Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Wholesale custom soap subscription packaging crafted for artisan soapmakers, natural beauty brands, and wellness subscription curators who want every monthly delivery to feel like a handcrafted gift.
+                                Custom soap subscription boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button size="lg" className="rounded-full bg-primary hover:bg-primary/90 text-primary-foreground px-8 py-6 text-lg font-medium shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300" onClick={() => document.getElementById('quote-form')?.scrollIntoView({ behavior: 'smooth' })}>

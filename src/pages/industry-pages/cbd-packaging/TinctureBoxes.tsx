@@ -86,7 +86,7 @@ const TinctureBoxes = () => {
                                 Custom <span className="text-primary">Tincture</span> Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Protect your premium liquid extracts with our bespoke custom tincture boxes, featuring precision-fit internal stabilizers, child-resistant structural safety, and high-fidelity graphics that elevate your glass dropper bottles from commodity to luxury wellness leader.
+                                Custom tincture boxes with child-resistant closure options.
                             </p>
                             <div className="pt-2">
                                 <Button

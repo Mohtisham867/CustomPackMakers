@@ -93,7 +93,7 @@ const HexagonBoxes = () => {
                                 <span className="text-primary">Hexagon</span> Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Differentiate your products with the multifaceted elegance of hexagon boxes, providing a unique six-sided canvas for your brand’s premium presentation.
+                                Differentiate your products with the multifaceted elegance of hexagon boxes.
                             </p>
                             <div className="pt-2">
                                 <Button

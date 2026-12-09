@@ -95,7 +95,7 @@ const CardboardJewelryBoxes = () => {
                                 <span className="text-primary">Cardboard</span> Jewelry Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Wholesale custom luxury cardboard jewelry packaging engineered for exquisite presentation, secure protection, and premium brand positioning.
+                                Cardboard jewelry boxes with your preferred size and print.
                             </p>
                             <div className="pt-2">
                                 <Button

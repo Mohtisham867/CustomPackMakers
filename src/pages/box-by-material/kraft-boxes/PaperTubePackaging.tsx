@@ -88,7 +88,7 @@ const PaperTubePackaging = () => {
                                 <span className="text-primary">Paper</span> Tube Packaging
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Elevate your brand with unique cylindrical presentation. Our high-strength paper tubes offer a premium, eco-friendly solution for cosmetics, tea, and luxury retail.
+                                Paper tube packaging with a choice of closures.
                             </p>
                             <div className="pt-2">
                                 <Button

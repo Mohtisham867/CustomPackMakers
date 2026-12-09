@@ -105,7 +105,7 @@ const ClothingHangTags = () => {
                                 <span className="text-primary">Custom</span> Clothing Hang Tags
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Wholesale custom branded hang tags designed to convey quality, tell your brand story, and provide essential product information with premium style.
+                                Custom clothing hang tags with your preferred size and print.
                             </p>
                             <div className="pt-2">
                                 <Button

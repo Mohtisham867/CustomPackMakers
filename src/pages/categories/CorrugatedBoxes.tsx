@@ -75,8 +75,7 @@ const CorrugatedBoxes = () => {
                                 Custom Corrugated Boxes
                             </h1>
                             <p className="text-muted-foreground leading-relaxed text-[16px] px-4 lg:px-0">
-                                Discover our range of custom corrugated boxes, engineered for superior strength and durability.
-                                Perfect for shipping, storage, and e-commerce, ensuring your products arrive safely every time.
+                                Corrugated cartons and mailers for retail orders, shipping, and product protection.
                             </p>
                             <div className="flex justify-center lg:justify-start">
                                 <div className="w-full max-w-[480px] h-[300px] bg-gray-200 rounded-lg shadow-lg flex items-center justify-center overflow-hidden">

@@ -91,7 +91,7 @@ const PaperStickers = () => {
                                 <span className="text-primary">Custom</span> Paper Stickers
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Wholesale custom branded paper stickers engineered for cost-effective packaging, superior print clarity, and eco-conscious indoor branding built to scale with your business.
+                                Custom paper stickers with printed artwork.
                             </p>
                             <div className="pt-2">
                                 <Button

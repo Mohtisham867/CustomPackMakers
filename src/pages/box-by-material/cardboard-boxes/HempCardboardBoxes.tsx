@@ -95,7 +95,7 @@ const HempCardboardBoxes = () => {
                                 <span className="text-primary">Hemp</span> Cardboard Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Wholesale eco-friendly hemp cardboard packaging engineered for durability, sustainability, and premium unboxing built to scale with your brand.
+                                Hemp cardboard boxes with your preferred size and print.
                             </p>
                             <div className="pt-2">
                                 <Button

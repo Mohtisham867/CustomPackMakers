@@ -104,7 +104,7 @@ export default function WalletBoxes() {
                                 <span className="text-primary">Premium</span> Wallet Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Wholesale custom branded wallet packaging engineered for luxury presentation, brand impact, and premium unboxing built to scale with your business.
+                                Premium wallet boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

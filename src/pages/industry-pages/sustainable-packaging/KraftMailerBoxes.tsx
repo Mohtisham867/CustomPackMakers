@@ -111,7 +111,7 @@ const KraftMailerBoxes = () => {
                                 <span className="text-primary">Kraft</span> Mailer Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Transform your e-commerce shipping experience with exceptionally durable kraft mailer boxes built primarily for rigorous postal networks. Combining unyielding recycled corrugated materials and brilliantly vivid soy-based branding capabilities, these biodegradable shipping solutions replace entirely damaging plastic poly-mailers immediately, proving highly protective structural integrity while maintaining spectacular eco-conscious unboxing moments seamlessly at home.
+                                Kraft mailer boxes with printed artwork and reinforced structure.
                             </p>
                             <div className="pt-2">
                                 <Button

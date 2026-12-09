@@ -93,7 +93,7 @@ const SerumBoxes = () => {
                                 <span className="text-primary">Custom</span> Serum Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Grace your skincare collection with luxury custom serum boxes designed to provide unyielding protection for delicate glass bottles while projecting a sophisticated medical-grade aesthetic that builds immediate consumer trust and brand prestige.
+                                Custom serum boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

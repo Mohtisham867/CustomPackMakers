@@ -99,7 +99,7 @@ const LuxuryJewelryBoxes = () => {
                                 <span className="text-primary">Luxury</span> Jewelry Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Command the premium market with the ultimate in luxury jewelry packaging. We blend ultra-thick rigid boards, hand-finished textural wraps, and breathtaking interior velvet architectures to craft truly museum-quality boxes.
+                                Luxury jewelry boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

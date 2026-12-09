@@ -57,7 +57,7 @@ const PillowGiftBoxes = () => {
                                 <span className="text-primary">Custom Pillow</span> Gift Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Make every gift unforgettable. Custom pillow gift boxes transform the act of giving into a beautifully curated experience, with the signature curved pillow silhouette providing a universally recognized symbol of thoughtfulness, celebration, and premium gifting quality.
+                                Custom pillow gift boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button size="lg" className="rounded-full bg-primary hover:bg-primary/90 text-primary-foreground px-8 py-6 text-lg font-medium shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300" onClick={() => document.getElementById('quote-form')?.scrollIntoView({ behavior: 'smooth' })}>

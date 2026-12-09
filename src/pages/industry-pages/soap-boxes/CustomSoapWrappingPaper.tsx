@@ -96,7 +96,7 @@ const CustomSoapWrappingPaper = () => {
                                 Custom <span className="text-primary">Soap Wrapping</span> Paper
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Elegant grease-resistant wrapping paper expertly manufactured to gently protect artisanal soap surfaces from scratching while beautifully displaying intricate bespoke brand patterns explicitly enhancing completely satisfying premium unboxing experiences securely.
+                                Custom soap wrapping paper with grease-resistant options.
                             </p>
                             <div className="pt-2">
                                 <Button

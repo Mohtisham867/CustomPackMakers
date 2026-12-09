@@ -154,7 +154,7 @@ const RestaurantCoffeeCups = () => {
                                 <span className="text-primary">Restaurant</span> Coffee Cups
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Elevate commercial beverage service with outstanding reliability. Heavy-duty professional restaurant coffee cups demanding attention through highly dependable heat insulation, completely spill-proof secure-fit lids, and extremely crisp high-definition wrap-around printing flawlessly showcasing your establishment's distinguished branding.
+                                Restaurant coffee cups with printed artwork and insulated options.
                             </p>
                             <div className="pt-2">
                                 <Button

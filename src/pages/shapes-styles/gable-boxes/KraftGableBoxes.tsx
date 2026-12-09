@@ -93,7 +93,7 @@ const KraftGableBoxes = () => {
                                 <span className="text-primary">Kraft</span> Gable Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Eco-friendly natural brown gable packaging engineered for sustainability, portability, and artisanal brand appeal built to showcase your products responsibly.
+                                Kraft gable boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

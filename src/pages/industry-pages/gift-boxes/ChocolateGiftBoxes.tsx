@@ -101,7 +101,7 @@ const ChocolateGiftBoxes = () => {
                             </h1>
                             {/* STRICTLY 30-35 WORDS */}
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Indulge your customers with exquisite custom chocolate gift boxes. We create incredibly elegant, food-safe packaging solutions specifically designed to offer a luxury presentation while perfectly preserving the absolute freshness of your premium, delicate chocolates.
+                                Custom chocolate gift boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

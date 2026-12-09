@@ -101,7 +101,7 @@ const MiniCerealBoxes = () => {
                             </h1>
                             {/* STRICTLY 30-35 WORDS */}
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Package your delicious breakfast portions perfectly with custom printed mini cereal boxes. We rapidly manufacture extremely sturdy, incredibly vibrant paper containers ensuring your sweet crunchy servings always powerfully attract eager children instantly. Order wholesale easily.
+                                Package your delicious breakfast portions with custom printed mini cereal boxes.
                             </p>
                             <div className="pt-2">
                                 <Button

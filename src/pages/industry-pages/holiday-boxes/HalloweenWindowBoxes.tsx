@@ -84,7 +84,7 @@ const HalloweenWindowBoxes = () => {
                             </h1>
                             {/* STRICTLY 30-35 WORDS */}
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Showcase your spooky treats through custom Halloween window boxes designed for eerie, captivating retail displays. We manufacture frighteningly printed, structurally durable holiday packaging guaranteeing your Halloween confectionery delights trick-or-treaters memorably and securely every time.
+                                We manufacture frighteningly printed, structurally durable holiday packaging.
                             </p>
                             <div className="pt-2">
                                 <Button size="lg" className="rounded-full bg-primary hover:bg-primary/90 text-primary-foreground px-8 py-6 text-lg font-medium shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300"

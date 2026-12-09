@@ -93,7 +93,7 @@ const CosmeticLabels = () => {
                                 <span className="text-primary">Custom</span> Cosmetic Labels
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Enhance your beauty containers with elite custom cosmetic labels featuring vibrant high-definition printing and moisture-resistant finishes that perfectly represent your brand identity while ensuring maximum durability on every premium retail shelf.
+                                Custom cosmetic labels with printed artwork.
                             </p>
                             <div className="pt-2">
                                 <Button

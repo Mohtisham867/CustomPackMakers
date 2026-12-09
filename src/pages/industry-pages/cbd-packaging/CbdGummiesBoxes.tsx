@@ -86,7 +86,7 @@ const CbdGummiesBoxes = () => {
                                 Custom <span className="text-primary">CBD Gummies</span> Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Seal in the sweetness with our custom CBD gummies boxes, providing high-barrier moisture protection, child-resistant security, and colorful retail branding that ensures your soft infusions stay fresh, safe, and wildly successful.
+                                Custom CBD gummies boxes with child-resistant closure options and printed artwork.
                             </p>
                             <div className="pt-2">
                                 <Button

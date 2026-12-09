@@ -91,7 +91,7 @@ const TableTents = () => {
                                 <span className="text-primary">Custom</span> Table Tents
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Wholesale custom printed table tents engineered for stability, vibrant high-resolution display, and immediate customer engagement at restaurants, bars, and events.
+                                Custom table tents with printed artwork.
                             </p>
                             <div className="pt-2">
                                 <Button

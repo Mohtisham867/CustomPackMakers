@@ -88,7 +88,7 @@ const EarLockMailerBox = () => {
                                 <span className="text-primary">Ear Lock</span> Mailer Box
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Discover the industry favorite for subscription and e-commerce packaging. Ear lock mailers feature integrated locking side tabs for a secure, tape-free closure that provides a phenomenal unboxing experience.
+                                Discover the industry favorite for subscription and e-commerce packaging.
                             </p>
                             <div className="pt-2">
                                 <Button

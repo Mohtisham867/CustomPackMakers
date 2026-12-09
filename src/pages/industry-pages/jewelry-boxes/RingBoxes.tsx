@@ -99,7 +99,7 @@ const RingBoxes = () => {
                                 Custom <span className="text-primary">Ring</span> Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Present your rings in stunning custom rigid boxes. We engineer small but ultra-dense packaging with meticulously carved velvet inserts, ensuring the ring is perfectly illuminated and completely protected.
+                                Present your rings in stunning custom rigid boxes.
                             </p>
                             <div className="pt-2">
                                 <Button

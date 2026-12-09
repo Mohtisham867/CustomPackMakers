@@ -57,7 +57,7 @@ const PillowBoxesWithHandle = () => {
                                 <span className="text-primary">Pillow Boxes</span> With Handle
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Form and function united. Pillow boxes with handle combine the beloved curved pillow silhouette with a built-in carrying handle that transforms gift packaging into a complete, retail-ready experience customers can carry with pride.
+                                Pillow boxes with handle. Choose a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button size="lg" className="rounded-full bg-primary hover:bg-primary/90 text-primary-foreground px-8 py-6 text-lg font-medium shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300" onClick={() => document.getElementById('quote-form')?.scrollIntoView({ behavior: 'smooth' })}>

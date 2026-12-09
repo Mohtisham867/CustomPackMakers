@@ -101,7 +101,7 @@ const PaperFoodTrays = () => {
                             </h1>
                             {/* STRICTLY 30-35 WORDS */}
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Serve your delicious concessions perfectly with custom printed paper food trays. We rapidly manufacture extremely sturdy, incredibly leak-resistant paperboard boats ensuring your hot messy snacks always arrive perfectly intact. Order wholesale trays easily today.
+                                Custom paper food trays with printed artwork and folding paperboard.
                             </p>
                             <div className="pt-2">
                                 <Button

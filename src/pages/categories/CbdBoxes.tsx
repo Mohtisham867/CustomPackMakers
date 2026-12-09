@@ -138,10 +138,8 @@ const CbdBoxes = () => {
                             <h1 className="text-4xl md:text-5xl font-bold text-foreground text-left">
                                 Custom <span className="text-primary">CBD</span> Boxes
                             </h1>
-                            <p className="text-[16px] text-muted-foreground leading-relaxed line-clamp-4 text-left">
-                                Elevate your CBD brand with premium, compliant custom packaging. Our child-resistant and
-                                eco-friendly boxes ensure safety and freshness for oils, creams, and edibles, while
-                                showcasing your unique brand identity with professional printing and high-quality finishes.
+                            <p className="text-[16px] text-muted-foreground leading-relaxed text-left">
+                                Custom cartons for CBD bottles, jars, and boxed goods, with room for product information.
                             </p>
                             <div className="pt-4 lg:pt-0 text-left">
                                 <div className="relative w-full max-w-[480px] h-[300px] overflow-hidden rounded-lg shadow-lg bg-muted mx-auto lg:mx-0">

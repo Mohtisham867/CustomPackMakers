@@ -95,7 +95,7 @@ const CardboardBoxWithInserts = () => {
                                 <span className="text-primary">Cardboard Box</span> With Inserts
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Wholesale custom all-in-one cardboard packaging solutions complete with precision-engineered internal inserts for ultimate product immobilization and premium presentation.
+                                Cardboard box with inserts. Choose your preferred size and print.
                             </p>
                             <div className="pt-2">
                                 <Button

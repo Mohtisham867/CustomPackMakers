@@ -100,7 +100,7 @@ const CDCovers = () => {
                                 <span className="text-primary">CD</span> Covers
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Elevate your media presentations precisely with our custom printed CD covers. Provide brilliant protective housing for valuable optical discs while utilizing maximum printable surface area perfectly designed to captivate your dedicated target audience.
+                                CD covers with printed artwork.
                             </p>
                             <div className="pt-2">
                                 <Button

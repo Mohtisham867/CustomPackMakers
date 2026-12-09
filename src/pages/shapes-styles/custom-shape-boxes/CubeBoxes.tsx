@@ -93,7 +93,7 @@ const CubeBoxes = () => {
                                 <span className="text-primary">Cube</span> Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Command attention with the bold, industrial symmetry of cube boxes, offering a perfectly equal three-dimensional canvas for your most significant brand statements.
+                                Cube boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

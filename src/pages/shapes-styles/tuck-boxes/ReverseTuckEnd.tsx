@@ -83,7 +83,7 @@ const ReverseTuckEnd = () => {
                                 <span className="text-primary">Reverse Tuck</span> End (RTE)
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                The industry's most versatile and efficient folding carton. Featuring opposite-direction tuck closures for maximum material yield and cost-effectiveness.
+                                Reverse tuck end (rte) with closure options and folding formats.
                             </p>
                             <div className="pt-2">
                                 <Button

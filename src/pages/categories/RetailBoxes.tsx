@@ -88,9 +88,8 @@ const RetailBoxes = () => {
                             <h1 className="text-4xl md:text-5xl font-bold text-foreground">
                                 Retail Boxes
                             </h1>
-                            <p className="text-[16px] text-muted-foreground leading-relaxed line-clamp-4">
-                                Versatile, customizable, and high-quality packaging solutions for general retail goods.
-                                Enhance your product visibility and brand appeal with our wide range of retail packaging options.
+                            <p className="text-[16px] text-muted-foreground leading-relaxed">
+                                Printed boxes, labels, and sleeves for products that stand, stack, or hang on shelves.
                             </p>
                             <div className="pt-4 lg:pt-0">
                                 <div className="relative w-full max-w-[480px] h-[300px] overflow-hidden rounded-lg shadow-lg bg-muted mx-auto lg:mx-0">

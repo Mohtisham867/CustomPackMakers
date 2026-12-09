@@ -94,7 +94,7 @@ const FiveByFiveByFiveBoxes = () => {
                                 <span className="text-primary">5x5x5</span> Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Wholesale custom cube shipping boxes engineered for maximum durability, completely safe transit, and premium unboxing experiences constructed completely from heavy-duty corrugated material.
+                                5x5x5 boxes with corrugated board and reinforced structure.
                             </p>
                             <div className="pt-2">
                                 <Button

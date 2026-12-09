@@ -102,7 +102,7 @@ const CondomBoxes = () => {
                                 <span className="text-primary">Custom</span> Condom Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Discreet and secure custom condom boxes engineered for ultimate product protection and consumer trust. Our advanced packaging solutions feature durable moisture barriers and precise structural compliance for global personal care markets.
+                                Custom condom boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

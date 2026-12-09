@@ -105,7 +105,7 @@ const LubricantPackagingBoxes = () => {
                                 <span className="text-primary">Custom</span> Lubricant Packaging Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Secure, leak-resistant packaging solutions for motor oils, specialized lubricants, and automotive fluids. Designed to prevent spills and showcase your brand on the retail shelf.
+                                Custom lubricant packaging boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

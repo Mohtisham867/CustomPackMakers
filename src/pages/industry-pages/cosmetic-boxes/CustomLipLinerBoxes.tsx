@@ -93,7 +93,7 @@ const CustomLipLinerBoxes = () => {
                                 <span className="text-primary">Custom</span> Lip Liner Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Enhance your professional makeup line with sleek custom lip liner boxes engineered to provide a perfect fit for delicate pencils while delivering a sophisticated retail presence that reflects your brand's commitment to precision.
+                                Custom lip liner boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

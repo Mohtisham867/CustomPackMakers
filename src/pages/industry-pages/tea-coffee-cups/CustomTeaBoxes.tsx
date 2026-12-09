@@ -155,7 +155,7 @@ const CustomTeaBoxes = () => {
                                 <span className="text-primary">Custom</span> Tea Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Elevate your brew with our custom tea boxes. Wholesale packaging designed to preserve freshness, showcase your branding elegantly, and deliver an unforgettable tea-drinking experience your customers will cherish.
+                                Elevate your brew with our custom tea boxes.
                             </p>
                             <div className="pt-2">
                                 <Button

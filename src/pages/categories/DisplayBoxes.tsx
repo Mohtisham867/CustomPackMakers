@@ -115,8 +115,8 @@ const DisplayBoxes = () => {
                             <h1 className="text-4xl md:text-5xl font-bold text-foreground">
                                 Display Boxes
                             </h1>
-                            <p className="text-[16px] text-muted-foreground leading-relaxed line-clamp-4">
-                                Custom, attractive, and robust packaging solutions designed to showcase products effectively in retail and counter settings.
+                            <p className="text-[16px] text-muted-foreground leading-relaxed">
+                                Printed counter displays sized around your product rows and available shelf space.
                             </p>
                             <div className="pt-4">
                                 <div className="relative w-full max-w-[480px] h-[300px] overflow-hidden rounded-lg shadow-lg">

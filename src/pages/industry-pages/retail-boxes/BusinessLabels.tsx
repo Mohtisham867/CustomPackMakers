@@ -102,7 +102,7 @@ const BusinessLabels = () => {
                                 <span className="text-primary">Custom</span> Business Labels
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Accelerate your brand visibility instantly with custom business labels utilizing high-fidelity printing and highly durable adhesive materials ensuring completely flawless application and significantly enhanced impressive retail shelf product appeal.
+                                Custom business labels with printed artwork.
                             </p>
                             <div className="pt-2">
                                 <Button

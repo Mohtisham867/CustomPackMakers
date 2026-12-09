@@ -107,7 +107,7 @@ const KraftMylarBags = () => {
                                 <span className="text-primary">Kraft</span> Mylar Bags
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Secure your products in sustainable flexible packaging featuring high-barrier functionality embedded within rustic kraft paper exteriors. These innovative bags deliver ultimate freshness utilizing biodegradable elements, drastically minimizing plastic waste while maximizing retail prestige and environmentally responsible aesthetics.
+                                Kraft mylar bags with kraft paper stock.
                             </p>
                             <div className="pt-2">
                                 <Button

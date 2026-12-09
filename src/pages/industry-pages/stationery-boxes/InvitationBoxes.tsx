@@ -104,7 +104,7 @@ const InvitationBoxes = () => {
                                 <span className="text-primary">Custom</span> Invitation Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Create unforgettable first impressions with our luxurious custom invitation boxes. Beautifully crafted with premium materials and elegant foil-stamped details, these protective keepsake boxes elevate your event announcements, ensuring your prestigious invitations arrive styled impeccably.
+                                Custom invitation boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

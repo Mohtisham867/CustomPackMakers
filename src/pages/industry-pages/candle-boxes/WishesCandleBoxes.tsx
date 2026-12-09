@@ -110,7 +110,7 @@ const WishesCandleBoxes = () => {
                                 <span className="text-primary">16 Wishes</span> Candle Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Make every wish come true with magical packaging. Our 16 Wishes collection features festive designs and reinforced multi-compartment structures perfect for high-end celebratory gift sets.
+                                Make every wish come true with magical packaging.
                             </p>
                             <div className="pt-2">
                                 <Button size="lg" className="rounded-full bg-primary hover:bg-primary/90 text-primary-foreground px-8 py-6 text-lg font-medium shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300" onClick={() => document.getElementById('quote-form')?.scrollIntoView({ behavior: 'smooth' })}>

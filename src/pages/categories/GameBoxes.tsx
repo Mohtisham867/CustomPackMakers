@@ -76,10 +76,8 @@ const GameBoxes = () => {
                             <h1 className="text-4xl md:text-5xl font-bold text-foreground">
                                 Game Boxes
                             </h1>
-                            <p className="text-[16px] text-muted-foreground leading-relaxed line-clamp-4">
-                                Level up your brand with durable, engaging, and premium packaging for toys, cards, and games.
-                                Our custom game boxes are designed to protect components while showcasing vibrant artwork
-                                that captivates players on the shelf and during unboxing.
+                            <p className="text-[16px] text-muted-foreground leading-relaxed">
+                                Custom boxes for games and cards, with room for boards, manuals, and loose pieces.
                             </p>
                             <div className="pt-4 lg:pt-0">
                                 <div className="relative w-full max-w-[480px] h-[300px] overflow-hidden rounded-lg shadow-lg bg-muted mx-auto lg:mx-0">

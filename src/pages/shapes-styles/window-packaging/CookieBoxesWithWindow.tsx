@@ -90,7 +90,7 @@ const CookieBoxesWithWindow = () => {
                                 <span className="text-primary">Cookie Boxes</span> With Window
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Deliver bakery-fresh aesthetics straight to the retail aisle. Uniting heavy-duty grease resistance with flawless, fog-free transparent panes guaranteeing your cookies look irresistible.
+                                Cookie boxes with window. Choose clear display options.
                             </p>
                             <div className="pt-2">
                                 <Button

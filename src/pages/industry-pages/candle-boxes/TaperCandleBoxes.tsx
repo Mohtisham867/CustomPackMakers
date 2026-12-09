@@ -110,7 +110,7 @@ const TaperCandleBoxes = () => {
                                 <span className="text-primary">Taper</span> Candle Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Graceful protection for your slim candles. Our custom taper boxes are engineered to preserve the elegant form of your products while offering a premium branding canvas for boutique retail.
+                                Our custom taper boxes are engineered to preserve the elegant form of your products.
                             </p>
                             <div className="pt-2">
                                 <Button size="lg" className="rounded-full bg-primary hover:bg-primary/90 text-primary-foreground px-8 py-6 text-lg font-medium shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300" onClick={() => document.getElementById('quote-form')?.scrollIntoView({ behavior: 'smooth' })}>

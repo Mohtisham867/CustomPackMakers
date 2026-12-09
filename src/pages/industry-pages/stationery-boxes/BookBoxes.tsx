@@ -104,7 +104,7 @@ const BookBoxes = () => {
                                 <span className="text-primary">Custom</span> Book Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Protect your valuable literary publications using our incredibly robust custom book boxes. Precisely engineered utilizing exceptionally strong corrugated kraft board and vibrant branded graphics, these durable mailing solutions brilliantly ensure your books arrive completely pristine.
+                                Custom book boxes with kraft paper stock and reinforced structure.
                             </p>
                             <div className="pt-2">
                                 <Button

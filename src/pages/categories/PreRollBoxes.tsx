@@ -85,9 +85,8 @@ const PreRollBoxes = () => {
                             <h1 className="text-4xl md:text-5xl font-bold text-foreground">
                                 Pre Roll Boxes
                             </h1>
-                            <p className="text-[16px] text-muted-foreground leading-relaxed line-clamp-4">
-                                Compliant, secure, and child-resistant packaging for cannabis pre-rolls.
-                                Showcase your brand while ensuring product freshness and safety with our diverse range of custom pre-roll solutions.
+                            <p className="text-[16px] text-muted-foreground leading-relaxed">
+                                Custom cartons and inserts sized for individual pre-roll tubes or retail sets.
                             </p>
                             <div className="pt-4 lg:pt-0">
                                 <div className="relative w-full max-w-[480px] h-[300px] overflow-hidden rounded-lg shadow-lg bg-muted mx-auto lg:mx-0">

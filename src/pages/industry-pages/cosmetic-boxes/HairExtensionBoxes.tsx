@@ -93,7 +93,7 @@ const HairExtensionBoxes = () => {
                                 <span className="text-primary">Custom</span> Hair Extension Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Grace your luxury salon brand with premium custom hair extension boxes featuring soft-touch finishes and elegant window displays that highlight your hair quality while ensuring maximum protection during shipping and retail storage.
+                                Custom hair extension boxes with die-cut windows and soft-touch finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

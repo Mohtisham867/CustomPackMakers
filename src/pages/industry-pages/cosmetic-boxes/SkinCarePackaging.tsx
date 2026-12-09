@@ -93,7 +93,7 @@ const SkinCarePackaging = () => {
                                 <span className="text-primary">Custom</span> Skin Care Packaging
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Protect your professional dermatological formulations with elite skin care packaging featuring light-blocking substrates and moisture-resistant finishes that perfectly preserve your sensitive ingredients while delivering a premium retail presence for every customer.
+                                Custom skin care packaging with moisture-resistant finish options.
                             </p>
                             <div className="pt-2">
                                 <Button

@@ -101,7 +101,7 @@ const CustomBusinessCards = () => {
                                 <span className="text-primary">Custom</span> Business Cards
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Enhance your networking and brand visibility with premium custom business cards featuring high-fidelity printing, durable board materials, and sophisticated finishes designed specifically for massive professional appeal and impact.
+                                Custom business cards with printed artwork.
                             </p>
                             <div className="pt-2">
                                 <Button

@@ -98,7 +98,7 @@ const CustomECigaretteBoxes = () => {
                                 Custom <span className="text-primary">E-Cigarette</span> Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Elevate your e-cigarette brand with custom packaging designed for maximum shelf impact and product security. Our high-quality e-cigarette boxes feature precise device fitments and luxury print finishes that capture attention instantly.
+                                Custom e-cigarette boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

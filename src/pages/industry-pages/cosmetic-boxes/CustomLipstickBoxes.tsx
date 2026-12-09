@@ -103,7 +103,7 @@ const CustomLipstickBoxes = () => {
                                 <span className="text-primary">Custom</span> Lipstick Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Grace your makeup brand with luxury custom lipstick boxes featuring elegant velvet-touch finishes and gold foil accents that perfectly protect your signature shades while delivering a world-class unboxing experience for every customer.
+                                Printed lipstick cartons with tuck, drawer, and foil options sized for your tubes.
                             </p>
                             <div className="pt-2">
                                 <Button

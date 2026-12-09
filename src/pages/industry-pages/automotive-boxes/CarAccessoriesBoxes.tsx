@@ -104,7 +104,7 @@ const CarAccessoriesBoxes = () => {
                                 <span className="text-primary">Custom</span> Car Accessories Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Premium packaging solutions for car interior and exterior accessories. Designed for durability and retail impact, ensuring your products stand out on the shelf.
+                                Premium packaging solutions for car interior and exterior accessories.
                             </p>
                             <div className="pt-2">
                                 <Button

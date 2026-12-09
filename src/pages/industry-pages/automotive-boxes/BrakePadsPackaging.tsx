@@ -105,7 +105,7 @@ const BrakePadsPackaging = () => {
                                 <span className="text-primary">Custom</span> Brake Pads Packaging
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Rugged packaging solutions designed for the heavy weight and density of brake components. Ensure your critical safety parts arrive intact with our reinforced, retail-ready boxes.
+                                Custom brake pads packaging with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

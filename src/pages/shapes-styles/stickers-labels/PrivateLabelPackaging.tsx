@@ -119,9 +119,7 @@ const PrivateLabelPackaging = () => {
                 <span className="text-primary">Custom</span> Private Label Packaging
               </h1>
               <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                Custom private label packaging with exclusive branding, premium materials, and
-                tailored label designs for businesses building proprietary product lines under
-                their own brand identity.
+                Custom private label packaging with printed artwork.
               </p>
               <Button
                 size="lg"

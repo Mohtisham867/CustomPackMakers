@@ -84,7 +84,7 @@ const ChristmasPillowBoxes = () => {
                             </h1>
                             {/* STRICTLY 30-35 WORDS */}
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Delight your loved ones with custom Christmas pillow boxes designed for elegantly unique holiday presentation. We manufacture dazzlingly printed, uniquely curved festive packaging guaranteeing your cherished Christmas gifts create magical unboxing moments beautifully and securely every time.
+                                We manufacture dazzlingly printed, uniquely curved festive packaging.
                             </p>
                             <div className="pt-2">
                                 <Button size="lg" className="rounded-full bg-primary hover:bg-primary/90 text-primary-foreground px-8 py-6 text-lg font-medium shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300"

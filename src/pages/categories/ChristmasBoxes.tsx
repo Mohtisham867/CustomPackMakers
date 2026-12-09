@@ -88,10 +88,7 @@ const ChristmasBoxes = () => {
                 Christmas Boxes
               </h1>
               <p className="text-muted-foreground leading-relaxed text-base" style={{ fontSize: '16px' }}>
-                Celebrate the festive season with our premium custom Christmas packaging solutions.
-                Our holiday boxes combine durability with stunning designs, perfect for gifts, treats,
-                and seasonal products. Featuring vibrant colors and elegant finishes, they create
-                memorable unboxing experiences.
+                Printed boxes for Christmas gifts, treats, and seasonal retail displays.
               </p>
               <div className="pt-4 lg:pt-0">
                 <div className="relative w-full max-w-[480px] h-[300px] overflow-hidden rounded-lg shadow-lg bg-muted mx-auto lg:mx-0">

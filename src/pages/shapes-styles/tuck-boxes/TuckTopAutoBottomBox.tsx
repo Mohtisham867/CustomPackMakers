@@ -83,7 +83,7 @@ const TuckTopAutoBottomBox = () => {
                                 <span className="text-primary">Tuck Top</span> Auto Bottom
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Built for speed. Engineered with a pre-glued "crash-lock" base that assembles in a single motion for maximum fulfillment efficiency.
+                                Tuck top auto bottom with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

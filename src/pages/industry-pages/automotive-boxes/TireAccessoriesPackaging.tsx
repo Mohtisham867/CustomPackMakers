@@ -103,7 +103,7 @@ const TireAccessoriesPackaging = () => {
                                 <span className="text-primary">Custom</span> Tire Accessories Packaging
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Specialized packaging for the wheels that keep us moving. From heavy lug nuts to delicate pressure gauges, we provide strong, branded boxes that sell.
+                                Specialized packaging for the wheels that keep us moving.
                             </p>
                             <div className="pt-2">
                                 <Button

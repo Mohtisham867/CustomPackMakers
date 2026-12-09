@@ -71,7 +71,7 @@ const BodyButterLabels = () => {
                 <span className="text-primary">Custom</span> Body Butter Labels
               </h1>
               <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                Grease-resistant custom body butter labels with luxury finishes, cosmetic-grade adhesive, and elegant skincare branding for jars, tins, and tub body butter containers.
+                Custom body butter labels with printed artwork and grease-resistant options.
               </p>
               <Button 
                 size="lg" 

@@ -88,7 +88,7 @@ const KraftPillowBoxes = () => {
                                 <span className="text-primary">Kraft</span> Pillow Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Elegant curved packaging that stands out with ease. Eco-friendly kraft material combined with a unique aesthetic for jewelry, favors, and boutique items.
+                                Elegant curved packaging that stands out with ease.
                             </p>
                             <div className="pt-2">
                                 <Button

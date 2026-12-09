@@ -94,10 +94,8 @@ const ElectronicsBoxes = () => {
                             <h1 className="text-4xl md:text-5xl font-bold text-foreground">
                                 Electronics Boxes
                             </h1>
-                            <p className="text-[16px] text-muted-foreground leading-relaxed line-clamp-4">
-                                Secure and anti-static packaging solutions designed specifically for fragile electronic devices.
-                                Our custom electronics boxes offer superior protection and a premium unboxing experience,
-                                ensuring your tech products arrive safely and professionally.
+                            <p className="text-[16px] text-muted-foreground leading-relaxed">
+                                Custom boxes for electronics, cables, and accessories, with space for protective inserts.
                             </p>
                             <div className="pt-4 lg:pt-0">
                                 <div className="relative w-full max-w-[480px] h-[300px] overflow-hidden rounded-lg shadow-lg bg-muted mx-auto lg:mx-0">

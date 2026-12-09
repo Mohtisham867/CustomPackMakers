@@ -78,7 +78,7 @@ const CustomHempCigaretteBoxes = () => {
                                 <span className="text-primary text-black">Custom Hemp</span> Cigarette Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Our custom hemp cigarette boxes deliver classic, functional packaging forged from modern sustainable materials. These rigid flip-top cartons protect your premium smokables from damage while instantly communicating an authentic, earth-conscious ethos to your discerning customers.
+                                Custom hemp cigarette boxes with a choice of sizes and finishes.
                             </p>
                             <Button size="lg" className="rounded-full bg-primary hover:bg-primary/90 text-primary-foreground px-8 py-6 text-lg font-medium shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300" onClick={() => document.getElementById('quote-form')?.scrollIntoView({ behavior: 'smooth' })}>
                                 Get a Quote

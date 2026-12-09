@@ -107,7 +107,7 @@ const ChocolateCandyBoxes = () => {
                         <div className="lg:col-span-7 space-y-6">
                             <div className="w-20 h-1.5 bg-primary rounded-full" />
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight"><span className="text-primary">Custom</span> Chocolate Candy Boxes</h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">Vibrant confection packaging with PET window cutouts, grease-resistant dividers, and full-color CMYK printing—designed to showcase chocolate candies with retail-ready clarity, preserve cocoa freshness, and deliver a gift-worthy presentation that drives impulse purchases.</p>
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">Custom chocolate candy boxes with die-cut windows and dividers.</p>
                             <Button size="lg" className="rounded-full bg-primary hover:bg-primary/90 text-primary-foreground px-8 py-6 text-lg font-medium shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300" onClick={() => document.getElementById('quote-form')?.scrollIntoView({ behavior: 'smooth' })}>Get a Quote</Button>
                         </div>
                         <div className="lg:col-span-5 relative w-full h-[300px] md:h-[400px] overflow-hidden rounded-xl shadow-2xl bg-muted group">

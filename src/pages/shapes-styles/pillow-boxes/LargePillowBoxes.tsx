@@ -57,7 +57,7 @@ const LargePillowBoxes = () => {
                                 <span className="text-primary">Custom Large</span> Pillow Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Scale up the iconic curved pillow shape for your most impressive gift presentations. Custom large pillow boxes deliver the same elegant arc and self-locking convenience in a spacious format designed for folded apparel, gift sets, home décor, and premium retail packaging.
+                                Custom large pillow boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button size="lg" className="rounded-full bg-primary hover:bg-primary/90 text-primary-foreground px-8 py-6 text-lg font-medium shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300" onClick={() => document.getElementById('quote-form')?.scrollIntoView({ behavior: 'smooth' })}>

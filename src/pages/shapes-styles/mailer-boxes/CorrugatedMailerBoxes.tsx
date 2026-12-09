@@ -88,7 +88,7 @@ const CorrugatedMailerBoxes = () => {
                                 <span className="text-primary">Corrugated</span> Mailers
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Unrivaled structural strength combined with spectacular custom printability. Our corrugated mailer boxes present the ultimate e-commerce delivery solution for everything from subscription boxes to heavy electronics.
+                                Corrugated mailers with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

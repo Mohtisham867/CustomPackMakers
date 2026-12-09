@@ -93,7 +93,7 @@ const RectangularBoxes = () => {
                                 <span className="text-primary">Rectangular</span> Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Optimize your product’s presentation and protection with our versatile, custom-sized rectangular boxes, suitable for everything from delicate apparel to heavy electronics.
+                                Rectangular boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

@@ -88,7 +88,7 @@ const BubbleMailers = () => {
                                 <span className="text-primary">Bubble</span> Mailers
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Wholesale custom padded envelopes built for superior shock absorption, weather resistance, and brilliant full-surface brand printing.
+                                Bubble mailers with printed artwork.
                             </p>
                             <div className="pt-2">
                                 <Button

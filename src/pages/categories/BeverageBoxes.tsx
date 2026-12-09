@@ -83,9 +83,7 @@ const BeverageBoxes = () => {
                 Beverage Boxes
               </h1>
               <p className="text-muted-foreground leading-relaxed text-[16px]">
-                Elevate your beverage brand with premium custom packaging designed for freshness and appeal.
-                Our food-safe boxes protect coffee, tea, wine, and soft drinks while showcasing your brand.
-                From elegant wine gift boxes to practical multi-pack carriers, customize packaging.
+                Packaging for bottles, cups, and drink sets. Choose a box or sleeve that fits your product.
               </p>
               <div className="pt-4 lg:pt-0">
                 <div className="relative w-full max-w-[480px] h-[300px] overflow-hidden rounded-lg shadow-lg bg-muted mx-auto lg:mx-0">

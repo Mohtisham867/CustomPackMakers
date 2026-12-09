@@ -100,7 +100,7 @@ const HolidayGiftBoxes = () => {
                             </h1>
                             {/* STRICTLY 30-35 WORDS */}
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Enhance your seasonal promotions with custom holiday gift boxes designed perfectly for versatile festive unboxing experiences. We manufacture vibrantly printed, structurally durable holiday packaging guaranteeing your festive products securely delight every time effectively.
+                                Holiday gift boxes with printed artwork.
                             </p>
                             <div className="pt-2">
                                 <Button

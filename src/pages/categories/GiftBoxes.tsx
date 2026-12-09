@@ -88,10 +88,8 @@ const GiftBoxes = () => {
                             <h1 className="text-4xl md:text-5xl font-bold text-foreground">
                                 Gift Boxes
                             </h1>
-                            <p className="text-[16px] text-muted-foreground leading-relaxed line-clamp-4">
-                                Elegant, memorable, and customizable packaging for every occasion and item.
-                                Our gift boxes are designed to elevate your presentation, ensuring a lasting impression.
-                                Choose from a wide variety of styles and materials to perfectly match your brand and products.
+                            <p className="text-[16px] text-muted-foreground leading-relaxed">
+                                Printed gift boxes in rigid, drawer, and folding styles, sized for your items.
                             </p>
                             <div className="pt-4 lg:pt-0">
                                 <div className="relative w-full max-w-[480px] h-[300px] overflow-hidden rounded-lg shadow-lg bg-muted mx-auto lg:mx-0">

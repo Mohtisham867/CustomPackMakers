@@ -101,7 +101,7 @@ const DietarySupplementPackaging = () => {
                             </h1>
                             {/* STRICTLY 30-35 WORDS */}
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Package your health products securely with custom printed dietary supplement packaging. We rapidly manufacture extremely sturdy, secure boxes ensuring your essential supplements always arrive perfectly intact. Order wholesale packaging today easily.
+                                Package your health products securely with custom printed dietary supplement packaging.
                             </p>
                             <div className="pt-2">
                                 <Button

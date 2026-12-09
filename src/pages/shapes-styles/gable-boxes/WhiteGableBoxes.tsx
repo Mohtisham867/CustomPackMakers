@@ -93,7 +93,7 @@ const WhiteGableBoxes = () => {
                                 <span className="text-primary">White</span> Gable Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Crisp, clean white gable packaging offering a versatile and professional aesthetic for any retail product or special occasion, engineered for durability and style.
+                                White gable boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

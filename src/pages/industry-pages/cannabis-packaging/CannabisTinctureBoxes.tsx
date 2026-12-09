@@ -131,7 +131,7 @@ const CannabisTinctureBoxes = () => {
                                 <span className="text-primary">Custom</span> Cannabis Tincture Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Protect your tincture products with certified child-resistant, compliant packaging that meets state regulations while delivering a premium brand experience at retail.
+                                Custom cannabis tincture boxes with child-resistant closure options.
                             </p>
                             <div className="pt-2">
                                 <Button

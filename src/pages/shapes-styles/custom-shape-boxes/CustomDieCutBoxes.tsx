@@ -93,7 +93,7 @@ const CustomDieCutBoxes = () => {
                                 <span className="text-primary">Custom</span> Die-Cut Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Precision-engineered custom die-cut boxes designed to fit your unique product shapes perfectly, ensuring maximum brand impact and structural integrity.
+                                Custom die-cut boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

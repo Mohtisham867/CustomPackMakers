@@ -89,7 +89,7 @@ const CustomCbdFlowerBoxes = () => {
                                 Custom <span className="text-primary">CBD Flower</span> Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Protect the integrity of your artisan buds with our custom CBD flower boxes, featuring high-barrier terpene-shield lamination, child-resistant structural security, and vibrant custom printing that transforms your premium hemp into a shelf-dominant luxury masterpiece.
+                                Custom CBD flower boxes with child-resistant closure options and matte finish options.
                             </p>
                             <div className="pt-2">
                                 <Button

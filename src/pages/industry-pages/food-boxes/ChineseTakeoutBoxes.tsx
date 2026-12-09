@@ -101,7 +101,7 @@ const ChineseTakeoutBoxes = () => {
                             </h1>
                             {/* STRICTLY 30-35 WORDS */}
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Package your delicious culinary creations beautifully with durable custom Chinese takeout boxes. We rapidly manufacture extremely sturdy, incredibly grease-resistant paper containers ensuring your hot savory meals always arrive perfectly intact. Order wholesale today easily.
+                                Chinese takeout boxes with grease-resistant options.
                             </p>
                             <div className="pt-2">
                                 <Button

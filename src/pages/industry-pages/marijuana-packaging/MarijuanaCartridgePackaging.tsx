@@ -104,7 +104,7 @@ const MarijuanaCartridgePackaging = () => {
                                 Marijuana <span className="text-primary">Cartridge</span> Packaging
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Secure extremely fragile glass vape hardware incredibly beautifully utilizing rigid custom marijuana cartridge packaging. Featuring perfectly tailored exact-fit foam inserts drastically completely eliminating dangerous disastrous transit breakages flawlessly effortlessly preserving expensive liquid concentrates perfectly safely securely proudly.
+                                Marijuana cartridge packaging with fitted inserts.
                             </p>
                             <div className="pt-2">
                                 <Button

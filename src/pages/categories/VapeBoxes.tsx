@@ -98,10 +98,8 @@ const VapeBoxes = () => {
                             <h1 className="text-4xl md:text-5xl font-bold text-foreground">
                                 Vape Boxes
                             </h1>
-                            <p className="text-[16px] text-muted-foreground leading-relaxed line-clamp-4">
-                                Discover our comprehensive range of secure, child-resistant, and high-quality packaging solutions for all vape products and accessories.
-                                From e-cigarettes to vape cartridges, our packaging ensures product safety while maintaining a premium brand image.
-                                Compliant with industry regulations and designed for maximum protection and appeal.
+                            <p className="text-[16px] text-muted-foreground leading-relaxed">
+                                Printed cartons for devices, cartridges, and kits, with room for inserts and labeling.
                             </p>
                             <div className="pt-4 lg:pt-0">
                                 <div className="relative w-full max-w-[480px] h-[300px] overflow-hidden rounded-lg shadow-lg bg-muted mx-auto lg:mx-0">

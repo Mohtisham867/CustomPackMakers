@@ -111,7 +111,7 @@ const KraftGiftBoxes = () => {
                                 <span className="text-primary">Kraft</span> Gift Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Present your premium items in elegant kraft gift boxes designed for eco-conscious branding. These sustainable packaging solutions utilize completely biodegradable materials, offering a luxurious yet earthy aesthetic that perfectly communicates your environmental responsibility.
+                                Kraft gift boxes with printed artwork.
                             </p>
                             <div className="pt-2">
                                 <Button

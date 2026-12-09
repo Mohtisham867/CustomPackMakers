@@ -95,7 +95,7 @@ const FlipTopBoxesWithMagneticClosureMaterial = () => {
                                 <span className="text-primary">Premium</span> Flip Top Boxes With Magnetic Closure
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Wholesale custom branded flip top boxes with magnetic closure engineered for luxury presentation, extreme durability, and a premium unboxing experience built to scale with your business.
+                                Flip Top Boxes With Magnetic Closure sized for your products.
                             </p>
                             <div className="pt-2">
                                 <Button

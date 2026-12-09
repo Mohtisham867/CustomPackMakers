@@ -100,7 +100,7 @@ const ThanksgivingBoxes = () => {
                             </h1>
                             {/* STRICTLY 30-35 WORDS */}
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Embrace the autumn season with custom Thanksgiving boxes designed for warm and inviting unboxing experiences. We manufacture vibrantly printed, structurally durable holiday packaging guaranteeing your festive Thanksgiving celebrations delight delightfully and securely every time.
+                                Thanksgiving boxes with printed artwork.
                             </p>
                             <div className="pt-2">
                                 <Button

@@ -105,7 +105,7 @@ const AirFilterBoxes = () => {
                                 <span className="text-primary">Custom</span> Air Filter Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Maintain the perfect shape of your filters with structural packaging designed for protection and retail impact. Lightweight, eco-friendly, and fully customizable.
+                                Custom air filter boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

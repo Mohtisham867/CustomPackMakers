@@ -167,8 +167,8 @@ const StickersAndLabels = () => {
                             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground">
                                 Custom Stickers & Labels
                             </h1>
-                            <p className="text-[16px] text-muted-foreground leading-relaxed line-clamp-4 px-4 lg:px-0">
-                                Make your brand stick with high-quality custom labels and stickers. From durable vinyl decals to elegant product labels, we offer a wide range of materials and finishes to perfectly match your packaging needs.
+                            <p className="text-[16px] text-muted-foreground leading-relaxed px-4 lg:px-0">
+                                Custom labels and stickers for packaging, jars, bottles, and retail displays.
                             </p>
                             <div className="pt-4 flex justify-center lg:justify-start">
                                 <div className="relative w-full max-w-[480px] h-[300px] overflow-hidden rounded-lg shadow-lg">

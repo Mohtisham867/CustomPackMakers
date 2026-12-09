@@ -77,8 +77,8 @@ const WindowPackaging = () => {
                             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground">
                                 Window Packaging
                             </h1>
-                            <p className="text-[16px] text-muted-foreground leading-relaxed line-clamp-4 px-4 lg:px-0">
-                                enhance product visibility with our premium window packaging. Designed to showcase your items while providing protection, these boxes utilize clear windows to create an enticing display that drives sales.
+                            <p className="text-[16px] text-muted-foreground leading-relaxed px-4 lg:px-0">
+                                Custom boxes with clear windows so shoppers can see the product before opening.
                             </p>
                             <div className="pt-4 flex justify-center lg:justify-start">
                                 <div className="relative w-full max-w-[480px] h-[300px] overflow-hidden rounded-lg shadow-lg">

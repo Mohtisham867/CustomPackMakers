@@ -101,8 +101,8 @@ const CustomShapeBoxes = () => {
                             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground">
                                 Custom Shape Boxes
                             </h1>
-                            <p className="text-[16px] text-muted-foreground leading-relaxed line-clamp-4 px-4 lg:px-0">
-                                Break the mold with unique packaging shapes. From pyramids to hexagons, our custom die-cut boxes are designed to stand out on the shelf and create a memorable unboxing moment.
+                            <p className="text-[16px] text-muted-foreground leading-relaxed px-4 lg:px-0">
+                                Custom hexagon, square, triangle, and other shapes sized for your products.
                             </p>
                             <div className="pt-4 flex justify-center lg:justify-start">
                                 <div className="relative w-full max-w-[480px] h-[300px] overflow-hidden rounded-lg shadow-lg">

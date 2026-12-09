@@ -86,7 +86,7 @@ const Delta8ThcBoxes = () => {
                                 Custom <span className="text-primary">Delta 8 THC</span> Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Navigate regulation with confidence using our custom Delta 8 THC boxes, offering strictly compliant labeling, child-resistant structural safety, and high-fidelity custom printing that establishes your brand as a professional leader in hemp cannabinoids.
+                                Custom delta 8 THC boxes with child-resistant closure options and printed artwork.
                             </p>
                             <div className="pt-2">
                                 <Button

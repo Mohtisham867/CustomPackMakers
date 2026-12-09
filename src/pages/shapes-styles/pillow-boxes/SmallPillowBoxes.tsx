@@ -57,7 +57,7 @@ const SmallPillowBoxes = () => {
                                 <span className="text-primary">Custom Small</span> Pillow Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Miniature in size, maximum in impact. Custom small pillow boxes turn every tiny treasure into a beautifully presented gift, perfectly sized for rings, earrings, chocolates, and boutique favor items with that signature curved elegance.
+                                Custom small pillow boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button size="lg" className="rounded-full bg-primary hover:bg-primary/90 text-primary-foreground px-8 py-6 text-lg font-medium shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300" onClick={() => document.getElementById('quote-form')?.scrollIntoView({ behavior: 'smooth' })}>

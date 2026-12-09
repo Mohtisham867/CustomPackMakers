@@ -133,8 +133,8 @@ const GlassCandleJars = () => {
                             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground">
                                 Glass Candle Jars
                             </h1>
-                            <p className="text-[16px] text-muted-foreground leading-relaxed line-clamp-4 px-4 lg:px-0">
-                                Sturdy and aesthetic glass jars for premium poured candles, designed to withstand high heat while enhancing your branding. Create the perfect ambiance and elevate your home fragrance line with our luxury candle vessels.
+                            <p className="text-[16px] text-muted-foreground leading-relaxed px-4 lg:px-0">
+                                Sturdy and aesthetic glass jars for premium poured candles, designed to withstand high heat.
                             </p>
                             <div className="pt-4 flex justify-center lg:justify-start">
                                 <div className="relative w-full max-w-[480px] h-[300px] overflow-hidden rounded-lg shadow-lg bg-muted flex items-center justify-center">

@@ -104,7 +104,7 @@ const CustomPillBoxes = () => {
                                 <span className="text-primary">Custom</span> Pill Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Compliant and secure custom pill boxes featuring child-resistant locks and medical-grade materials. Our durable, high-impact packaging solutions are designed to protect pharmaceutical products while elevating your brand's retail presence seamlessly.
+                                Custom pill boxes with child-resistant closure options.
                             </p>
                             <div className="pt-2">
                                 <Button

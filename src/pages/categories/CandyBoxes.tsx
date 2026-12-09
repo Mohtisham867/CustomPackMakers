@@ -77,9 +77,8 @@ const CandyBoxes = () => {
               <h1 className="text-4xl md:text-5xl font-bold text-foreground mb-6">
                 Custom Candy Boxes
               </h1>
-              <p className="text-[16px] text-muted-foreground leading-relaxed line-clamp-4">
-                Make your sweet treats irresistible with our custom candy packaging solutions.
-                From colorful gummy boxes to elegant chocolate packaging, we create unique and attractive designs that protect your confections while captivating customers. Perfect for retail displays, gifts, and special occasions.
+              <p className="text-[16px] text-muted-foreground leading-relaxed">
+                Custom boxes and bags for sweets, assortments, and gifts. Choose a window or display style.
               </p>
               <div className="pt-4 lg:pt-0">
                 <div className="relative w-full max-w-[480px] h-[300px] overflow-hidden rounded-lg shadow-lg bg-muted mx-auto lg:mx-0">

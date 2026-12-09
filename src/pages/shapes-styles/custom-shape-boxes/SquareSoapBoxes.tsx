@@ -93,7 +93,7 @@ const SquareSoapBoxes = () => {
                                 <span className="text-primary">Square</span> Soap Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Showcase your soap products with elegant, perfectly sized square soap boxes that combine aesthetic beauty with durable protection.
+                                Square soap boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

@@ -83,7 +83,7 @@ const TuckTopBox = () => {
                                 Custom <span className="text-primary">Tuck Top</span> Box
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Simple, convenient, and highly reliable. Engineered with a single top-down closure for an intuitive unboxing experience and high shelf appeal.
+                                Custom tuck top box with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

@@ -86,7 +86,7 @@ const CbdMailerBoxes = () => {
                                 Custom <span className="text-primary">CBD Mailer</span> Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Dominate the e-commerce unboxing experience with our custom CBD mailer boxes, featuring heavy-duty corrugated protection, precision-cut internal bottle slots, and high-impact custom printing that ensures your brand arrives safe, secure, and spectacularly professional.
+                                Custom CBD mailer boxes with printed artwork and reinforced structure.
                             </p>
                             <div className="pt-2">
                                 <Button

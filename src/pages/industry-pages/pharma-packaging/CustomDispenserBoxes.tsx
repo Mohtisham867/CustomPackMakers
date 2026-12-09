@@ -102,7 +102,7 @@ const CustomDispenserBoxes = () => {
                                 <span className="text-primary">Custom</span> Dispenser Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Convenient custom dispenser boxes engineered for medical supplies and retail applications. Our high-visibility packaging designs ensure easy product access while maintaining rigorous hospital-grade sanitary standards and professional brand presentation.
+                                Our high-visibility packaging designs ensure easy product access.
                             </p>
                             <div className="pt-2">
                                 <Button

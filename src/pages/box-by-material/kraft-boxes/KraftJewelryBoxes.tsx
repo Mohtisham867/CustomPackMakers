@@ -88,7 +88,7 @@ const KraftJewelryBoxes = () => {
                                 <span className="text-primary">Kraft</span> Jewelry Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Combine organic charm with luxury presentation. Our custom kraft jewelry boxes feature premium cards and soft protective inserts to showcase your precious items ethically.
+                                Kraft jewelry boxes with fitted inserts.
                             </p>
                             <div className="pt-2">
                                 <Button

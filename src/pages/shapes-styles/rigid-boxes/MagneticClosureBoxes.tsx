@@ -104,7 +104,7 @@ export default function MagneticClosureBoxes() {
                                 <span className="text-primary">Premium</span> Magnetic Closure Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Wholesale custom branded rigid boxes featuring concealed magnetic latches, engineered for a profoundly satisfying, premium unboxing experience built to scale.
+                                Premium magnetic closure boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

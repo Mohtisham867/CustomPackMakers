@@ -74,7 +74,7 @@ const CandyDisplayBoxes = () => {
                                 <span className="text-primary">Candy</span> Display Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Make every aisle a destination with custom candy display boxes. Food-safe materials, vibrant impulsion graphics, and stable high-capacity engineering.
+                                Candy display boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button size="lg" className="rounded-full bg-primary hover:bg-primary/90 text-primary-foreground px-8 py-6 text-lg font-medium shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300" onClick={() => document.getElementById('quote-form')?.scrollIntoView({ behavior: 'smooth' })}>

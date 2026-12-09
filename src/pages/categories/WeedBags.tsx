@@ -72,8 +72,8 @@ const WeedBags = () => {
                             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground">
                                 Custom Weed Bags
                             </h1>
-                            <p className="text-[16px] text-muted-foreground leading-relaxed line-clamp-4 px-4 lg:px-0">
-                                Premium aesthetic and compliant packaging for your cannabis brand. Our custom weed bags offer superior freshness protection, child-resistant features, and high-impact branding possibilities.
+                            <p className="text-[16px] text-muted-foreground leading-relaxed px-4 lg:px-0">
+                                Printed bags for sealed weed products, with different sizes and closure options.
                             </p>
                             <div className="pt-4 flex justify-center lg:justify-start">
                                 <div className="relative w-full max-w-[480px] h-[300px] overflow-hidden rounded-lg shadow-lg">

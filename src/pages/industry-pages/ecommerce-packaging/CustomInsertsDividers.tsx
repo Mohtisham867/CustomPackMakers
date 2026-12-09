@@ -82,7 +82,7 @@ const CustomInsertsDividers = () => {
                                 Custom Inserts & Dividers
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Organize, secure, and impress. Our custom-fitted inserts and dividers ensure your products stay exactly in place during transit, delivering a flawless, highly professional unboxing experience for every customer.
+                                Custom inserts and dividers with sizes tailored to your product.
                             </p>
                             <div className="pt-2">
                                 <Button

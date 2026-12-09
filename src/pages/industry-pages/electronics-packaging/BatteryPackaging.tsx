@@ -100,7 +100,7 @@ const BatteryPackaging = () => {
                                 <span className="text-primary">Battery</span> Packaging
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Ensure optimal safety and prominent retail visibility with our custom battery packaging. Perfectly secure volatile power cells while powerfully communicating essential technical specifications and vital regulatory certifications to build immediate consumer trust effortlessly.
+                                Battery packaging with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

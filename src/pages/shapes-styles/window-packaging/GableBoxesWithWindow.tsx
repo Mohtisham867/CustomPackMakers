@@ -91,7 +91,7 @@ const GableBoxesWithWindow = () => {
                                 <span className="text-primary">Gable Boxes</span> With Window
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Convenient carrier boxes matched with highly transparent front windows. Uniting structural accessibility and flawless product visibility for bakeries, food vendors, and party gifting.
+                                Convenient carrier boxes matched with highly transparent front windows.
                             </p>
                             <div className="pt-2">
                                 <Button

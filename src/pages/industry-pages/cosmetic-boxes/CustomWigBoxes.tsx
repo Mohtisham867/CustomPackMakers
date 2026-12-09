@@ -93,7 +93,7 @@ const CustomWigBoxes = () => {
                                 <span className="text-primary">Custom</span> Wig Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Deliver your elite hair transformations in luxury custom wig boxes featuring satin-finished internal linings and rigid magnetic closures that perfectly preserve delicate styling while providing a world-class unboxing experience for every customer.
+                                Custom wig boxes with magnetic lids and closure options.
                             </p>
                             <div className="pt-2">
                                 <Button

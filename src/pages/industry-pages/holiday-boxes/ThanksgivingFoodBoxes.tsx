@@ -100,7 +100,7 @@ const ThanksgivingFoodBoxes = () => {
                             </h1>
                             {/* STRICTLY 30-35 WORDS */}
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Secure your seasonal feasts with custom Thanksgiving food boxes designed for exceptionally safe culinary transport. We manufacture vibrantly printed, structurally durable holiday packaging guaranteeing your festive baked goods arrive delightfully and securely every time.
+                                Thanksgiving food boxes with printed artwork.
                             </p>
                             <div className="pt-2">
                                 <Button

@@ -106,7 +106,7 @@ const SocksBoxes = () => {
                                 <span className="text-primary">Custom</span> Socks Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Wholesale custom branded socks packaging designed for retail impact, subscription services, and premium unboxing experiences built to scale with your hosiery brand.
+                                Custom socks boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

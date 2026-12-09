@@ -86,7 +86,7 @@ const CbdChocolateBoxes = () => {
                                 Custom <span className="text-primary">CBD Chocolate</span> Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Indulge your customers with our custom CBD chocolate boxes, featuring grease-proof barrier coatings, child-resistant structural security, and luxury custom printing that ensures your artisanal treats remain fresh, untainted, and extraordinarily desirable.
+                                Custom CBD chocolate boxes with child-resistant closure options and printed artwork.
                             </p>
                             <div className="pt-2">
                                 <Button

@@ -108,7 +108,7 @@ const PaperGroceryBags = () => {
                                 <span className="text-primary">Custom</span> Paper Grocery Bags
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Wholesale custom paper grocery bags with thick multi-ply kraft paper, block bottoms for easy loading, and large canvas branding built for supermarkets and retail hauls.
+                                Custom paper grocery bags with printed artwork and kraft paper stock.
                             </p>
                             <div className="pt-2">
                                 <Button

@@ -89,7 +89,7 @@ const KraftSandwichBoxes = () => {
                                 <span className="text-primary">Kraft</span> Sandwich Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Showcase freshness with our eco-friendly kraft sandwich wedges. Featuring clear viewing windows and grease-resistant coatings for a premium deli experience.
+                                Kraft sandwich boxes with die-cut windows and grease-resistant options.
                             </p>
                             <div className="pt-2">
                                 <Button

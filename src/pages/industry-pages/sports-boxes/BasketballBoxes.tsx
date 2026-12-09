@@ -103,7 +103,7 @@ const BasketballBoxes = () => {
                                 <span className="text-primary">Custom</span> Basketball Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Showcase your basketball equipment with high-strength custom packaging. Engineered to support the weight and scale of professional-grade basketballs while delivering bold, vibrant team-centered branding.
+                                Showcase your basketball equipment with high-strength custom packaging.
                             </p>
                             <div className="pt-2">
                                 <Button

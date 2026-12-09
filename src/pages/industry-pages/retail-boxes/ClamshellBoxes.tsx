@@ -102,7 +102,7 @@ const ClamshellBoxes = () => {
                                 <span className="text-primary">Custom</span> Clamshell Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Magnify product visibility and protection gracefully using custom clamshell boxes engineered with wonderfully secure locking mechanisms, highly durable structural board integrity, and brilliantly colorful high-fidelity printing elegantly.
+                                Custom clamshell boxes with printed artwork.
                             </p>
                             <div className="pt-2">
                                 <Button

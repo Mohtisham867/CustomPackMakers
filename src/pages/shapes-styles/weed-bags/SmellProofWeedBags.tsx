@@ -102,7 +102,7 @@ const SmellProofWeedBags = () => {
                                 Custom <span className="text-primary">Smell Proof</span> Weed Bags
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Ultimate discretion meets premium branding. Keep unmistakable aromas securely contained with our heavy-duty, multi-layered smell proof bags built for modern cannabis distribution.
+                                Custom smell proof weed bags with printed artwork.
                             </p>
                             <div className="pt-2">
                                 <Button

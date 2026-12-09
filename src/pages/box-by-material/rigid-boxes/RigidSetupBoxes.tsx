@@ -95,7 +95,7 @@ const RigidSetupBoxesMaterial = () => {
                                 <span className="text-primary">Premium</span> Rigid Setup Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Wholesale custom branded rigid setup boxes engineered for luxury presentation, extreme durability, and a premium unboxing experience built to scale with your business.
+                                Premium rigid setup boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

@@ -104,7 +104,7 @@ const PackagingInserts = () => {
                                 <span className="text-primary">Custom</span> Packaging Inserts
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Protect and organize your valuable stationery products utilizing our precise custom packaging inserts. Meticulously engineered from sturdy corrugated board or elegant foam materials, these tailored structural fitments guarantee absolute product security during rigorous shipping.
+                                Custom packaging inserts with corrugated board and reinforced structure.
                             </p>
                             <div className="pt-2">
                                 <Button

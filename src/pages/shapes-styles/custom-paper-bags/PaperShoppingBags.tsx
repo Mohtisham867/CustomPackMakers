@@ -86,7 +86,7 @@ const PaperShoppingBags = () => {
                                 <span className="text-primary">Custom</span> Paper Shopping Bags
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Discover premium paper shopping bags manufactured precisely to amplify your brand presence. Outstanding durability and print finish for retail and wholesale.
+                                Discover premium paper shopping bags.
                             </p>
                             <div className="pt-2">
                                 <Button

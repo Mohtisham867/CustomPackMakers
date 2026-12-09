@@ -105,7 +105,7 @@ const CustomToyBoxes = () => {
                                 Custom <span className="text-primary">Toy Boxes</span>
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Create magical unboxing moments with our vibrant, child-safe custom toy boxes. Engineered for durability and retail impact, our packaging ensures your toys stand out on shelves while providing maximum protection for every adventure.
+                                Create magical unboxing moments with our vibrant, child-safe custom toy boxes.
                             </p>
                             <div className="pt-2">
                                 <Button

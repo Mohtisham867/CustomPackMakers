@@ -93,7 +93,7 @@ const CustomEyeShadowBoxes = () => {
                                 <span className="text-primary">Custom</span> Eye Shadow Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Enhance your professional makeup palettes with sophisticated custom eye shadow boxes featuring high-clarity windows and magnetic closures that perfectly protect your delicate powders while delivering a world-class unboxing experience for beauty enthusiasts.
+                                Custom eye shadow boxes with die-cut windows and magnetic lids.
                             </p>
                             <div className="pt-2">
                                 <Button

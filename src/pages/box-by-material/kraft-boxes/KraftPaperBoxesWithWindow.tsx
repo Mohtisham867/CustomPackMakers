@@ -93,7 +93,7 @@ const KraftPaperBoxesWithWindow = () => {
                                 <span className="text-primary">Window</span> Kraft Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Combine rustic charm with modern visibility. Our custom kraft paper boxes with windows offer a transparent look at your product while maintaining high-end eco-protection.
+                                Window kraft boxes with kraft paper stock and clear display options.
                             </p>
                             <div className="pt-2">
                                 <Button

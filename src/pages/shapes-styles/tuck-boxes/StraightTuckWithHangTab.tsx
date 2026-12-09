@@ -83,7 +83,7 @@ const StraightTuckWithHangTab = () => {
                                 <span className="text-primary">Straight Tuck</span> Hang Tab
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                The gold standard for premium retail hanging displays. Features clean parallel-tucking flaps and an integrated reinforced hang tab.
+                                The gold standard for premium retail hanging displays.
                             </p>
                             <div className="pt-2">
                                 <Button

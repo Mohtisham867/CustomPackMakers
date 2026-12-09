@@ -88,7 +88,7 @@ const FourByEightBubbleMailers = () => {
                                 <span className="text-primary">4x8 Bubble</span> Mailers
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Compact custom padding designed optimally for small cosmetics, jewelry components, and sensitive accessories. Fast sealing meets intense branding power.
+                                4x8 bubble mailers with printed artwork and protective packing options.
                             </p>
                             <div className="pt-2">
                                 <Button

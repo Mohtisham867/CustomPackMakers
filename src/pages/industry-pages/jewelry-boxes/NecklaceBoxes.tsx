@@ -99,7 +99,7 @@ const NecklaceBoxes = () => {
                                 Custom <span className="text-primary">Necklace</span> Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Present your necklaces in exquisite custom rigid packaging. We specialize in sophisticated presentation boxes featuring dedicated pendant mounts, flawless chain reservoirs, and uncompromising exterior luxury finishes.
+                                Custom necklace boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

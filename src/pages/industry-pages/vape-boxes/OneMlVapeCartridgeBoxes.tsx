@@ -98,7 +98,7 @@ const OneMlVapeCartridgeBoxes = () => {
                                 Custom <span className="text-primary">1ml Vape Cartridge</span> Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Secure your full-gram extracts with 1ml vape cartridge boxes precisely engineered for a perfect fit. Our premium packaging features tailored protective inserts, robust child-resistant closures, and stunning custom finishes that dominate retail dispensary shelves.
+                                Custom 1ml vape cartridge boxes with fitted inserts and child-resistant closure options.
                             </p>
                             <div className="pt-2">
                                 <Button

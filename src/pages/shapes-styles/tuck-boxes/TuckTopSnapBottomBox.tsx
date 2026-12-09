@@ -83,7 +83,7 @@ const TuckTopSnapBottomBox = () => {
                                 <span className="text-primary">Tuck Top</span> Snap Bottom
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Engineered for weight. Combining the accessibility of a tuck top closure with the reinforced security of a 1-2-3 interlocking snap bottom.
+                                Tuck top snap bottom with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

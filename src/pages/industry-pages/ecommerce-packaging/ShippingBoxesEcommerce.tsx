@@ -82,7 +82,7 @@ const ShippingBoxesEcommerce = () => {
                                 Shipping Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Heavy-duty protection designed for transit. Our custom shipping boxes utilize reinforced corrugated board to guarantee maximum product security while offering a clean, branded exterior for your e-commerce operations.
+                                Shipping boxes with corrugated board and reinforced structure.
                             </p>
                             <div className="pt-2">
                                 <Button

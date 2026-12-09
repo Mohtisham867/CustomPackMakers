@@ -86,7 +86,7 @@ const CbdDisplayBoxes = () => {
                                 Custom <span className="text-primary">CBD Display</span> Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Command attention at the Point of Sale with our bespoke CBD display boxes, featuring high-impact structural headers, precision-cut tiers, and vibrant full-color printing that transforms your tincture bottles and edibles into retail-dominating sensations.
+                                Custom CBD display boxes with printed artwork.
                             </p>
                             <div className="pt-2">
                                 <Button

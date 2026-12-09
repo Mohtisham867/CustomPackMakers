@@ -104,7 +104,7 @@ const StapleBoxes = () => {
                                 <span className="text-primary">Custom</span> Staple Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Efficiently organize and distribute your office essentials with our sturdy custom staple boxes. Exclusively designed with durable paperboard and precision die-cut dispensers, these practical packaging solutions guarantee your essential office supplies remain flawlessly protected.
+                                Custom staple boxes with folding paperboard.
                             </p>
                             <div className="pt-2">
                                 <Button

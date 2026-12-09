@@ -86,7 +86,7 @@ const CustomCbdIsolateBoxes = () => {
                                 Custom <span className="text-primary">CBD Isolate</span> Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Showcase your pure concentrates with our luxury custom CBD isolate boxes, featuring airtight barrier protection, child-resistant safety certifications, and pristine high-resolution graphics that define your brand as a leader in premium wellness.
+                                Custom CBD isolate boxes with child-resistant closure options.
                             </p>
                             <div className="pt-2">
                                 <Button

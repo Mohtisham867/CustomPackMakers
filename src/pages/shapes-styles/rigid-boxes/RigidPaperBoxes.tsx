@@ -104,7 +104,7 @@ export default function RigidPaperBoxes() {
                                 <span className="text-primary">Premium</span> Rigid Paper Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Wholesale custom rigid chipboard boxes flawlessly wrapped in premium specialty papers, engineered for luxury presentation, unyielding protection, and massive retail impact.
+                                Premium rigid paper boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

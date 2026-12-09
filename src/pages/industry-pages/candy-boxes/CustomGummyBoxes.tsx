@@ -91,7 +91,7 @@ const CustomGummyBoxes = () => {
                                 <span className="text-primary">Custom</span> Gummy Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Elevate your confectionery brand with our wholesale custom gummy boxes, specifically engineered to preserve freshness and showcase vibrant colors through premium window patching and moisture-resistant coatings designed for maximum retail shelf impact today.
+                                Custom gummy boxes with die-cut windows.
                             </p>
                             <div className="pt-2">
                                 <Button

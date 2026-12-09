@@ -93,7 +93,7 @@ const LargeGableBoxes = () => {
                                 <span className="text-primary">Large</span> Gable Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Extra-spacious gable packaging engineered for substantial product loads, featuring reinforced structural integrity and high-comfort handles for effortless portability.
+                                Large gable boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

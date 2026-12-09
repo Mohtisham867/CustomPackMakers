@@ -88,7 +88,7 @@ const KraftGableBoxes = () => {
                                 <span className="text-primary">Kraft</span> Gable Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                The classic barn-style tote reinvented for the eco-conscious brand. Durable and stylish kraft gable boxes with built-in handles for ultimate convenience.
+                                Durable and stylish kraft gable boxes with built-in handles for ultimate convenience.
                             </p>
                             <div className="pt-2">
                                 <Button

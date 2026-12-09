@@ -86,7 +86,7 @@ const PaperBagsWithHandles = () => {
                                 <span className="text-primary">Custom</span> Paper Bags With Handles
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Discover premium paper bags with handles manufactured precisely to amplify your brand presence. Outstanding durability and print finish for retail and wholesale.
+                                Discover premium paper bags with handles.
                             </p>
                             <div className="pt-2">
                                 <Button

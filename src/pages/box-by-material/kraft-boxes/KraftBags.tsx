@@ -114,7 +114,7 @@ const KraftBags = () => {
                                     Custom Kraft Bags
                                 </h1>
                                 <p className="text-xl text-muted-foreground leading-relaxed">
-                                    The ultimate standard in sustainable retail. Our Custom Kraft Bags combine high-tensile strength with a clean, natural finish, providing a reliable and eco-conscious way for your customers to carry their purchases.
+                                    Custom kraft bags with a choice of sizes and finishes.
                                 </p>
                             </div>
 

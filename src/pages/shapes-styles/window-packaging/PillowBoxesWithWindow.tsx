@@ -90,7 +90,7 @@ const PillowBoxesWithWindow = () => {
                                 <span className="text-primary">Pillow Boxes</span> With Window
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Curvy, elegant geometry partnered with transparent display windows. The ultimate compact solution for premium cosmetics, artisan chocolates, and boutique jewelry.
+                                Curvy, elegant geometry partnered with transparent display windows.
                             </p>
                             <div className="pt-2">
                                 <Button

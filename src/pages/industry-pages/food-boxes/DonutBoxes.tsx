@@ -101,7 +101,7 @@ const DonutBoxes = () => {
                             </h1>
                             {/* STRICTLY 30-35 WORDS */}
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Package your delicious bakery creations beautifully with custom printed donut boxes. We rapidly manufacture extremely sturdy, incredibly grease-resistant paper containers ensuring your sweet frosted treats always arrive perfectly intact. Order wholesale today easily.
+                                Custom donut boxes with printed artwork and grease-resistant options.
                             </p>
                             <div className="pt-2">
                                 <Button

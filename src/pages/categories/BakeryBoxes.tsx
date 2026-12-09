@@ -83,10 +83,7 @@ const BakeryBoxes = () => {
                 Bakery Boxes
               </h1>
               <p className="text-muted-foreground leading-relaxed text-[16px]">
-                Delight your customers with premium custom bakery boxes designed for freshness and presentation.
-                Our food-safe packaging uses FDA-approved materials to protect cakes, pastries, and baked goods.
-                From elegant window displays to sturdy carriers, customize your bakery's brand while ensuring
-                products arrive in perfect condition.
+                Boxes for cakes, pastries, and cookies, with window and carry-handle options.
               </p>
               <div className="pt-4 lg:pt-0">
                 <div className="relative w-full max-w-[480px] h-[300px] overflow-hidden rounded-lg shadow-lg bg-muted mx-auto lg:mx-0">

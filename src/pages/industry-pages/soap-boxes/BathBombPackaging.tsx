@@ -97,7 +97,7 @@ const BathBombPackaging = () => {
                                 Custom <span className="text-primary">Bath Bomb</span> Packaging
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Sturdy moisture-resistant packaging engineered to completely prevent fragile bath spheres from crumbling while simultaneously featuring beautifully vibrant external graphics perfectly complementing your incredibly colorful bath products.
+                                Custom bath bomb packaging with moisture-resistant finish options.
                             </p>
                             <div className="pt-2">
                                 <Button

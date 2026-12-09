@@ -93,7 +93,7 @@ const EssentialOilBoxes = () => {
                                 <span className="text-primary">Custom</span> Essential Oil Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Protect your therapeutic formulations with elite custom essential oil boxes featuring impact-resistant internal cradles and light-blocking materials that perfectly preserve your delicate essences while delivering a professional, high-end retail presence for every customer.
+                                Custom essential oil boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

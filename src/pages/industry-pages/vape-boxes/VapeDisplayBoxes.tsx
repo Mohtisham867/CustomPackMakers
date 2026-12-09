@@ -98,7 +98,7 @@ const VapeDisplayBoxes = () => {
                                 Custom <span className="text-primary">Vape Display</span> Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Command dispensary countertops with custom vape display boxes engineered for maximum point-of-sale visibility. Our sturdy pop-up designs feature vibrant branding, secure product tiers, and structural integrity that drives vital impulse purchases effectively.
+                                Custom vape display boxes with printed artwork.
                             </p>
                             <div className="pt-2">
                                 <Button

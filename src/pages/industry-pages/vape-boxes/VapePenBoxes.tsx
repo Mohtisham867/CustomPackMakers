@@ -98,7 +98,7 @@ const VapePenBoxes = () => {
                                 Custom <span className="text-primary">Vape Pen</span> Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Showcase your hardware with custom vape pen boxes designed for sleek aesthetics and superior protection. Our premium packaging features precise device fitments, high-end matte laminations, and luxury foil finishes that instantly elevate brand perception.
+                                Custom vape pen boxes with matte finish options.
                             </p>
                             <div className="pt-2">
                                 <Button

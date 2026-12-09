@@ -93,7 +93,7 @@ const CorrugatedBoxesWithLids = () => {
                                 <span className="text-primary">Corrugated</span> Boxes With Lids
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Wholesale custom corrugated boxes with lids engineered for incredible durability, shipping safety, and premium brand impact built to scale with your business.
+                                Corrugated boxes with lids. Choose a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

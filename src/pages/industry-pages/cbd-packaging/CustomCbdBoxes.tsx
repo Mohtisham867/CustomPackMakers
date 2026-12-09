@@ -86,7 +86,7 @@ const CustomCbdBoxes = () => {
                                 Bespoke <span className="text-primary">Custom CBD</span> Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Launch your wellness brand with our bespoke custom CBD boxes, featuring versatile structural designs, premium eco-friendly materials, and sophisticated custom printing that ensures your entire cannabinoid product line arrives safe, secure, and spectacularly professional.
+                                Bespoke custom CBD boxes with printed artwork.
                             </p>
                             <div className="pt-2">
                                 <Button

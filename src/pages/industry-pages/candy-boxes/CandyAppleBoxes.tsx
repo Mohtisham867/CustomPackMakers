@@ -100,7 +100,7 @@ const CandyAppleBoxes = () => {
                                 <span className="text-primary">Custom</span> Candy Apple Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Elevate your brand with our wholesale custom candy apple boxes, specifically engineered with structural stability and crystal-clear windows to ensure your caramel treats remain pristine and breathtakingly visible for all customers today.
+                                Custom candy apple boxes with die-cut windows and clear display options.
                             </p>
                             <div className="pt-2">
                                 <Button

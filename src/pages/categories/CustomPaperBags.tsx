@@ -98,8 +98,8 @@ const CustomPaperBags = () => {
                                 <h1 className="text-4xl md:text-5xl font-bold text-foreground">
                                     Custom Paper Bags
                                 </h1>
-                                <p className="text-[16px] text-muted-foreground leading-relaxed line-clamp-4">
-                                    Premium quality custom paper bags available in various sizes, styles, and finishes. Perfect for retail, food service, events, and gift packaging. Eco-friendly and fully customizable to showcase your brand.
+                                <p className="text-[16px] text-muted-foreground leading-relaxed">
+                                    Custom printed paper bags for retail, food, and gifts. Choose your size and handle style.
                                 </p>
                             </div>
                             <div className="pt-4 lg:pt-0">

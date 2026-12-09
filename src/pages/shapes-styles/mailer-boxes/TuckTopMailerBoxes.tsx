@@ -79,7 +79,7 @@ const TuckTopMailerBoxes = () => {
                                 <span className="text-primary">Tuck Top</span> Mailer Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Streamline your e-commerce operations with unparalleled efficiency. Custom tuck top mailer boxes integrate a straightforward front-tuck closure mechanism with immense structural corrugated integrity.
+                                Tuck top mailer boxes with reinforced structure.
                             </p>
                             <div className="pt-2">
                                 <Button

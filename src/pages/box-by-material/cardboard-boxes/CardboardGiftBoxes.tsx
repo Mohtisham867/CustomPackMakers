@@ -95,7 +95,7 @@ const CardboardGiftBoxes = () => {
                                 <span className="text-primary">Cardboard</span> Gift Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Wholesale custom luxury cardboard gift packaging engineered for unforgettable unboxing experiences and premium brand presentation.
+                                Cardboard gift boxes with your preferred size and print.
                             </p>
                             <div className="pt-2">
                                 <Button

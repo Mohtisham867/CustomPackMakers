@@ -104,7 +104,7 @@ const MailingEnvelopes = () => {
                                 <span className="text-primary">Custom</span> Mailing Envelopes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Ensure secure and professional correspondence with our durable custom mailing envelopes. Designed for optimal protection, these high-quality envelopes feature reliable peel-and-seal closures, tear-resistant materials, and vibrant custom printing that elevates your brand.
+                                Custom mailing envelopes with printed artwork and closure options.
                             </p>
                             <div className="pt-2">
                                 <Button

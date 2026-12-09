@@ -71,7 +71,7 @@ const CustomRollLabels = () => {
                 <span className="text-primary">Custom</span> Custom Roll Labels
               </h1>
               <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                Efficient custom roll labels for high-volume production lines featuring automatic application compatibility, consistent print quality, and durable adhesive for labeling machines and dispensers.
+                Custom custom roll labels with your preferred size and print.
               </p>
               <Button 
                 size="lg" 

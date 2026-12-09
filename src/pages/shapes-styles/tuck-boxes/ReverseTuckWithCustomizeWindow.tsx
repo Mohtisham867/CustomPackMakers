@@ -83,7 +83,7 @@ const ReverseTuckWithCustomizeWindow = () => {
                                 <span className="text-primary">Reverse Tuck</span> Window Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                High-visibility retail packaging featuring a custom die-cut window and traditional reverse tuck closures for a perfect blend of transparency and efficiency.
+                                Reverse tuck window boxes with closure options.
                             </p>
                             <div className="pt-2">
                                 <Button

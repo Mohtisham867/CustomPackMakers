@@ -90,7 +90,7 @@ const KraftPaperBoxesWithWindow = () => {
                                 <span className="text-primary">Kraft Paper Boxes</span> With Window
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Eco-conscious aesthetics paired brilliantly with crystal-clear product display. Leverage rustic brown charm to promote your organic goods and sustainable ventures truthfully.
+                                Eco-conscious aesthetics paired brilliantly with crystal-clear product display.
                             </p>
                             <div className="pt-2">
                                 <Button

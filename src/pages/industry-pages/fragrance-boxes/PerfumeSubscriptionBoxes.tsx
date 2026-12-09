@@ -106,7 +106,7 @@ const PerfumeSubscriptionBoxes = () => {
                                 Perfume <span className="text-primary">Subscription Boxes</span>
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Launch your monthly scent curations in protective, fully customized perfume subscription mailers carefully designed to surprise subscribers and withstand challenging postal networks while preserving exquisite luxury presentation.
+                                Perfume subscription boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

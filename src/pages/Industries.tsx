@@ -98,7 +98,7 @@ const Industries = () => {
         <div className="absolute inset-0 bg-gradient-to-r from-black/70 to-black/50" />
         <div className="relative z-10 text-center text-white px-4">
           <h1 className="text-5xl md:text-6xl font-bold mb-4">All Industries</h1>
-          <p className="text-xl md:text-2xl text-white/90">Exceptional Product Packaging To Set You Apart</p>
+          <p className="text-xl md:text-2xl text-white/90">Browse custom packaging for retail, food, apparel, cosmetics, and more.</p>
         </div>
       </section>
 

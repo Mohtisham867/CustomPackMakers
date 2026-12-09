@@ -93,7 +93,7 @@ const MascaraBoxes = () => {
                                 <span className="text-primary">Custom</span> Mascara Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Protect your professional eye-defining formulations with sleek custom mascara boxes engineered to provide a secure fit for delicate wands while delivering a high-impact retail presence that reflects your brand's commitment to quality.
+                                Custom mascara boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

@@ -71,7 +71,7 @@ const Decals = () => {
                 <span className="text-primary">Custom</span> Decals
               </h1>
               <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                High-quality custom decals with precision die-cutting, durable outdoor-grade vinyl, and vibrant printing for vehicle graphics, window displays, equipment branding, and promotional applications.
+                Custom decals with die-cut windows and printed artwork.
               </p>
               <Button 
                 size="lg" 

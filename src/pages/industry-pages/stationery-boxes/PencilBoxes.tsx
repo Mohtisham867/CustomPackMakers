@@ -104,7 +104,7 @@ const PencilBoxes = () => {
                                 <span className="text-primary">Custom</span> Pencil Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Elevate your premium writing instruments using our beautifully crafted custom pencil boxes. Deliberately designed with exceptionally durable paperboard and stunning branded printing, these exquisite retail packaging solutions capture essential consumer attention effortlessly.
+                                Custom pencil boxes with printed artwork and folding paperboard.
                             </p>
                             <div className="pt-2">
                                 <Button

@@ -93,7 +93,7 @@ const BlueGableBoxes = () => {
                                 <span className="text-primary">Blue</span> Gable Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Make a splash with high-impact blue gable packaging. Engineered with rich color pigments and integrated handles for a professional unboxing experience.
+                                Make a splash with high-impact blue gable packaging.
                             </p>
                             <div className="pt-2">
                                 <Button

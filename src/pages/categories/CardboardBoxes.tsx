@@ -111,8 +111,7 @@ const CardboardBoxes = () => {
                                 Cardboard Boxes
                             </h1>
                             <p className="text-muted-foreground leading-relaxed text-[16px] px-4 lg:px-0">
-                                Discover highly customizable and economical cardboard packaging solutions made from durable paperboard.
-                                Suitable for almost any product, our cardboard boxes offer exceptional versatility in size, shape, and printing options.
+                                Printed cardboard boxes for retail, gifts, and shipping in the sizes your products need.
                             </p>
                             <div className="flex justify-center lg:justify-start">
                                 <div className="w-full max-w-[480px] h-[300px] bg-gray-200 rounded-lg shadow-lg flex items-center justify-center overflow-hidden">

@@ -91,7 +91,7 @@ const CircleLabels = () => {
                                 <span className="text-primary">Custom</span> Circle Labels
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Wholesale custom branded circle labels engineered for perfect symmetry, vibrant color reproduction, and seamless application on any packaging surface.
+                                Custom circle labels with your preferred size and print.
                             </p>
                             <div className="pt-2">
                                 <Button

@@ -104,7 +104,7 @@ export default function FlipTopBoxes() {
                                 <span className="text-primary">Premium</span> Flip Top Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Wholesale custom branded flip top packaging engineered for luxury presentation, brand impact, and a sophisticated unboxing experience built to scale with your business.
+                                Premium flip top boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

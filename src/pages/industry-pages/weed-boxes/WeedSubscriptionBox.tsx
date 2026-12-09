@@ -98,7 +98,7 @@ const WeedSubscriptionBox = () => {
                                 Custom <span className="text-primary">Weed Subscription</span> Box
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Command the monthly cannabis market with premium weed subscription boxes engineered for peak product freshness. Our custom packaging delivers secure child-resistant features, advanced moisture control, and luxury branding that keeps enthusiasts consistently excited.
+                                Custom weed subscription box with child-resistant closure options and printed artwork.
                             </p>
                             <div className="pt-2">
                                 <Button

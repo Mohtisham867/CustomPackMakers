@@ -93,7 +93,7 @@ const KraftPieBoxes = () => {
                                 <span className="text-primary">Artisan</span> Pie Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Give your baked goods the presentation they deserve. Our custom kraft pie boxes offer a rustic, home-style look with the structural strength essential for delicate crusts.
+                                Artisan pie boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

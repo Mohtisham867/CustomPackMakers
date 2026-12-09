@@ -100,7 +100,7 @@ const PhoneBoxes = () => {
                                 <span className="text-primary">Phone</span> Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Deliver a memorable premium unboxing experience with our luxurious custom printed phone boxes. We meticulously engineer high-end rigid packaging perfectly designed to incredibly showcase flagship smartphones while thoroughly ensuring maximum structural transportation protection.
+                                Phone boxes with printed artwork.
                             </p>
                             <div className="pt-2">
                                 <Button

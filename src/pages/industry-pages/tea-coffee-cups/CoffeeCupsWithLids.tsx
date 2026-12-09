@@ -152,7 +152,7 @@ const CoffeeCupsWithLids = () => {
                                 <span className="text-primary">Coffee Cups</span> With Lids
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Provide flawless service with our premium coffee cups with lids. Designed to securely snap tight, retain optimal heat, and boldly exhibit your vibrant brand colors for unmatched consumer confidence on the go.
+                                Coffee cups with lids. Choose a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

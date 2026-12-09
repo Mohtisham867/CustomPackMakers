@@ -133,8 +133,8 @@ const MoisturizerJar = () => {
                             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground">
                                 Moisturizer Jar
                             </h1>
-                            <p className="text-[16px] text-muted-foreground leading-relaxed line-clamp-4 px-4 lg:px-0">
-                                Stylish moisturizer jars for creams and lotions featuring thick-walled designs and a premium cosmetic appearance. Deliver your skincare formulations in packaging that exudes luxury and preserves efficacy.
+                            <p className="text-[16px] text-muted-foreground leading-relaxed px-4 lg:px-0">
+                                Moisturizer jar with a choice of closures.
                             </p>
                             <div className="pt-4 flex justify-center lg:justify-start">
                                 <div className="relative w-full max-w-[480px] h-[300px] overflow-hidden rounded-lg shadow-lg bg-muted flex items-center justify-center">

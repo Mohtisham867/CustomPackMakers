@@ -93,7 +93,7 @@ const CustomPieBoxes = () => {
                                 <span className="text-primary">Custom</span> Pie Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Wholesale custom pie boxes engineered for product protection, brand impact, and stunning presentation built to scale with your bakery business.
+                                Custom pie boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

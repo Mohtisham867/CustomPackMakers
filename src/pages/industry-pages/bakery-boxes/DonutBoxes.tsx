@@ -77,7 +77,7 @@ const DonutBoxes = () => {
                                 <span className="text-primary">Custom</span> Donut Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Grease-proof, FDA-approved donut packaging built for high-volume bakeries. Window displays, integrated handles, and custom printing keep glazed creations fresh and your brand front and center.
+                                Custom donut boxes with die-cut windows and built-in handles.
                             </p>
                             <div className="pt-2">
                                 <Button size="lg" className="rounded-full bg-primary hover:bg-primary/90 text-primary-foreground px-8 py-6 text-lg font-medium shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300" onClick={() => document.getElementById('quote-form')?.scrollIntoView({ behavior: 'smooth' })}>

@@ -146,8 +146,7 @@ const PackagingHub = () => {
                         Packaging <span className="text-primary font-semibold">Hub</span>
                     </h1>
                     <p className="text-lg md:text-xl text-slate-300 max-w-2xl mx-auto font-light leading-relaxed tracking-wide">
-                        The ultimate resource for custom packaging knowledge. <br className="hidden md:block" />
-                        Explore materials, printing technologies, and sustainable solutions.
+                        Learn how to size a box, choose a material, and compare custom print finishes.
                     </p>
                     <div className="mt-12 flex flex-col sm:flex-row gap-6 justify-center items-center">
                         <Button

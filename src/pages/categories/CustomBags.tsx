@@ -172,8 +172,8 @@ const CustomBags = () => {
                             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground">
                                 Custom Bags
                             </h1>
-                            <p className="text-[16px] text-muted-foreground leading-relaxed line-clamp-4 px-4 lg:px-0">
-                                Elevate your brand with our wide selection of custom bags. From secure mylar pouches to eco-friendly paper options, we provide durable and customizable packaging solutions tailored to your specific product needs.
+                            <p className="text-[16px] text-muted-foreground leading-relaxed px-4 lg:px-0">
+                                Paper, kraft, and mylar bags with different handles, closures, and finishes.
                             </p>
                             <div className="pt-4 flex justify-center lg:justify-start">
                                 <div className="relative w-full max-w-[480px] h-[300px] overflow-hidden rounded-lg shadow-lg">

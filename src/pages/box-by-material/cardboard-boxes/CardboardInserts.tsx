@@ -95,7 +95,7 @@ const CardboardInserts = () => {
                                 <span className="text-primary">Cardboard</span> Inserts
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Wholesale custom cardboard packaging inserts precision-engineered for maximum product immobilization, impact protection, and sustainable presentation.
+                                Cardboard inserts with your preferred size and print.
                             </p>
                             <div className="pt-2">
                                 <Button

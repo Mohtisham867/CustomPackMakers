@@ -91,7 +91,7 @@ const DieCutStickers = () => {
                                 <span className="text-primary">Custom</span> Die Cut Stickers
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Wholesale custom die-cut stickers engineered to perfectly outline your unique artwork, featuring marine-grade vinyl and UV-resistant laminates for ultimate outdoor durability.
+                                Custom die cut stickers with your preferred size and print.
                             </p>
                             <div className="pt-2">
                                 <Button

@@ -95,7 +95,7 @@ const CardboardBoxWithHandle = () => {
                                 <span className="text-primary">Cardboard Box</span> With Handle
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Wholesale custom cardboard handle boxes engineered for effortless portability, structural integrity, and maximum brand visibility built to scale with your retail needs.
+                                Cardboard box with handle. Choose your preferred size and print.
                             </p>
                             <div className="pt-2">
                                 <Button

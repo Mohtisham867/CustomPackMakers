@@ -95,7 +95,7 @@ const ToolKitBoxes = () => {
                                 <span className="text-primary">Custom</span> Tool Kit Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Rugged organization for professional tools. Our custom boxes feature fitted inserts and durable construction to keep every wrench, socket, and screwdriver in its place.
+                                Custom tool kit boxes with fitted inserts.
                             </p>
                             <div className="pt-2">
                                 <Button

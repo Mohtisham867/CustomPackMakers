@@ -86,7 +86,7 @@ const CbdPreRollBoxes = () => {
                                 Custom <span className="text-primary">Pre-Roll</span> Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Elevate your artisanal infusions with our custom CBD pre-roll boxes, featuring precision structural integrity, moisture-barrier protection, and high-impact custom printing that ensures your singles and multi-packs remain fresh, intact, and extraordinarily desirable.
+                                Custom pre-roll boxes with printed artwork.
                             </p>
                             <div className="pt-2">
                                 <Button

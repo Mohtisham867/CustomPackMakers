@@ -93,7 +93,7 @@ const RedGableBoxes = () => {
                                 <span className="text-primary">Red</span> Gable Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Command attention with bold, festive red gable packaging. Engineered with rich color pigments and integrated handles for a professional unboxing experience.
+                                Command attention with bold, festive red gable packaging.
                             </p>
                             <div className="pt-2">
                                 <Button

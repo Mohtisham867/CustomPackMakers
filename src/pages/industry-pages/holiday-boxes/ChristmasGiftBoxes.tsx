@@ -101,7 +101,7 @@ const ChristmasGiftBoxes = () => {
                             </h1>
                             {/* STRICTLY 30-35 WORDS */}
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Elevate your seasonal gifting with premium custom Christmas gift boxes. We meticulously craft vibrantly printed, structurally durable holiday packaging guaranteeing your festive products shine beautifully under every tree. Request competitive wholesale quotes today.
+                                Elevate your seasonal gifting with premium custom Christmas gift boxes.
                             </p>
                             <div className="pt-2">
                                 <Button

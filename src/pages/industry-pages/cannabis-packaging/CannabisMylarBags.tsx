@@ -100,7 +100,7 @@ const CannabisMylarBags = () => {
                                 <span className="text-primary">Custom</span> Cannabis Mylar Bags
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                The industry standard for cannabis flower and extract packaging—high-barrier mylar bags with certified smell-proof performance, CR zippers, and full-surface brand printing.
+                                Custom cannabis mylar bags with printed artwork.
                             </p>
                             <div className="pt-2">
                                 <Button size="lg" className="rounded-full bg-primary hover:bg-primary/90 text-primary-foreground px-8 py-6 text-lg font-medium shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300" onClick={() => document.getElementById('quote-form')?.scrollIntoView({ behavior: 'smooth' })}>Get a Quote</Button>

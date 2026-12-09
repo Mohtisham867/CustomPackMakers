@@ -93,7 +93,7 @@ const HairSprayBoxes = () => {
                                 <span className="text-primary">Custom</span> Hair Spray Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Protect your professional styling formulations with durable custom hair spray boxes engineered to provide a secure fit for pressurized containers while delivering a high-impact retail presence that perfectly captures your brand's energy.
+                                Custom hair spray boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

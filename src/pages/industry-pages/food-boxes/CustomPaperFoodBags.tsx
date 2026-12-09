@@ -90,7 +90,7 @@ const CustomPaperFoodBags = () => {
                             </h1>
                             {/* STRICTLY 30-35 WORDS */}
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Package your delicious takeaway meals beautifully with custom printed paper food bags. We rapidly manufacture extremely sturdy, reliable paper containers ensuring your hot savory orders always arrive perfectly intact. Order wholesale bags today easily.
+                                Custom paper food bags with printed artwork.
                             </p>
                             <div className="pt-2">
                                 <Button

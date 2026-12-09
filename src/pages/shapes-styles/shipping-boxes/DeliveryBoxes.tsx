@@ -94,7 +94,7 @@ const DeliveryBoxes = () => {
                                 <span className="text-primary">Delivery</span> Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Wholesale custom delivery boxes engineered specifically for extreme durability, guaranteed safe transit, and flawless unboxing presentation utilizing thick, heavy-duty corrugated board.
+                                Delivery boxes with corrugated board and reinforced structure.
                             </p>
                             <div className="pt-2">
                                 <Button

@@ -73,7 +73,7 @@ const CoffeeSleeves = () => {
                                 <span className="text-primary">Coffee</span> Sleeves
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Elevate your brand with premium Coffee Sleeves. Engineered for maximum protection and stunning visual appeal, our custom packaging solutions provide wholesale excellence. Get perfectly crafted, branded boxes that impress customers instantly.
+                                Coffee sleeves with sizes tailored to your product.
                             </p>
                             <div className="pt-2">
                                 <Button

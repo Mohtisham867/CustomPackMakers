@@ -111,7 +111,7 @@ const CustomShoeBoxes = () => {
                                 <span className="text-primary">Custom</span> Shoe Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Wholesale custom branded footwear packaging engineered for durability, brand impact, and premium unboxing built to scale with your business.
+                                Custom shoe boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

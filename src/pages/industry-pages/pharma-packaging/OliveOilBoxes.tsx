@@ -103,7 +103,7 @@ const OliveOilBoxes = () => {
                                 <span className="text-primary">Custom</span> Olive Oil Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Premium custom olive oil boxes engineered for therapeutic and culinary protection. Our highly durable packaging solutions feature advanced light-blocking materials and protective inserts, ensuring your glass bottles remain perfectly intact.
+                                Custom olive oil boxes with fitted inserts.
                             </p>
                             <div className="pt-2">
                                 <Button

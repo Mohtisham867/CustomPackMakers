@@ -98,7 +98,7 @@ const CustomVapeCartridgeBoxes = () => {
                                 Custom <span className="text-primary">Vape Cartridge</span> Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Protect delicate glass with custom vape cartridge boxes engineered for maximum security and visual impact. Our packaging features dedicated child-resistant locks, protective foam fitments, and luxury print finishes that capture attention instantly.
+                                Custom vape cartridge boxes with child-resistant closure options.
                             </p>
                             <div className="pt-2">
                                 <Button

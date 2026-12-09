@@ -133,8 +133,8 @@ const PaperTubes = () => {
                             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground">
                                 Paper Tubes
                             </h1>
-                            <p className="text-[16px] text-muted-foreground leading-relaxed line-clamp-4 px-4 lg:px-0">
-                                Eco-friendly paper tubes for sustainable packaging solutions featuring organic aesthetics and impressive structural durability. Perfect for cosmetics, dry goods, and retail products that demand a premium, environmentally conscious presentation.
+                            <p className="text-[16px] text-muted-foreground leading-relaxed px-4 lg:px-0">
+                                Paper tubes with a choice of closures.
                             </p>
                             <div className="pt-4 flex justify-center lg:justify-start">
                                 <div className="relative w-full max-w-[480px] h-[300px] overflow-hidden rounded-lg shadow-lg bg-muted flex items-center justify-center">

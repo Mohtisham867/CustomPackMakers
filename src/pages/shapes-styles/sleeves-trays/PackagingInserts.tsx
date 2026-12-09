@@ -73,7 +73,7 @@ const PackagingInserts = () => {
                                 <span className="text-primary">Packaging</span> Inserts
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Elevate your brand with premium Packaging Inserts. Engineered for maximum protection and stunning visual appeal, our custom packaging solutions provide wholesale excellence. Get perfectly crafted, branded boxes that impress customers instantly.
+                                Packaging inserts with sizes tailored to your product.
                             </p>
                             <div className="pt-2">
                                 <Button

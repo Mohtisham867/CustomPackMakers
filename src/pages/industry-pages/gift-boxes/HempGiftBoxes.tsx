@@ -101,7 +101,7 @@ const HempGiftBoxes = () => {
                             </h1>
                             {/* STRICTLY 30-35 WORDS */}
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Celebrate sustainability with premium custom hemp gift boxes. We craft eco-friendly, highly durable packaging solutions perfectly designed to beautifully showcase your valuable products while proudly promoting an organic brand identity and environmental responsibility.
+                                Celebrate sustainability with premium custom hemp gift boxes.
                             </p>
                             <div className="pt-2">
                                 <Button

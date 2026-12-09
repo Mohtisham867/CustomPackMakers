@@ -102,7 +102,7 @@ const ExoticWeedBag = () => {
                                 Custom <span className="text-primary">Exotic Weed Bags</span>
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Showcase your top-shelf strains with stunning custom printed exotic weed bags. Premium barrier protection meets jaw-dropping visual appeal to dominate dispensary shelves.
+                                Showcase your top-shelf strains with stunning custom printed exotic weed bags.
                             </p>
                             <div className="pt-2">
                                 <Button

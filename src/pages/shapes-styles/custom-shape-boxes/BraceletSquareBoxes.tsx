@@ -93,7 +93,7 @@ const BraceletSquareBoxes = () => {
                                 <span className="text-primary">Bracelet</span> Square Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Wholesale bracelet square boxes engineered for ultimate protection, luxury impact, and premium unboxing built to scale with your jewelry business.
+                                Bracelet square boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

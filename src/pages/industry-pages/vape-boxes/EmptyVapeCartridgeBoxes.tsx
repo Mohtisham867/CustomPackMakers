@@ -98,7 +98,7 @@ const EmptyVapeCartridgeBoxes = () => {
                                 Custom <span className="text-primary">Empty Cartridge</span> Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Safely transport your unfilled hardware with custom empty vape cartridge boxes designed specifically for bulk protection. Our rugged packaging features precision-cut inserts, shock-absorbing materials, and clean professional branding for B2B supply chains.
+                                Custom empty cartridge boxes with printed artwork.
                             </p>
                             <div className="pt-2">
                                 <Button

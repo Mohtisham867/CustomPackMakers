@@ -93,7 +93,7 @@ const CustomHandleBoxes = () => {
                                 <span className="text-primary">Custom</span> Handle Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Wholesale custom handle boxes engineered for carrying convenience, brand impact, and premium presentation built to scale with your retail business.
+                                Custom handle boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

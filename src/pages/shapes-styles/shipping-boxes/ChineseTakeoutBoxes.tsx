@@ -95,7 +95,7 @@ const ChineseTakeoutBoxes = () => {
                                 <span className="text-primary">Chinese Takeout</span> Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Wholesale custom shipping boxes engineered for maximum durability, safe product transit, and premium unboxing experiences constructed completely from heavy-duty corrugated material.
+                                Chinese takeout boxes with corrugated board.
                             </p>
                             <div className="pt-2">
                                 <Button

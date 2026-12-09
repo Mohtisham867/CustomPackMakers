@@ -91,7 +91,7 @@ const SoapBarLabels = () => {
                                 <span className="text-primary">Custom</span> Soap Bar Labels
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Wholesale custom branded soap bar wraps and cigar band labels engineered for moisture resistance, artisan elegance, and seamless wrapping around handmade bars.
+                                Custom soap bar labels with your preferred size and print.
                             </p>
                             <div className="pt-2">
                                 <Button

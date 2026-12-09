@@ -88,10 +88,8 @@ const HolidayBoxes = () => {
                             <h1 className="text-4xl md:text-5xl font-bold text-foreground">
                                 Holiday Boxes
                             </h1>
-                            <p className="text-[16px] text-muted-foreground leading-relaxed line-clamp-4">
-                                Festive, custom-designed packaging for seasonal gifts and celebrations.
-                                Make every holiday special with our range of themed boxes that add joy and excitement
-                                to your products, ensuring they stand out during the festive season.
+                            <p className="text-[16px] text-muted-foreground leading-relaxed">
+                                Printed holiday packaging for seasonal gifts, treats, and retail collections.
                             </p>
                             <div className="pt-4 lg:pt-0">
                                 <div className="relative w-full max-w-[480px] h-[300px] overflow-hidden rounded-lg shadow-lg bg-muted mx-auto lg:mx-0">

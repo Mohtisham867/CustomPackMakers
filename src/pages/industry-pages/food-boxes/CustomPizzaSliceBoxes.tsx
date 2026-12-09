@@ -101,7 +101,7 @@ const CustomPizzaSliceBoxes = () => {
                             </h1>
                             {/* STRICTLY 30-35 WORDS */}
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Package your delicious pizza slices perfectly with custom printed pizza slice boxes. We rapidly manufacture extremely sturdy, incredibly grease-resistant paper containers ensuring your hot savory slices always arrive perfectly intact. Order wholesale today easily.
+                                Custom pizza slice boxes with printed artwork and grease-resistant options.
                             </p>
                             <div className="pt-2">
                                 <Button

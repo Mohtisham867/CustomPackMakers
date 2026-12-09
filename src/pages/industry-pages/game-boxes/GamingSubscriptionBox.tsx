@@ -106,7 +106,7 @@ const GamingSubscriptionBox = () => {
                                 Gaming <span className="text-primary">Subscription Box</span>
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Level up your monthly drops with rugged, custom gaming subscription boxes built for the ultimate unboxing experience. Our durable mailers protect your loot while delivering epic brand storytelling right to every subscriber's door.
+                                Our durable mailers protect your loot.
                             </p>
                             <div className="pt-2">
                                 <Button

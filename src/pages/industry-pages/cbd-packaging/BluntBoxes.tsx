@@ -86,7 +86,7 @@ const BluntBoxes = () => {
                                 Custom <span className="text-primary">Blunt</span> Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Safeguard your artisan hemp wraps with our bespoke blunt boxes, featuring terpene-preserving barrier linings, child-resistant structural locks, and luxury custom printing that transforms your pre-rolls into a premium, gift-ready retail masterpiece.
+                                Custom blunt boxes with child-resistant closure options and printed artwork.
                             </p>
                             <div className="pt-2">
                                 <Button

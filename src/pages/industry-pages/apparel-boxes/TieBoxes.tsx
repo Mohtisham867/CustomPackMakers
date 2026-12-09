@@ -106,7 +106,7 @@ const TieBoxes = () => {
                                 <span className="text-primary">Custom</span> Tie Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Wholesale custom branded tie packaging engineered for professional presentation, brand impact, and retail display built to impress your customers.
+                                Custom tie boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

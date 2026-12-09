@@ -73,7 +73,7 @@ const CustomBowlSleeves = () => {
                                 <span className="text-primary">Custom</span> Bowl Sleeves
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Elevate your brand with premium Custom Bowl Sleeves. Engineered for maximum protection and stunning visual appeal, our custom packaging solutions provide wholesale excellence. Get perfectly crafted, branded boxes that impress customers instantly.
+                                Custom bowl sleeves with sizes tailored to your product.
                             </p>
                             <div className="pt-2">
                                 <Button

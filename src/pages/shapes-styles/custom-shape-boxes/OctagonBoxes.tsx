@@ -95,7 +95,7 @@ const OctagonBoxes = () => {
                                 <span className="text-primary">Octagon</span> Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Elevate your brand with the harmonious symmetry of octagon boxes, providing a unique eight-sided canvas that signifies luxury and structural excellence.
+                                Octagon boxes with your preferred size and print.
                             </p>
                             <div className="pt-2">
                                 <Button

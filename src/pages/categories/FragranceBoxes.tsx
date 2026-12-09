@@ -76,10 +76,8 @@ const FragranceBoxes = () => {
                             <h1 className="text-4xl md:text-5xl font-bold text-foreground">
                                 Fragrance Boxes
                             </h1>
-                            <p className="text-[16px] text-muted-foreground leading-relaxed line-clamp-4">
-                                Discover our collection of elegant, protective, and branded packaging solutions for luxury scents.
-                                Our custom fragrance boxes are designed to enhance the appeal of your perfumes while providing
-                                secure storage and a premium unboxing experience.
+                            <p className="text-[16px] text-muted-foreground leading-relaxed">
+                                Custom fragrance cartons for bottles and gift sets, with inserts sized to each bottle.
                             </p>
                             <div className="pt-4 lg:pt-0">
                                 <div className="relative w-full max-w-[480px] h-[300px] overflow-hidden rounded-lg shadow-lg bg-muted mx-auto lg:mx-0">

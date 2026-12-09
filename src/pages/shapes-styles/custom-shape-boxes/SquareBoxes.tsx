@@ -93,7 +93,7 @@ const SquareBoxes = () => {
                                 <span className="text-primary">Square</span> Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Achieve perfect balance and maximum efficiency with our custom square boxes, designed to provide a clean, modern silhouette for your diverse product lines.
+                                Square boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

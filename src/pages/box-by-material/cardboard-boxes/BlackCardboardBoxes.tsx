@@ -95,7 +95,7 @@ const BlackCardboardBoxes = () => {
                                 <span className="text-primary">Black</span> Cardboard Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Wholesale custom black cardboard packaging engineered for striking elegance, sophisticated brand presentation, and premium product protection.
+                                Black cardboard boxes with your preferred size and print.
                             </p>
                             <div className="pt-2">
                                 <Button

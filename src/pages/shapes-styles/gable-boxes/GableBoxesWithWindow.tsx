@@ -93,7 +93,7 @@ const GableBoxesWithWindow = () => {
                                 <span className="text-primary">Window</span> Gable Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Combine the convenience of handle packaging with maximum product visibility. Featuring precision die-cut windows and high-clarity PET/PVC inserts.
+                                Combine the convenience of handle packaging with maximum product visibility.
                             </p>
                             <div className="pt-2">
                                 <Button

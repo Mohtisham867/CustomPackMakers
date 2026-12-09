@@ -100,7 +100,7 @@ const LuxuryPreRollPackaging = () => {
                             </h1>
                             {/* STRICTLY 30-35 WORDS */}
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Premium rigid boxes for a high-end experience featuring magnetic closures and custom-fitted foam inserts elegantly beautifully. We meticulously craft exceptional tactile packaging solutions flawlessly elevating your exclusive pre-roll brand instantly perfectly.
+                                Luxury pre roll packaging with magnetic lids and fitted inserts.
                             </p>
                             <div className="pt-2">
                                 <Button

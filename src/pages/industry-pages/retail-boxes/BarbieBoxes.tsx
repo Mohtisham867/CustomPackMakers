@@ -101,7 +101,7 @@ const BarbieBoxes = () => {
                                 <span className="text-primary">Custom</span> Barbie Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Elevate your product presentation with iconic custom Barbie boxes. Featuring a vibrant pink aesthetic and a large display window, these dynamic packaging solutions create a truly memorable retail or grand event experience instantly.
+                                Elevate your product presentation with iconic custom Barbie boxes.
                             </p>
                             <div className="pt-2">
                                 <Button

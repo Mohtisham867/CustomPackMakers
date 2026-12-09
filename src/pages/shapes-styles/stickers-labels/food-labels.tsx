@@ -91,7 +91,7 @@ const FoodLabels = () => {
                                 <span className="text-primary">Custom</span> Food Labels
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Wholesale custom branded food labels engineered for moisture resistance, FDA compliance, and mouth-watering retail display built to scale with your culinary business.
+                                Custom food labels with your preferred size and print.
                             </p>
                             <div className="pt-2">
                                 <Button

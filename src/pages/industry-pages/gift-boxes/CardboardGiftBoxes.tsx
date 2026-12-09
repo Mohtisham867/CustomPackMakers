@@ -101,7 +101,7 @@ const CardboardGiftBoxes = () => {
                             </h1>
                             {/* STRICTLY 30-35 WORDS */}
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Elevate your brand with premium custom cardboard gift boxes. Designed for affordable elegance, our fully customizable packaging solutions provide a stunning presentation and reliable protection, ensuring your gifts leave a lasting, professional impression.
+                                Custom cardboard gift boxes with your preferred size and print.
                             </p>
                             <div className="pt-2">
                                 <Button

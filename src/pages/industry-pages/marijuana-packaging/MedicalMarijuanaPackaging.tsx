@@ -104,7 +104,7 @@ const MedicalMarijuanaPackaging = () => {
                                 Medical <span className="text-primary">Marijuana</span> Packaging
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Provide exceptional clinical-grade protection utilizing specialized medical marijuana packaging. Delivering rigorous tamper-evident seals beautifully alongside rigid structural boards actively remarkably preserving highly sensitive botanical medicinal integrity completely safely consistently professionally.
+                                Medical marijuana packaging with tamper-evident options.
                             </p>
                             <div className="pt-2">
                                 <Button

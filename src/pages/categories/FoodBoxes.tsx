@@ -89,10 +89,8 @@ const FoodBoxes = () => {
                             <h1 className="text-4xl md:text-5xl font-bold text-foreground">
                                 Food Boxes
                             </h1>
-                            <p className="text-[16px] text-muted-foreground leading-relaxed line-clamp-4">
-                                Keep your culinary creations fresh and appetizing with our sanitary and temperature-retaining food packaging.
-                                Our customizable food boxes are designed for safety and convenience, offering reliable solutions
-                                for restaurants, bakeries, and takeout services.
+                            <p className="text-[16px] text-muted-foreground leading-relaxed">
+                                Takeout boxes, trays, and bags sized for your servings and packing needs.
                             </p>
                             <div className="pt-4 lg:pt-0">
                                 <div className="relative w-full max-w-[480px] h-[300px] overflow-hidden rounded-lg shadow-lg bg-muted mx-auto lg:mx-0">

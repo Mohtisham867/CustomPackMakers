@@ -86,7 +86,7 @@ const GiftBags = () => {
                                 <span className="text-primary">Custom</span> Gift Bags
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Discover premium gift bags manufactured precisely to amplify your brand presence. Outstanding durability and print finish for retail and wholesale.
+                                Custom gift bags with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

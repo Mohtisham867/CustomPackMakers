@@ -111,7 +111,7 @@ const KraftPieBoxes = () => {
                                 <span className="text-primary">Kraft</span> Pie Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Showcase your artisanal baked goods brilliantly through sturdy kraft pie boxes. Providing superior presentation within reliable biodegradable materials, these eco-conscious bakery solutions feature entirely compostable viewing windows, wonderfully eliminating unnecessary plastics while preserving crust freshness and elevating your organic brand identity instantly.
+                                Kraft pie boxes with die-cut windows.
                             </p>
                             <div className="pt-2">
                                 <Button

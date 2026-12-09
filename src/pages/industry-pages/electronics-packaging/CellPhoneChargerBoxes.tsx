@@ -100,7 +100,7 @@ const CellPhoneChargerBoxes = () => {
                                 <span className="text-primary">Cell Phone Charger</span> Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Experience the ultimate blend of style and security with our custom cell phone charger boxes. Perfectly showcase your innovative cables and adapters while ensuring robust protection during demanding transit and competitive retail environments.
+                                Cell phone charger boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

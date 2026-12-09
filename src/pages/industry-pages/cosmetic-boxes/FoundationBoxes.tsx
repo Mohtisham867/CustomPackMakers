@@ -93,7 +93,7 @@ const FoundationBoxes = () => {
                                 <span className="text-primary">Custom</span> Foundation Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Protect your professional face-defining formulations with elite custom foundation boxes featuring leak-proof internal cradles and light-blocking materials that perfectly preserve your delicate pigments while delivering a world-class unboxing experience for every customer.
+                                Custom foundation boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

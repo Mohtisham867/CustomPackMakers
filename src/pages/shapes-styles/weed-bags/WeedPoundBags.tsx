@@ -103,7 +103,7 @@ const WeedPoundBags = () => {
                                 Custom <span className="text-primary">Pound</span> Weed Bags
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Large-format, heavy-duty packaging for bulk storage and wholesale distribution. Unmatched barrier protection for your high-volume flower.
+                                Large-format, heavy-duty packaging for bulk storage and wholesale distribution.
                             </p>
                             <div className="pt-2">
                                 <Button

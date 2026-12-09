@@ -95,7 +95,7 @@ const CardboardCigarBoxes = () => {
                                 <span className="text-primary">Cardboard</span> Cigar Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Wholesale custom cardboard cigar packaging engineered for uncompromising structural integrity, moisture protection, and luxurious brand presentation.
+                                Cardboard cigar boxes with your preferred size and print.
                             </p>
                             <div className="pt-2">
                                 <Button

@@ -91,7 +91,7 @@ const HalloweenWindowBoxes = () => {
                                 <span className="text-primary">Halloween</span> Window Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Capitalize on the holiday rush with engaging thematic packaging. Show off your treats through intricately cut pumpkin, bat, and ghost-shaped clear viewing windows.
+                                Capitalize on the holiday rush with engaging thematic packaging.
                             </p>
                             <div className="pt-2">
                                 <Button

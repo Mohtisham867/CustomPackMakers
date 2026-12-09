@@ -106,7 +106,7 @@ const IncenseBoxes = () => {
                                 Custom <span className="text-primary">Incense Boxes</span>
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Showcase and protect your delicate aromatic products with custom incense packaging expertly crafted to preserve fragrance potency while providing an incredibly captivating, uniquely branded unboxing experience tailored for your wellness and spiritual lines.
+                                Custom incense boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

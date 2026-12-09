@@ -105,7 +105,7 @@ const WeddingDressBoxes = () => {
                                 <span className="text-primary">Custom</span> Wedding Dress Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Wholesale custom preservation packaging designed to protect and showcase bridal gowns. Large, acid-free, and elegant boxes built to last a lifetime.
+                                Custom wedding dress boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

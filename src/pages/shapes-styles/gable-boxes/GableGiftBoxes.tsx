@@ -93,7 +93,7 @@ const GableGiftBoxes = () => {
                                 <span className="text-primary">Gable</span> Gift Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Sophisticated gift packaging featuring the iconic peaked roof and integrated handle, designed to eliminate the need for extra wrapping while creating a premium unboxing event.
+                                Gable gift boxes with built-in handles.
                             </p>
                             <div className="pt-2">
                                 <Button

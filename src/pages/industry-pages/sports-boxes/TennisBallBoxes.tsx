@@ -103,7 +103,7 @@ const TennisBallBoxes = () => {
                                 <span className="text-primary">Custom</span> Tennis Ball Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Elevate your tennis brand with sleek, modern custom packaging. Specifically designed for multi-ball sleeves and gift sets, our solutions combine lightweight durability with high-contrast branding for the professional court.
+                                Elevate your tennis brand with sleek, modern custom packaging.
                             </p>
                             <div className="pt-2">
                                 <Button

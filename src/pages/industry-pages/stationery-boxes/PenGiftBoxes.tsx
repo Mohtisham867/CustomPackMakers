@@ -104,7 +104,7 @@ const PenGiftBoxes = () => {
                                 <span className="text-primary">Custom</span> Pen Gift Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Showcase your premium writing instruments with our exquisite custom pen gift boxes. Crafted with elegant finishes, soft protective linings, and sturdy construction, these boxes deliver a truly luxurious unboxing experience.
+                                Custom pen gift boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

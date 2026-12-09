@@ -91,7 +91,7 @@ const PreRollPackagingLabels = () => {
                                 <span className="text-primary">Custom</span> Pre Roll Packaging Labels
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Wholesale custom branded pre-roll packaging labels engineered for durability, regulatory compliance, and premium dispensary impact built to scale with your cannabis business.
+                                Custom pre roll packaging labels with your preferred size and print.
                             </p>
                             <div className="pt-2">
                                 <Button

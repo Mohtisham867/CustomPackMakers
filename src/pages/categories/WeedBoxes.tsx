@@ -74,10 +74,8 @@ const WeedBoxes = () => {
                             <h1 className="text-4xl md:text-5xl font-bold text-foreground">
                                 Weed Boxes
                             </h1>
-                            <p className="text-[16px] text-muted-foreground leading-relaxed line-clamp-4">
-                                Discover our discreet, secure, and customizable subscription and mystery packaging solutions for cannabis products.
-                                Perfect for monthly deliveries, gift boxes, and subscription services, our packaging ensures privacy and premium presentation.
-                                Designed to protect your products while maintaining a professional and appealing appearance.
+                            <p className="text-[16px] text-muted-foreground leading-relaxed">
+                                Custom outer cartons for sealed weed containers and retail product sets.
                             </p>
                             <div className="pt-4 lg:pt-0">
                                 <div className="relative w-full max-w-[480px] h-[300px] overflow-hidden rounded-lg shadow-lg bg-muted mx-auto lg:mx-0">

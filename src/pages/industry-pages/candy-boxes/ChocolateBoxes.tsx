@@ -100,7 +100,7 @@ const ChocolateBoxes = () => {
                                 Luxury <span className="text-primary">Chocolate</span> Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Transform your brand with our luxury custom chocolate boxes, specifically designed with temperature-resistant materials and opulent finishes to ensure product integrity and a premium unboxing experience for your gourmet confections today.
+                                Luxury chocolate boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

@@ -86,7 +86,7 @@ const CbdLollipopBoxes = () => {
                                 Custom <span className="text-primary">CBD Lollipop</span> Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Brighten your edible line with our custom CBD lollipop boxes, featuring food-safe barrier coatings, child-resistant structural security, and vibrant custom printing that captivates wellness consumers while ensuring your treats remain shelf-stable and perfectly fresh.
+                                Custom CBD lollipop boxes with child-resistant closure options and printed artwork.
                             </p>
                             <div className="pt-2">
                                 <Button

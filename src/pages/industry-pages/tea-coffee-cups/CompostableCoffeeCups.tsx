@@ -144,7 +144,7 @@ const CompostableCoffeeCups = () => {
                                 <span className="text-primary">Compostable</span> Coffee Cups
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Showcase powerful environmental commitment without compromising serving quality. High-performance compostable coffee cups featuring eco-friendly compostable materials natively, protective secure-fit lids seamlessly, and incredibly vibrant high-definition custom printing techniques perfectly.
+                                Compostable coffee cups with printed artwork.
                             </p>
                             <div className="pt-2">
                                 <Button

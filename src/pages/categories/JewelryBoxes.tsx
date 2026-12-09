@@ -78,7 +78,7 @@ const JewelryBoxes = () => {
                                 Custom Jewelry Boxes
                             </h1>
                             <p className="text-lg text-muted-foreground leading-relaxed">
-                                Elevate your jewelry brand with our premium custom jewelry boxes. From engagement ring boxes to luxury necklace packaging, we provide high-end solutions featuring anti-tarnish linings, velvet inserts, and sophisticated finishes that create an unforgettable unboxing experience.
+                                Custom jewelry boxes for rings, necklaces, and bracelets, with fitted inserts.
                             </p>
                             <div className="pt-4 lg:pt-0 mx-auto lg:mx-0">
                                 <div className="relative w-full max-w-[480px] h-[300px] overflow-hidden rounded-lg shadow-lg bg-muted mx-auto lg:mx-0">

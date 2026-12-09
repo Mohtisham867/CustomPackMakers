@@ -83,7 +83,7 @@ const DoubleWallTuckFront = () => {
                                 <span className="text-primary">Double Wall</span> Tuck Front
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Premium reinforced packaging combining the convenient front-tuck opening with a double-layer wall structure for maximum rigidity and product protection.
+                                Double wall tuck front with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

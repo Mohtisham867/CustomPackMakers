@@ -75,7 +75,7 @@ const CardstockBoxes = () => {
                                 Custom Cardstock Boxes
                             </h1>
                             <p className="text-muted-foreground leading-relaxed text-[16px] px-4 lg:px-0">
-                                Lightweight, versatile, and excellent for printing. Our custom cardstock boxes are the perfect choice for retail products, cosmetics, and lightweight gifts, offering a premium feel and vibrant print quality.
+                                Printed cardstock cartons for lightweight retail items. Choose a box style and finish.
                             </p>
                             <div className="flex justify-center lg:justify-start">
                                 <div className="w-full max-w-[480px] h-[300px] bg-gray-200 rounded-lg shadow-lg flex items-center justify-center overflow-hidden">

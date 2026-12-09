@@ -119,9 +119,7 @@ const LotionLabels = () => {
                 <span className="text-primary">Custom</span> Lotion Labels
               </h1>
               <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                Moisture-proof custom lotion labels with elegant cosmetic finishes, waterproof BOPP
-                stock, and premium adhesive for pump bottles, squeeze tubes, and lotion jar
-                branding.
+                Custom lotion labels with printed artwork.
               </p>
               <Button
                 size="lg"

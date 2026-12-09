@@ -111,7 +111,7 @@ const KraftTuckTopBoxes = () => {
                                 <span className="text-primary">Kraft</span> Tuck Top Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Streamline your retail presentation using versatile kraft tuck top boxes engineered specifically for maximum efficiency and robust environmental responsibility. Crafted fully from dense biodegradable materials, these classic folding cartons deliver effortless assembly processes and secure closures, providing excellent plastic-free alternatives for displaying organic cosmetics or natural supplements safely.
+                                Kraft tuck top boxes with closure options and folding formats.
                             </p>
                             <div className="pt-2">
                                 <Button

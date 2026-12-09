@@ -82,7 +82,7 @@ const CustomMailerBoxes = () => {
                                 Custom Mailer Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Elevate your unboxing experience with our premium custom mailer boxes. Designed for durability and brand consistency, they offer a perfect balance of protection and beautiful presentation for e-commerce.
+                                Elevate your unboxing experience with our premium custom mailer boxes.
                             </p>
                             <div className="pt-2">
                                 <Button

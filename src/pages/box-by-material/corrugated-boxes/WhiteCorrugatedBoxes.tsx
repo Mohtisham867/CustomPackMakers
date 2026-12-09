@@ -93,7 +93,7 @@ const WhiteCorrugatedBoxes = () => {
                                 <span className="text-primary">White</span> Corrugated Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Wholesale custom white corrugated boxes engineered for incredible durability, shipping safety, and a premium clean brand impact built to scale with your business.
+                                White corrugated boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

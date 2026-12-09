@@ -82,7 +82,7 @@ const SubscriptionBoxesEcommerce = () => {
                                 Subscription Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Curated packaging experiences built for recurring transit. Our subscription boxes are designed to deliver a premium brand unboxing moment every month, ensuring your subscribers stay excited and deeply engaged.
+                                Curated packaging experiences built for recurring transit.
                             </p>
                             <div className="pt-2">
                                 <Button

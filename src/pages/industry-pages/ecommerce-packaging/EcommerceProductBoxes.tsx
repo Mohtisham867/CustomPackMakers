@@ -82,7 +82,7 @@ const EcommerceProductBoxes = () => {
                                 E-commerce Product Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Versatile retail packaging optimized for e-commerce delivery. Featuring high-definition graphics and secure closures, these custom boxes ensure your products look stunning online and arrive safely at their destination.
+                                Versatile retail packaging optimized for e-commerce delivery.
                             </p>
                             <div className="pt-2">
                                 <Button

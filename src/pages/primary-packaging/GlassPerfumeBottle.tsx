@@ -133,8 +133,8 @@ const GlassPerfumeBottle = () => {
                             <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground">
                                 Glass Perfume Bottle
                             </h1>
-                            <p className="text-[16px] text-muted-foreground leading-relaxed line-clamp-4 px-4 lg:px-0">
-                                Elegant glass perfume bottles for fragrances featuring luxury sprayers and highly clear glass finishes. Create an unforgettable unboxing experience with packaging that reflects the quality and sophistication of your scent.
+                            <p className="text-[16px] text-muted-foreground leading-relaxed px-4 lg:px-0">
+                                Glass perfume bottles with fine-mist sprayers and a choice of caps and finishes.
                             </p>
                             <div className="pt-4 flex justify-center lg:justify-start">
                                 <div className="relative w-full max-w-[480px] h-[300px] overflow-hidden rounded-lg shadow-lg bg-muted flex items-center justify-center">

@@ -100,7 +100,7 @@ const CustomPreRollConePackaging = () => {
                             </h1>
                             {/* STRICTLY 30-35 WORDS */}
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Protective cardboard or plastic tubes for pre-roll cones featuring airtight seals and opaque brand colors completely prominently. We effectively manufacture sturdy individual cone packaging flawlessly preserving premium organic freshness consistently perfectly.
+                                Custom pre roll cone packaging with protective packing options.
                             </p>
                             <div className="pt-2">
                                 <Button

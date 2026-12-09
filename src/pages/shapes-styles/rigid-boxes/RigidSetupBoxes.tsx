@@ -104,7 +104,7 @@ export default function RigidSetupBoxes() {
                                 <span className="text-primary">Premium</span> Rigid Setup Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Wholesale custom branded rigid setup packaging engineered for luxury retail, classic unboxing moments, and uncompromising product protection built to scale.
+                                Premium rigid setup boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

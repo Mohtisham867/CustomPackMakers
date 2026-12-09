@@ -101,7 +101,7 @@ const FavorBoxes = () => {
                             </h1>
                             {/* STRICTLY 30-35 WORDS */}
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Create unforgettable moments with our beautifully crafted custom favor boxes. We design elegant, durable, and fully personalized packaging solutions perfect for weddings, parties, and corporate events, ensuring your special gifts always stand out gracefully.
+                                Custom favor boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

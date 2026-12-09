@@ -86,7 +86,7 @@ const CbdVapeBoxes = () => {
                                 Custom <span className="text-primary">CBD Vape</span> Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Protect your premium vaping hardware with our custom CBD vape boxes, featuring heavy-duty structural board, precision-cut internal stabilizers, and sophisticated custom printing that ensures your disposable pens arrive safe, secure, and spectacularly professional.
+                                Custom CBD vape boxes with printed artwork.
                             </p>
                             <div className="pt-2">
                                 <Button

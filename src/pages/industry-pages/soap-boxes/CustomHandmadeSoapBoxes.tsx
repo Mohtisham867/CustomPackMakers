@@ -96,7 +96,7 @@ const CustomHandmadeSoapBoxes = () => {
                                 Custom <span className="text-primary">Handmade Soap</span> Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Authentic artisan packaging beautifully engineered to confidently showcase handmade textures while expertly delivering necessary barrier protection required completely.
+                                Custom handmade soap boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

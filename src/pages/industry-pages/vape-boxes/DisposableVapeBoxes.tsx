@@ -98,7 +98,7 @@ const DisposableVapeBoxes = () => {
                                 Custom <span className="text-primary">Disposable Vape</span> Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Launch your disposables with custom vape boxes explicitly engineered for competitive retail environments. Our vibrant packaging features tailored structural fitments, regulatory compliance iconography, and bold high-end finishes that instantly communicate brand superiority.
+                                Custom disposable vape boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

@@ -119,8 +119,7 @@ const HoneyLabels = () => {
                 <span className="text-primary">Custom</span> Honey Labels
               </h1>
               <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                Sweet custom honey labels with golden-tone printing, moisture-proof materials, and
-                durable adhesive for jars, plastic bears, and artisan honey product branding.
+                Custom honey labels with printed artwork.
               </p>
               <Button
                 size="lg"

@@ -98,7 +98,7 @@ const CBDVapeBoxes = () => {
                                 Custom <span className="text-primary">CBD Vape</span> Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Elevate your wellness brand with custom CBD vape boxes designed for holistic appeal and strict compliance. Our premium packaging delivers incredibly clean aesthetics, structured glass protection, and transparent cannabinoid labeling that instantly builds vital consumer trust.
+                                Custom CBD vape boxes with clear display options.
                             </p>
                             <div className="pt-2">
                                 <Button

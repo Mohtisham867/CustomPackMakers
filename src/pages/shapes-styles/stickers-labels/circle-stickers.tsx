@@ -91,7 +91,7 @@ const CircleStickers = () => {
                                 <span className="text-primary">Custom</span> Circle Stickers
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Wholesale custom branded circle stickers engineered for massive promotional impact, outdoor durability, and seamless peeling ready to spread your brand everywhere.
+                                Custom circle stickers with your preferred size and print.
                             </p>
                             <div className="pt-2">
                                 <Button

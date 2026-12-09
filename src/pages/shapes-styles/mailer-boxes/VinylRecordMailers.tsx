@@ -88,7 +88,7 @@ const VinylRecordMailers = () => {
                                 <span className="text-primary">Vinyl Record</span> Mailers
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Secure, crush-resistant corrugated mailers tailored exclusively for vinyl records. Protect your 12-inch and 7-inch releases with heavy-duty construction that prevents bending during transit.
+                                Secure, crush-resistant corrugated mailers tailored exclusively for vinyl records.
                             </p>
                             <div className="pt-2">
                                 <Button

@@ -102,7 +102,7 @@ const DietarySupplementPackaging = () => {
                                 Dietary Supplement <span className="text-primary">Packaging</span>
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Compliance-focused dietary supplement packaging featuring moisture-proof seals and vibrant nutritional graphics. We engineer premium boxes protecting vitamins and nutraceuticals while maximizing shelf impact in competitive retail environments seamlessly.
+                                We engineer premium boxes protecting vitamins and nutraceuticals.
                             </p>
                             <div className="pt-2">
                                 <Button

@@ -103,7 +103,7 @@ const ZipWeedBags = () => {
                                 Custom <span className="text-primary">Zip</span> Weed Bags
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                High-performance resealable packaging engineered for ultimate freshness and durability. Superior airtight seals meet professional retail branding.
+                                Custom zip weed bags with printed artwork.
                             </p>
                             <div className="pt-2">
                                 <Button

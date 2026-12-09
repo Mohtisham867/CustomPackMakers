@@ -103,7 +103,7 @@ const CustomMatchBoxes = () => {
                                 <span className="text-primary">Custom</span> Match Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Enhance your brand visibility with functional custom match boxes featuring high-fidelity printing, durable board materials, and premium striking surfaces engineered for remarkable retail shelf appeal and massive promotional impact.
+                                Custom match boxes with printed artwork.
                             </p>
                             <div className="pt-2">
                                 <Button

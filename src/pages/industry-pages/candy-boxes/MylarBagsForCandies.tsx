@@ -100,7 +100,7 @@ const MylarBagsForCandies = () => {
                                 <span className="text-primary">Custom</span> Mylar Bags For Candies
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Preserve your sweets with our wholesale custom mylar bags for candies, specifically engineered with oxygen-barrier technology and resealable closures to ensure maximum freshness and breathtaking shelf appeal for your products today.
+                                Custom mylar bags for candies with closure options.
                             </p>
                             <div className="pt-2">
                                 <Button

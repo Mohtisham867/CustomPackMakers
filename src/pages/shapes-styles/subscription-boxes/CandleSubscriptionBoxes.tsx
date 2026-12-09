@@ -89,7 +89,7 @@ const CandleSubscriptionBoxes = () => {
                                 <span className="text-primary">Custom</span> Candle Subscription Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Wholesale custom candle subscription packaging engineered to delight subscribers every month — with premium unboxing experiences that build lasting brand loyalty.
+                                Wholesale custom candle subscription packaging.
                             </p>
                             <div className="pt-2">
                                 <Button

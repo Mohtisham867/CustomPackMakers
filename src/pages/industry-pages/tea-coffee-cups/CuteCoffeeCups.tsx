@@ -154,7 +154,7 @@ const CuteCoffeeCups = () => {
                                 <span className="text-primary">Cute</span> Coffee Cups
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Instantly captivate your customers through wonderfully charming beverage presentation. Playful, aesthetic coffee cups utilizing top-tier heat-resistant core materials, completely secure-fit lids, and vivid wrap-around high-definition customization options.
+                                Cute coffee cups with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

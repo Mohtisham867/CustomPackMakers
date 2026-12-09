@@ -95,7 +95,7 @@ const WhiteCardboardBoxes = () => {
                                 <span className="text-primary">White</span> Cardboard Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Wholesale custom white cardboard packaging engineered for crisp aesthetics, vibrant color reproduction, and clean brand presentation built to scale with your business.
+                                White cardboard boxes with your preferred size and print.
                             </p>
                             <div className="pt-2">
                                 <Button

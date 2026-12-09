@@ -83,7 +83,7 @@ const CigaretteBoxes = () => {
                 Cigarette Boxes
               </h1>
               <p className="text-[16px] text-muted-foreground mb-8 leading-relaxed max-w-2xl">
-                Elevate your tobacco brand with our premium custom cigarette boxes. Our durable packaging solutions offer exceptional protection while showcasing your brand identity with high-quality printing and finishes. From sleek flip-top designs to classic soft packs, we deliver packaging that stands out on retail shelves and reinforces brand recognition.
+                Custom cigarette packs, cartons, and counter displays sized for your retail units.
               </p>
               <div className="relative w-full max-w-[480px] h-[300px] overflow-hidden rounded-lg shadow-lg bg-muted mx-auto lg:mx-0">
                 <img

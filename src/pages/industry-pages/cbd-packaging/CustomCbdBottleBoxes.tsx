@@ -86,7 +86,7 @@ const CustomCbdBottleBoxes = () => {
                                 Custom <span className="text-primary">CBD Bottle</span> Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Elevate your supplement line with our custom CBD bottle boxes, featuring reinforced structural support for glass jars, compliant legal labeling, and high-fidelity custom printing that ensures your brand radiates professional clinical authority and retail-dominant luxury.
+                                Custom CBD bottle boxes with printed artwork.
                             </p>
                             <div className="pt-2">
                                 <Button

@@ -98,7 +98,7 @@ const MonthlyWeedBoxes = () => {
                                 Custom <span className="text-primary">Monthly Weed</span> Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Command the cannabis delivery market flawlessly with custom monthly weed boxes engineered for peak product preservation. Our premium packaging delivers secure child-resistant features, advanced moisture control, and luxury branding that keeps subscribers arriving consistently.
+                                Custom monthly weed boxes with child-resistant closure options and printed artwork.
                             </p>
                             <div className="pt-2">
                                 <Button

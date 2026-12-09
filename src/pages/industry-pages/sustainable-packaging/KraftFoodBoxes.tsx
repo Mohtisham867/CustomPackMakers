@@ -111,7 +111,7 @@ const KraftFoodBoxes = () => {
                                 <span className="text-primary">Kraft</span> Food Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Deliver culinary creations flawlessly in specialized food-safe kraft boxes designed for the eco-conscious restaurant industry. These reliable packaging solutions employ entirely biodegradable materials, ensuring robust leak resistance while proudly substituting traditional plastics with vastly superior, environmentally friendly compostable alternatives.
+                                Kraft food boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

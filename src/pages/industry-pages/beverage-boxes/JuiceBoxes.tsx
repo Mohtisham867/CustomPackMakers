@@ -110,7 +110,7 @@ const JuiceBoxes = () => {
                                 <span className="text-primary">Custom</span> Juice Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                FDA-safe juice packaging with anti-microbial barriers, oxygen-blocking EVOH layers, and vibrant full-color printing. Engineered for cold-pressed, premium, and children's juice brands across retail and DTC channels.
+                                Custom juice boxes with printed artwork.
                             </p>
                             <div className="pt-2">
                                 <Button size="lg" className="rounded-full bg-primary hover:bg-primary/90 text-primary-foreground px-8 py-6 text-lg font-medium shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300" onClick={() => document.getElementById('quote-form')?.scrollIntoView({ behavior: 'smooth' })}>

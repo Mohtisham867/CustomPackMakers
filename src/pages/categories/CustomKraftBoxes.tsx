@@ -134,8 +134,7 @@ const CustomKraftBoxes = () => {
                                 Custom <span className="text-primary">Kraft</span> Boxes
                             </h1>
                             <p className="text-muted-foreground leading-relaxed text-[16px] px-4 lg:px-0">
-                                Discover our eco-friendly Custom Kraft Boxes, designed for sustainability without compromising on style.
-                                Made from high-quality recycled materials, these boxes offer a rustic, natural aesthetic perfect for organic brands.
+                                Natural kraft mailers, retail cartons, and gift boxes in custom sizes.
                             </p>
                             <div className="flex justify-center lg:justify-start">
                                 <div className="w-full max-w-[480px] h-[300px] bg-gray-200 rounded-lg shadow-lg flex items-center justify-center overflow-hidden">

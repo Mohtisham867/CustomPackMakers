@@ -93,7 +93,7 @@ const KraftCupcakeBoxes = () => {
                                 <span className="text-primary">Kraft</span> Cupcake Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Showcase your artisan cupcakes in packaging that reflects your commitment to quality. Our kraft cupcake boxes combine rustic elegance with food-grade protection.
+                                Our kraft cupcake boxes combine rustic elegance with food-grade protection.
                             </p>
                             <div className="pt-2">
                                 <Button

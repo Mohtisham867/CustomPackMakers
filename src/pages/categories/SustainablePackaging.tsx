@@ -84,10 +84,8 @@ const SustainablePackaging = () => {
                             <h1 className="text-4xl md:text-5xl font-bold text-foreground">
                                 Sustainable Packaging
                             </h1>
-                            <p className="text-[16px] text-muted-foreground leading-relaxed line-clamp-4">
-                                Embrace eco-friendly solutions with our sustainable packaging options.
-                                Specializing in recyclable and biodegradable materials like Kraft,
-                                we help you reduce your environmental footprint while maintaining premium quality.
+                            <p className="text-[16px] text-muted-foreground leading-relaxed">
+                                Explore kraft and paper-based options for retail boxes, mailers, bags, and inserts.
                             </p>
                             <div className="pt-4 lg:pt-0">
                                 <div className="relative w-full max-w-[480px] h-[300px] overflow-hidden rounded-lg shadow-lg bg-muted mx-auto lg:mx-0">

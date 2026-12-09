@@ -83,7 +83,7 @@ const ReverseTuckEndBoxes = () => {
                                 Custom <span className="text-primary">Reverse Tuck</span> Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                The industry's most versatile and efficient folding carton. Featuring opposite-direction tuck closures for maximum material yield and cost-effectiveness.
+                                Custom reverse tuck boxes with closure options and folding formats.
                             </p>
                             <div className="pt-2">
                                 <Button

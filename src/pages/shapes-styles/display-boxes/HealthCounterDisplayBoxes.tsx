@@ -74,7 +74,7 @@ const HealthCounterDisplayBoxes = () => {
                                 <span className="text-primary">Health</span> Counter Displays
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Command the clinical counter with professional health display boxes. Medical-grade materials, regulatory-compliant printing, and authority-building design.
+                                Health counter displays with printed artwork.
                             </p>
                             <div className="pt-2">
                                 <Button size="lg" className="rounded-full bg-primary hover:bg-primary/90 text-primary-foreground px-8 py-6 text-lg font-medium shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300" onClick={() => document.getElementById('quote-form')?.scrollIntoView({ behavior: 'smooth' })}>

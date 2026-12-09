@@ -88,7 +88,7 @@ const CustomHandleBoxes = () => {
                                 <span className="text-primary">Custom</span> Handle Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Eco-friendly kraft handle boxes designed for retail convenience. Sustainable, durable, and perfect for unique brand presentations.
+                                Eco-friendly kraft handle boxes designed for retail convenience.
                             </p>
                             <div className="pt-2">
                                 <Button

@@ -91,9 +91,8 @@ const SoapBoxes = () => {
                             <h1 className="text-4xl md:text-5xl font-bold text-foreground">
                                 Soap Boxes
                             </h1>
-                            <p className="text-[16px] text-muted-foreground leading-relaxed line-clamp-4">
-                                Hygienic, attractive, and protective packaging solutions for soap and bath products.
-                                Elevate your brand with our custom soap packaging designed to preserve freshness and appeal to customers.
+                            <p className="text-[16px] text-muted-foreground leading-relaxed">
+                                Custom boxes and sleeves for soap bars. Choose full coverage, a band, or a window.
                             </p>
                             <div className="pt-4 lg:pt-0">
                                 <div className="relative w-full max-w-[480px] h-[300px] overflow-hidden rounded-lg shadow-lg, bg-muted mx-auto lg:mx-0">

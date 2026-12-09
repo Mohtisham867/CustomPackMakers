@@ -154,7 +154,7 @@ const DoubleWallCoffeeCups = () => {
                                 <span className="text-primary">Double Wall</span> Coffee Cups
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Provide ultimate tactile comfort while maintaining premium aesthetics flawlessly. Advanced double-wall coffee cups utilizing superior air-gap heat insulation, dependable secure-fit lids, and stunning high-definition wrap-around custom printing specifically tailored for hot beverages.
+                                Double wall coffee cups with printed artwork and insulated options.
                             </p>
                             <div className="pt-2">
                                 <Button

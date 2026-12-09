@@ -101,7 +101,7 @@ const BraceletSquareBoxes = () => {
                                 <span className="text-primary">Bracelet</span> Square Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Elevate your brand with premium square bracelet boxes. We craft custom rigid packaging featuring plush velvet inserts and luxurious finishes to protect and beautifully present your high-end pieces.
+                                Bracelet square boxes with fitted inserts.
                             </p>
                             <div className="pt-2">
                                 <Button

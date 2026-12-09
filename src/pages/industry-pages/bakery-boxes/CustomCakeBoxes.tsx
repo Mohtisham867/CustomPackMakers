@@ -98,7 +98,7 @@ const CustomCakeBoxes = () => {
                                 <span className="text-primary">Custom</span> Cake Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                FDA-approved, structurally engineered cake packaging designed to protect multi-tier creations, preserve freshness, and elevate your bakery brand with every delivery.
+                                Custom cake boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

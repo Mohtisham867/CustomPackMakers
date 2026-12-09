@@ -94,7 +94,7 @@ const KraftCorrugatedBoxes = () => {
                                 <span className="text-primary">Kraft</span> Corrugated Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Engineered for resilience and built for sustainability. Our custom kraft corrugated boxes combine organic appeal with industrial-strength protection.
+                                Kraft corrugated boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

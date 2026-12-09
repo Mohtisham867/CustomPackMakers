@@ -96,7 +96,7 @@ const CustomSoapBarBoxes = () => {
                                 Custom <span className="text-primary">Soap Bar</span> Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Standard-fit protective packaging expertly manufactured to provide highly durable structural security for soap bars of all sizes while beautifully advertising vibrant corporate brand identities.
+                                Custom soap bar boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

@@ -114,7 +114,7 @@ const KraftBoxesWithLids = () => {
                                     Kraft Boxes With Lids
                                 </h1>
                                 <p className="text-xl text-muted-foreground leading-relaxed">
-                                    Elevate your product's unboxing experience with the classic sophistication of a two-piece container. Our Kraft Boxes with Lids combine structural permanence with the raw, sustainable charm of unbleached wood pulp.
+                                    Kraft boxes with lids. Choose a choice of sizes and finishes.
                                 </p>
                             </div>
 

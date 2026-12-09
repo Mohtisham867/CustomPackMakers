@@ -104,7 +104,7 @@ const CardboardPencilBoxes = () => {
                                 <span className="text-primary">Custom Cardboard</span> Pencil Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Showcase your premium writing instruments using our eco-friendly custom cardboard pencil boxes. Sustainably crafted with naturally textured kraft materials and vivid organic inks, these biodegradable packaging solutions brilliantly highlight your brand's crucial environmental commitments.
+                                Custom cardboard pencil boxes with your preferred size and print.
                             </p>
                             <div className="pt-2">
                                 <Button

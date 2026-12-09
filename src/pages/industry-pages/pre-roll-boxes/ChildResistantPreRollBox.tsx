@@ -66,7 +66,7 @@ const ChildResistantPreRollBox = () => {
                                 Child <span className="text-primary">Resistant</span> Pre Roll Box
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Safety-first packaging for compliance featuring certified child-resistant locks and durable outer shells reliably strongly. We engineer rigorously tested regulatory-compliant pre-roll boxes universally protecting children while maintaining elegant brand identity.
+                                Child resistant pre roll box with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button size="lg" className="rounded-full bg-primary hover:bg-primary/90 text-primary-foreground px-8 py-6 text-lg font-medium shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300" onClick={() => document.getElementById('quote-form')?.scrollIntoView({ behavior: 'smooth' })}>

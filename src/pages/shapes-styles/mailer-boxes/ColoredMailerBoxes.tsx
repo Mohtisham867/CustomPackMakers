@@ -79,7 +79,7 @@ const ColoredMailerBoxes = () => {
                                 <span className="text-primary">Colored</span> Mailer Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Instantly command attention the second your package hits the porch. Custom colored mailer boxes utilize full-flood printing to vividly express your brand's unique energy while delivering unmatched corrugated transit security.
+                                Colored mailer boxes with printed artwork and reinforced structure.
                             </p>
                             <div className="pt-2">
                                 <Button

@@ -100,7 +100,7 @@ const ChristmasGiftBoxes = () => {
                         <div className="lg:col-span-7 space-y-6">
                             <div className="w-20 h-1.5 bg-primary rounded-full" />
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-foreground leading-tight"><span className="text-primary">Christmas</span> Gift Boxes</h1>
-                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">Premium Christmas gift boxes with magnetic closures, foil-stamped festive exteriors, ribbon tie finishes, personalized holiday messaging panels, and eco-certified material options—crafted to make every holiday gift presentation worthy of the occasion, the brand, and the recipient.</p>
+                            <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">Christmas gift boxes with magnetic lids and closure options.</p>
                             <Button size="lg" className="rounded-full bg-primary hover:bg-primary/90 text-primary-foreground px-8 py-6 text-lg font-medium shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300" onClick={() => document.getElementById('quote-form')?.scrollIntoView({ behavior: 'smooth' })}>Get a Quote</Button>
                         </div>
                         <div className="lg:col-span-5 relative w-full h-[300px] md:h-[400px] overflow-hidden rounded-xl shadow-2xl bg-muted group">

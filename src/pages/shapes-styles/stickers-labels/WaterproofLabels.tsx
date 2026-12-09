@@ -121,9 +121,7 @@ const WaterproofLabels = () => {
                 <span className="text-primary">Custom</span> Waterproof Labels
               </h1>
               <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                Durable custom waterproof labels with synthetic material construction, specialized
-                adhesive, and moisture-proof printing for bottles, containers, and products exposed
-                to water and humidity.
+                Custom waterproof labels with printed artwork.
               </p>
               <Button
                 size="lg"

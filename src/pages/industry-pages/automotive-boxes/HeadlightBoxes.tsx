@@ -105,7 +105,7 @@ const HeadlightBoxes = () => {
                                 <span className="text-primary">Custom</span> Headlight Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Illuminate your brand with packaging designed for fragile lighting components. Superior shock absorption meets crystal-clear presentation for headlights, taillights, and bulbs.
+                                Illuminate your brand with packaging designed for fragile lighting components.
                             </p>
                             <div className="pt-2">
                                 <Button

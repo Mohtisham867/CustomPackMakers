@@ -83,7 +83,7 @@ const TuckFrontBoxes = () => {
                                 Custom <span className="text-primary">Tuck Front</span> Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Front-access tuck boxes designed for effortless product visibility and retail shelf appeal. A favourite for cosmetics, hardware, and retail goods.
+                                Custom tuck front boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

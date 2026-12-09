@@ -105,7 +105,7 @@ const HatBoxes = () => {
                                 <span className="text-primary">Custom</span> Hat Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Wholesale custom packaging designed to protect and display hats of all styles. From classic round boxes to modern stackable designs, built for durability and brand appeal.
+                                Wholesale custom packaging designed to protect and display hats of all styles.
                             </p>
                             <div className="pt-2">
                                 <Button

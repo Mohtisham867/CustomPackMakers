@@ -100,7 +100,7 @@ const CustomHalloweenBoxes = () => {
                             </h1>
                             {/* STRICTLY 30-35 WORDS */}
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Capture the spooky spirit with custom Halloween boxes designed for thrilling unboxing experiences. We manufacture vibrantly printed, structurally durable holiday packaging guaranteeing your festive frights and treats delight delightfully and securely every time.
+                                Custom halloween boxes with printed artwork.
                             </p>
                             <div className="pt-2">
                                 <Button

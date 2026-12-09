@@ -71,7 +71,7 @@ const CookieLabels = () => {
                 <span className="text-primary">Custom</span> Cookie Labels
               </h1>
               <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                Charming custom cookie labels with food-safe materials, artisan-inspired printing, and durable adhesive for bakery bags, boxes, and cellophane cookie packaging branding.
+                Custom cookie labels with printed artwork.
               </p>
               <Button 
                 size="lg" 

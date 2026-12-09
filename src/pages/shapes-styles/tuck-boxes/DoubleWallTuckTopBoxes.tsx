@@ -83,7 +83,7 @@ const DoubleWallTuckTopBoxes = () => {
                                 <span className="text-primary">Double Wall</span> Tuck Top
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Engineering for extreme durability. This box features a classic top-tuck opening reinforced by double-layered side walls for superior column strength.
+                                Double wall tuck top with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

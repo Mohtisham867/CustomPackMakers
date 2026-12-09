@@ -73,7 +73,7 @@ const SubscriptionBoxesForWomen = () => {
                                 <span className="text-primary">Custom</span> Subscription Boxes For Women
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Wholesale custom women's subscription packaging designed with elegance, empowerment, and premium self-care aesthetics to create monthly deliveries that women genuinely look forward to and enthusiastically share.
+                                Custom subscription boxes for women with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button size="lg" className="rounded-full bg-primary hover:bg-primary/90 text-primary-foreground px-8 py-6 text-lg font-medium shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300" onClick={() => document.getElementById('quote-form')?.scrollIntoView({ behavior: 'smooth' })}>

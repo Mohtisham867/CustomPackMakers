@@ -86,7 +86,7 @@ const EssentialOilBoxes = () => {
                                 Custom <span className="text-primary">Essential Oil</span> Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Preserve the potency of your aromas with our custom essential oil boxes, engineered with light-blocking cardstock, secure bottle stabilizers, and elegant custom printing to define your brand as a leader in premium natural wellness.
+                                Custom essential oil boxes with printed artwork and folding paperboard.
                             </p>
                             <div className="pt-2">
                                 <Button

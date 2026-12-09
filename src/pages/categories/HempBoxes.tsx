@@ -92,10 +92,8 @@ const HempBoxes = () => {
                             <h1 className="text-4xl md:text-5xl font-bold text-foreground">
                                 Custom Hemp Boxes
                             </h1>
-                            <p className="text-[16px] text-muted-foreground leading-relaxed line-clamp-4">
-                                Discover our eco-friendly Custom Hemp Boxes, designed to reflect the natural quality of your products.
-                                Crafted from sustainable materials, these secure and durable boxes offer the perfect blend of
-                                protection and style for your hemp-based items.
+                            <p className="text-[16px] text-muted-foreground leading-relaxed">
+                                Custom boxes for hemp oils, gifts, and retail packs. Choose the fit and printed finish.
                             </p>
                             <div className="pt-4 lg:pt-0">
                                 <div className="relative w-full max-w-[480px] h-[300px] overflow-hidden rounded-lg shadow-lg bg-muted mx-auto lg:mx-0">

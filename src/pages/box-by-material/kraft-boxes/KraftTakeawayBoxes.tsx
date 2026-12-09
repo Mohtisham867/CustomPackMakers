@@ -93,7 +93,7 @@ const KraftTakeawayBoxes = () => {
                                 <span className="text-primary">Kraft</span> Takeaway Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Redefining the delivery experience with sustainable logic. Our custom kraft takeaway boxes combine leak-resistant technology with a premium, organic look for modern gastronomy.
+                                Kraft takeaway boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

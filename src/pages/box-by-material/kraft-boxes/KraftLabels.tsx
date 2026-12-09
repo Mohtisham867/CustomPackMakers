@@ -88,7 +88,7 @@ const KraftLabels = () => {
                                 <span className="text-primary">Custom</span> Kraft Labels
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Complete your eco-friendly aesthetic with our premium kraft labels. Natural brown paper stickers that provide a rustic, authentic touch to any container or product.
+                                Complete your eco-friendly aesthetic with our premium kraft labels.
                             </p>
                             <div className="pt-2">
                                 <Button

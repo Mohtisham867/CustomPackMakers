@@ -102,7 +102,7 @@ const FoldingCartons = () => {
                                 <span className="text-primary">Custom</span> Folding Cartons
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Instantly dramatically elevate retail presentation utilizing tremendously versatile custom folding cartons explicitly expertly creatively featuring absolutely flawless wonderful high-fidelity precision spot printing elegantly perfectly carefully.
+                                Custom folding cartons with printed artwork.
                             </p>
                             <div className="pt-2">
                                 <Button

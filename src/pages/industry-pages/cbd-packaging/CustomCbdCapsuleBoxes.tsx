@@ -86,7 +86,7 @@ const CustomCbdCapsuleBoxes = () => {
                                 Custom <span className="text-primary">CBD Capsule</span> Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Secure your wellness brand with our premium custom CBD capsule boxes, designed for maximum shelf impact, child-resistant safety compliance, and robust protection to ensure your precious supplements remain fresh and perfectly intact.
+                                Custom CBD capsule boxes with child-resistant closure options.
                             </p>
                             <div className="pt-2">
                                 <Button

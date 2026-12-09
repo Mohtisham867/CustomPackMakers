@@ -88,7 +88,7 @@ const KraftBubbleMailers = () => {
                                 <span className="text-primary">Kraft Bubble</span> Mailers
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Combine rugged e-commerce security with rustic, eco-friendly charm. Our kraft bubble mailers offer superior shock absorption wrapped in a beautiful, natural exterior canvas.
+                                Kraft bubble mailers with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

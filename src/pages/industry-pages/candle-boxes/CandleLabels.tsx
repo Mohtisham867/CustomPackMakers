@@ -110,7 +110,7 @@ const CandleLabels = () => {
                                 <span className="text-primary">Custom</span> Candle Labels
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Define your brand identity with precision. Our high-performance candle labels are engineered for heat resistance and premium aesthetics, ensuring your scent story is told beautifully.
+                                Custom candle labels with your preferred size and print.
                             </p>
                             <div className="pt-2">
                                 <Button size="lg" className="rounded-full bg-primary hover:bg-primary/90 text-primary-foreground px-8 py-6 text-lg font-medium shadow-lg hover:shadow-xl hover:-translate-y-1 transition-all duration-300" onClick={() => document.getElementById('quote-form')?.scrollIntoView({ behavior: 'smooth' })}>

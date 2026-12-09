@@ -95,7 +95,7 @@ const CosmeticCardboardBoxes = () => {
                                 <span className="text-primary">Cosmetic</span> Cardboard Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Wholesale custom cardboard packaging engineered specifically for the beauty industry, featuring pristine substrates, flawless color reproduction, and luxury tactile finishes.
+                                Cosmetic cardboard boxes with your preferred size and print.
                             </p>
                             <div className="pt-2">
                                 <Button

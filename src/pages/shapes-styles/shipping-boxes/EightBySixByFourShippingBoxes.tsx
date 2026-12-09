@@ -94,7 +94,7 @@ const EightBySixByFourShippingBoxes = () => {
                                 <span className="text-primary">8x6x4</span> Shipping Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Wholesale custom shipping boxes engineered for maximum durability, safe product transit, and premium unboxing experiences constructed completely from heavy-duty corrugated material.
+                                8x6x4 shipping boxes with corrugated board and reinforced structure.
                             </p>
                             <div className="pt-2">
                                 <Button

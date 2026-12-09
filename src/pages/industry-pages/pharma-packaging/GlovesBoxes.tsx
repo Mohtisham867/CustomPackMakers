@@ -91,7 +91,7 @@ const GlovesBoxes = () => {
                                 <span className="text-primary">Custom</span> Gloves Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Professional custom glove boxes engineered for heavily trafficked medical environments. Our hospital-grade dispenser packaging solutions feature tear-resistant dispensing slots and high-visibility branding for reliable healthcare supply chain operations.
+                                Custom gloves boxes with printed artwork.
                             </p>
                             <div className="pt-2">
                                 <Button

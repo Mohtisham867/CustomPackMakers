@@ -100,7 +100,7 @@ const PreRollPackagingLabels = () => {
                             </h1>
                             {/* STRICTLY 30-35 WORDS */}
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Custom labels for branding and compliance featuring durable adhesives and high-resolution legal text legally required. We efficiently manufacture vibrant tamper-evident packaging decals flawlessly elevating your premium pre-roll brand identity universally.
+                                Pre roll packaging labels with tamper-evident options and printed artwork.
                             </p>
                             <div className="pt-2">
                                 <Button

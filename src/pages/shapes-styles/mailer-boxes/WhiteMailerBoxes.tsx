@@ -88,7 +88,7 @@ const WhiteMailerBoxes = () => {
                                 <span className="text-primary">White</span> Mailer Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                The ultimate blank canvas for luxury e-commerce. Custom white mailer boxes offer a crisp, premium aesthetic that makes colorful logos pop while providing the rugged corrugated protection required for safe nationwide shipping.
+                                White mailer boxes with reinforced structure.
                             </p>
                             <div className="pt-2">
                                 <Button

@@ -71,7 +71,7 @@ const BathBombLabels = () => {
                 <span className="text-primary">Custom</span> Bath Bomb Labels
               </h1>
               <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                Fun and vibrant custom bath bomb labels with moisture-resistant materials, playful designs, and durable adhesive for belly bands, sticker seals, and bath bomb packaging branding.
+                Custom bath bomb labels with printed artwork.
               </p>
               <Button 
                 size="lg" 

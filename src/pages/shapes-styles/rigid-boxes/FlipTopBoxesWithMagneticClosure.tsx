@@ -104,7 +104,7 @@ export default function FlipTopBoxesWithMagneticClosure() {
                                 <span className="text-primary">Premium</span> Flip Top Boxes with Magnetic Closure
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Wholesale custom hinged rigid boxes featuring concealed magnetic latches, engineered for a dramatic presentation and a deeply satisfying, premium unboxing experience.
+                                Premium flip top boxes with magnetic closure. Choose a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

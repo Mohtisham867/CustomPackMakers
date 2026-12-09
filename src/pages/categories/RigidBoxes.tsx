@@ -90,9 +90,7 @@ const RigidBoxes = () => {
                                 Rigid Boxes
                             </h1>
                             <p className="text-muted-foreground leading-relaxed text-[16px] px-4 lg:px-0">
-                                Elevate your brand with premium rigid boxes crafted from thick, non-collapsible paperboard.
-                                Perfect for luxury goods, high-end gifts, and electronics, our rigid packaging delivers superior strength and perceived value.
-                                From magnetic closure boxes to elegant ribbon designs, customize your premium packaging solution.
+                                Rigid gift and retail boxes with fitted inserts and lift-off or magnetic lids.
                             </p>
                             <div className="max-w-lg">
                                 <div className="flex justify-center lg:justify-start">

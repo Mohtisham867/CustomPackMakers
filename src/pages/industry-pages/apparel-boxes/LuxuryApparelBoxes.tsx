@@ -105,7 +105,7 @@ const LuxuryApparelBoxes = () => {
                                 <span className="text-primary">Luxury</span> Apparel Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Wholesale custom high-end clothing packaging engineered for elegance, durability, and an unforgettable unboxing experience built to scale with your luxury brand.
+                                Luxury apparel boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

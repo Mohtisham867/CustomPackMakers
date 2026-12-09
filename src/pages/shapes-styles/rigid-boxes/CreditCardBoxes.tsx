@@ -104,7 +104,7 @@ export default function CreditCardBoxes() {
                                 <span className="text-primary">Premium</span> Credit Card Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Wholesale custom branded credit card packaging engineered for luxury presentation, VIP unboxing experiences, and secure card delivery built to scale with your institution or brand.
+                                Premium credit card boxes with your preferred size and print.
                             </p>
                             <div className="pt-2">
                                 <Button

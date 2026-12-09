@@ -105,7 +105,7 @@ const HoodiePackaging = () => {
                                 <span className="text-primary">Custom</span> Hoodie Packaging
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Wholesale custom packaging designed to showcase your hoodies and sweatshirts. Durable, stylish, and perfect for e-commerce shipping or retail display.
+                                Durable, stylish, and perfect for e-commerce shipping or retail display.
                             </p>
                             <div className="pt-2">
                                 <Button

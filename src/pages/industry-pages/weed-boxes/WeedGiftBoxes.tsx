@@ -98,7 +98,7 @@ const WeedGiftBoxes = () => {
                                 Custom <span className="text-primary">Weed Gift</span> Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Command the luxury cannabis market beautifully with custom weed gift boxes engineered for spectacular product presentation. Our premium packaging delivers secure child-resistant features, discreet smell-proof technology, and upscale branding that keeps gift recipients amazed.
+                                Custom weed gift boxes with child-resistant closure options and printed artwork.
                             </p>
                             <div className="pt-2">
                                 <Button

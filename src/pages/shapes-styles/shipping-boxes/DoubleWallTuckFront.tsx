@@ -94,7 +94,7 @@ const DoubleWallTuckFront = () => {
                                 <span className="text-primary">Double Wall</span> Tuck Front
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Wholesale custom shipping boxes engineered for maximum durability, safe product transit, and premium unboxing experiences constructed completely from heavy-duty corrugated material.
+                                Double wall tuck front with corrugated board and reinforced structure.
                             </p>
                             <div className="pt-2">
                                 <Button

@@ -154,7 +154,7 @@ const PaperCoffeeCups = () => {
                                 <span className="text-primary">Paper</span> Coffee Cups
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Enhance modern coffee service with high-quality custom paper cups. Combining essential structural reliability with vibrant wrap-around printing to powerfully reflect your brand's unique identity with every single serving.
+                                Enhance modern coffee service with high-quality custom paper cups.
                             </p>
                             <div className="pt-2">
                                 <Button

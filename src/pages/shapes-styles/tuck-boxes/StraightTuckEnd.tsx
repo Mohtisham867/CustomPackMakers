@@ -83,7 +83,7 @@ const StraightTuckEnd = () => {
                                 <span className="text-primary">Straight Tuck</span> End (STE)
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                The gold standard for clean, parallel retail aesthetics. Features top and bottom flaps that tuck into the back for a seamless front presentation.
+                                Straight tuck end (ste) with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

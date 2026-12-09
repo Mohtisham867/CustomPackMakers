@@ -101,7 +101,7 @@ const GiftTags = () => {
                             </h1>
                             {/* STRICTLY 30-35 WORDS */}
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Add the perfect finishing touch to your premium packaging with elegant custom printed gift tags. These personalized details beautifully consistently reinforce your unique brand identity and effortlessly elevate the entire gift presentation perfectly.
+                                Custom printed gift tags with your preferred size and print.
                             </p>
                             <div className="pt-2">
                                 <Button

@@ -102,7 +102,7 @@ const DietarySupplementPackaging = () => {
                                 <span className="text-primary">Dietary</span> Supplement Packaging
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Secure and showcase health products using dietary supplement packaging featuring robust durable board materials, high-fidelity printing, and exceptional retail shelf appeal designed specifically to elevate brand visibility seamlessly.
+                                Dietary supplement packaging with printed artwork.
                             </p>
                             <div className="pt-2">
                                 <Button

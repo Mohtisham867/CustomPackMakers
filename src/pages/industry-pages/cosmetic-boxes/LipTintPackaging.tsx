@@ -93,7 +93,7 @@ const LipTintPackaging = () => {
                                 <span className="text-primary">Custom</span> Lip Tint Packaging
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Grace your beauty brand with chic custom lip tint packaging featuring leak-proof internal cradles and vibrant high-gloss finishes that perfectly protect your delicate formulations while delivering a premium retail presence for every customer.
+                                Custom lip tint packaging with gloss finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

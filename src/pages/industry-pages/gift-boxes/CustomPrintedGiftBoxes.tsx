@@ -101,7 +101,7 @@ const CustomPrintedGiftBoxes = () => {
                             </h1>
                             {/* STRICTLY 30-35 WORDS */}
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Make a powerful, lasting first impression with our premium custom printed gift boxes. We utilize spectacular high-definition printing to meticulously craft fully personalized packaging solutions that instantly elevate your brand's true visual excellence.
+                                Make a powerful, lasting first impression with our premium custom printed gift boxes.
                             </p>
                             <div className="pt-2">
                                 <Button

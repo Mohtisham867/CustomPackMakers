@@ -95,7 +95,7 @@ const WalletBoxesMaterial = () => {
                                 <span className="text-primary">Premium</span> Wallet Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Wholesale custom branded wallet boxes engineered for luxury presentation, extreme durability, and a premium unboxing experience built to scale with your business.
+                                Premium wallet boxes with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

@@ -103,7 +103,7 @@ const CustomLipGlossBoxes = () => {
                                 <span className="text-primary">Custom</span> Lip Gloss Boxes
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Grace your makeup collection with chic custom lip gloss boxes featuring high-clarity windows and vibrant holographic finishes that perfectly showcase your brilliant pigments while ensuring maximum protection and a premium unboxing experience.
+                                Custom lip gloss cartons with windows, drawers, and printed finishes for your tubes.
                             </p>
                             <div className="pt-2">
                                 <Button

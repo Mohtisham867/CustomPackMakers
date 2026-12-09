@@ -87,7 +87,7 @@ const ChildResistantPreRollBox = () => {
                                 <span className="text-primary">Custom</span> Child Resistant Pre Roll Box
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Command the dispensary counter utilizing sophisticated pre-roll casings integrating certified sliding child-locks flawlessly. These rigid containers flawlessly organize delicate rolls while absolutely satisfying state-mandated ASTM D3475 packaging regulations completely beautifully efficiently effortlessly reliably.
+                                Custom child resistant pre roll box with a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button

@@ -93,7 +93,7 @@ const CandleBoxesWithWindow = () => {
                                 <span className="text-primary">Candle Boxes</span> With Window
                             </h1>
                             <p className="text-lg md:text-xl text-muted-foreground leading-loose max-w-2xl">
-                                Showcase the elegance of your artisanal candles with die-cut window packaging that offers visibility, structural protection, and unmatched shelf appeal.
+                                Candle boxes with window. Choose a choice of sizes and finishes.
                             </p>
                             <div className="pt-2">
                                 <Button
