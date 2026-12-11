@@ -16,9 +16,15 @@ import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/
 import { Plus, Minus } from "lucide-react";
 
 import heroImg from "@/assets/shape-style/display-boxes/custom-candle-display-boxes.webp";
-import displayImg from "@/assets/shape-style/display-boxes/display-boxes-hero.webp";
-import jewelryImg from "@/assets/shape-style/display-boxes/jewelry-display-boxes.webp";
-import cosmeticImg from "@/assets/shape-style/display-boxes/cosmetic-display-boxes.webp";
+import galleryView1 from "@/assets/shape-style/display-boxes/candle-display-gallery-main.webp";
+import galleryView2 from "@/assets/shape-style/display-boxes/candle-display-gallery-shelf.webp";
+import galleryView3 from "@/assets/shape-style/display-boxes/candle-display-gallery-detail.webp";
+import galleryView4 from "@/assets/shape-style/display-boxes/candle-display-gallery-multi.webp";
+import galleryView5 from "@/assets/shape-style/display-boxes/candle-display-gallery-extra-1.webp";
+import galleryView6 from "@/assets/shape-style/display-boxes/candle-display-gallery-extra-2.webp";
+import galleryView7 from "@/assets/shape-style/display-boxes/candle-display-gallery-extra-3.webp";
+import galleryView8 from "@/assets/shape-style/display-boxes/candle-display-gallery-extra-4.webp";
+import galleryView9 from "@/assets/shape-style/display-boxes/candle-display-gallery-extra-5.webp";
 import FAQimage from "@/assets/FAQ-image.webp";
 
 const CustomCandleDisplayBoxes = () => {
@@ -26,10 +32,15 @@ const CustomCandleDisplayBoxes = () => {
     const overviewTitle = "Premium Candle Display Packaging for Artisanal & Wholesale Brands";
 
     const productImages = [
-        { src: heroImg, alt: "Candle Display Box - Main View" },
-        { src: displayImg, alt: "Candle Packaging - Shelf View" },
-        { src: jewelryImg, alt: "Luxury Candle Display - Detail" },
-        { src: cosmeticImg, alt: "Candle Box - Multi-Unit Display" },
+        { src: galleryView1, alt: "Oat and black display box with ceramic candle jars" },
+        { src: galleryView2, alt: "Cream and olive candle display on a boutique shelf" },
+        { src: galleryView3, alt: "Folded candle display corner and amber jar" },
+        { src: galleryView4, alt: "Two-tier olive display with frosted candle jars" },
+        { src: galleryView5, alt: "Burgundy display with copper candle tins" },
+        { src: galleryView6, alt: "Overhead view of white display with green candles" },
+        { src: galleryView7, alt: "Kraft candle tray with champagne-colored tins" },
+        { src: galleryView8, alt: "Side profile of black candle display with amber jars" },
+        { src: galleryView9, alt: "Lavender display with ceramic candle cups" },
     ];
 
     const faqs = [
@@ -112,10 +123,10 @@ const CustomCandleDisplayBoxes = () => {
                             <div className="relative w-full max-w-lg mx-auto overflow-hidden rounded-lg shadow-sm border border-border bg-white" style={{ aspectRatio: '4/3' }}>
                                 <img src={productImages[selectedImage].src} alt={productImages[selectedImage].alt} className="w-full h-full object-cover" />
                             </div>
-                            <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
+                            <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2 sm:grid-cols-9">
                                 {productImages.map((image, index) => (
-                                    <button key={index} onClick={() => setSelectedImage(index)} className={`relative w-full aspect-square overflow-hidden rounded-md border transition-all duration-200 ${selectedImage === index ? 'border-primary shadow-md ring-2 ring-primary/20' : 'border-slate-200 hover:border-slate-300 hover:shadow-sm'}`}>
-                                        <img src={image.src} alt={`Thumbnail ${index + 1}`} className="w-full h-full object-cover" />
+                                    <button type="button" key={image.src} aria-label={image.alt} aria-pressed={selectedImage === index} onClick={() => setSelectedImage(index)} className={`relative w-full aspect-square overflow-hidden rounded-md border transition-all duration-200 ${selectedImage === index ? 'border-primary shadow-md ring-2 ring-primary/20' : 'border-slate-200 hover:border-slate-300 hover:shadow-sm'}`}>
+                                        <img src={image.src} alt="" className="w-full h-full object-cover" />
                                     </button>
                                 ))}
                             </div>

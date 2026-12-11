@@ -16,9 +16,15 @@ import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/
 import { Plus, Minus } from "lucide-react";
 
 import heroImg from "@/assets/shape-style/display-boxes/cigarette-display-boxes.webp";
-import displayImg from "@/assets/shape-style/display-boxes/display-boxes-hero.webp";
-import productImg from "@/assets/shape-style/display-boxes/product-display-boxes.webp";
-import vapeImg from "@/assets/shape-style/display-boxes/vape-display-boxes.webp";
+import galleryView1 from "@/assets/shape-style/display-boxes/cigarette-display-gallery-main.webp";
+import galleryView2 from "@/assets/shape-style/display-boxes/cigarette-display-gallery-shelf.webp";
+import galleryView3 from "@/assets/shape-style/display-boxes/cigarette-display-gallery-detail.webp";
+import galleryView4 from "@/assets/shape-style/display-boxes/cigarette-display-gallery-side.webp";
+import galleryView5 from "@/assets/shape-style/display-boxes/cigarette-display-gallery-extra-1.webp";
+import galleryView6 from "@/assets/shape-style/display-boxes/cigarette-display-gallery-extra-2.webp";
+import galleryView7 from "@/assets/shape-style/display-boxes/cigarette-display-gallery-extra-3.webp";
+import galleryView8 from "@/assets/shape-style/display-boxes/cigarette-display-gallery-extra-4.webp";
+import galleryView9 from "@/assets/shape-style/display-boxes/cigarette-display-gallery-extra-5.webp";
 import FAQimage from "@/assets/FAQ-image.webp";
 
 const CigaretteDisplayBoxes = () => {
@@ -26,10 +32,15 @@ const CigaretteDisplayBoxes = () => {
     const overviewTitle = "Professional Custom Cigarette Display Boxes for High-Volume Tobacco Retail";
 
     const productImages = [
-        { src: heroImg, alt: "Cigarette Display Box - Main View" },
-        { src: displayImg, alt: "Tobacco Retail Display - Convenience Store Setup" },
-        { src: productImg, alt: "Custom Cigarette Packaging - Detail View" },
-        { src: vapeImg, alt: "Vape & Cigarette Display Integration" },
+        { src: galleryView1, alt: "Charcoal display tray with closed packs" },
+        { src: galleryView2, alt: "Charcoal countertop display with stepped rows of packs" },
+        { src: galleryView3, alt: "Close-up of navy display locking corner" },
+        { src: galleryView4, alt: "Side view of blue folded counter display" },
+        { src: galleryView5, alt: "Front view of ivory corrugated pack display" },
+        { src: galleryView6, alt: "Burgundy display with removable lid" },
+        { src: galleryView7, alt: "Overhead view of kraft display compartments" },
+        { src: galleryView8, alt: "Rear angle of olive pack display" },
+        { src: galleryView9, alt: "Two-tier gray display with graphite packs" },
     ];
 
     const faqs = [
@@ -112,10 +123,10 @@ const CigaretteDisplayBoxes = () => {
                             <div className="relative w-full max-w-lg mx-auto overflow-hidden rounded-lg shadow-sm border border-border bg-white" style={{ aspectRatio: '4/3' }}>
                                 <img src={productImages[selectedImage].src} alt={productImages[selectedImage].alt} className="w-full h-full object-cover" />
                             </div>
-                            <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
+                            <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2 sm:grid-cols-9">
                                 {productImages.map((image, index) => (
-                                    <button key={index} onClick={() => setSelectedImage(index)} className={`relative w-full aspect-square overflow-hidden rounded-md border transition-all duration-200 ${selectedImage === index ? 'border-primary shadow-md ring-2 ring-primary/20' : 'border-slate-200 hover:border-slate-300 hover:shadow-sm'}`}>
-                                        <img src={image.src} alt={`Thumbnail ${index + 1}`} className="w-full h-full object-cover" />
+                                    <button type="button" key={image.src} aria-label={image.alt} aria-pressed={selectedImage === index} onClick={() => setSelectedImage(index)} className={`relative w-full aspect-square overflow-hidden rounded-md border transition-all duration-200 ${selectedImage === index ? 'border-primary shadow-md ring-2 ring-primary/20' : 'border-slate-200 hover:border-slate-300 hover:shadow-sm'}`}>
+                                        <img src={image.src} alt="" className="w-full h-full object-cover" />
                                     </button>
                                 ))}
                             </div>
