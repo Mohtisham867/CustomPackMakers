@@ -21,10 +21,8 @@ import galleryView2 from "@/assets/shape-style/display-boxes/candle-display-gall
 import galleryView3 from "@/assets/shape-style/display-boxes/candle-display-gallery-detail.webp";
 import galleryView4 from "@/assets/shape-style/display-boxes/candle-display-gallery-multi.webp";
 import galleryView5 from "@/assets/shape-style/display-boxes/candle-display-gallery-extra-1.webp";
-import galleryView6 from "@/assets/shape-style/display-boxes/candle-display-gallery-extra-2.webp";
-import galleryView7 from "@/assets/shape-style/display-boxes/candle-display-gallery-extra-3.webp";
-import galleryView8 from "@/assets/shape-style/display-boxes/candle-display-gallery-extra-4.webp";
-import galleryView9 from "@/assets/shape-style/display-boxes/candle-display-gallery-extra-5.webp";
+import brandDisplayImage from "@/assets/shape-style/display-boxes/candle-display-gallery-extra-4.webp";
+import retailDisplayImage from "@/assets/shape-style/display-boxes/candle-display-gallery-extra-5.webp";
 import FAQimage from "@/assets/FAQ-image.webp";
 
 const CustomCandleDisplayBoxes = () => {
@@ -37,10 +35,6 @@ const CustomCandleDisplayBoxes = () => {
         { src: galleryView3, alt: "Folded candle display corner and amber jar" },
         { src: galleryView4, alt: "Two-tier olive display with frosted candle jars" },
         { src: galleryView5, alt: "Burgundy display with copper candle tins" },
-        { src: galleryView6, alt: "Overhead view of white display with green candles" },
-        { src: galleryView7, alt: "Kraft candle tray with champagne-colored tins" },
-        { src: galleryView8, alt: "Side profile of black candle display with amber jars" },
-        { src: galleryView9, alt: "Lavender display with ceramic candle cups" },
     ];
 
     const faqs = [
@@ -123,7 +117,7 @@ const CustomCandleDisplayBoxes = () => {
                             <div className="relative w-full max-w-lg mx-auto overflow-hidden rounded-lg shadow-sm border border-border bg-white" style={{ aspectRatio: '4/3' }}>
                                 <img src={productImages[selectedImage].src} alt={productImages[selectedImage].alt} className="w-full h-full object-cover" />
                             </div>
-                            <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2 sm:grid-cols-9">
+                            <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
                                 {productImages.map((image, index) => (
                                     <button type="button" key={image.src} aria-label={image.alt} aria-pressed={selectedImage === index} onClick={() => setSelectedImage(index)} className={`relative w-full aspect-square overflow-hidden rounded-md border transition-all duration-200 ${selectedImage === index ? 'border-primary shadow-md ring-2 ring-primary/20' : 'border-slate-200 hover:border-slate-300 hover:shadow-sm'}`}>
                                         <img src={image.src} alt="" className="w-full h-full object-cover" />
@@ -269,8 +263,8 @@ const CustomCandleDisplayBoxes = () => {
                         <div className="relative flex items-center justify-center py-8">
                             <div className="relative w-full max-w-[480px] aspect-square rounded-3xl overflow-hidden shadow-2xl group">
                                 <img
-                                    src={heroImg}
-                                    alt="High-Performance Display Boxes"
+                                    src={retailDisplayImage}
+                                    alt="Lavender display with ceramic candle cups"
                                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                                 />
                                 <div className="absolute inset-0 bg-gradient-to-t from-black/55 via-black/10 to-transparent" />
@@ -289,7 +283,7 @@ const CustomCandleDisplayBoxes = () => {
                 <div className="container mx-auto px-[5vw]">
                     <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
                         <div className="relative aspect-[4/3] w-full overflow-hidden rounded-[2.5rem] border border-primary/20 shadow-2xl">
-                            <img src={heroImg} alt="Differentiate Your Candle Brand" className="w-full h-full object-cover" />
+                            <img src={brandDisplayImage} alt="Side profile of black candle display with amber jars" className="w-full h-full object-cover" />
                         </div>
                         <div className="space-y-6 lg:pl-10">
                             <h2 className="text-2xl md:text-3xl lg:text-4xl font-bold text-foreground leading-tight">Differentiate Your <span className="text-primary">Candle Brand</span> From Others</h2>
