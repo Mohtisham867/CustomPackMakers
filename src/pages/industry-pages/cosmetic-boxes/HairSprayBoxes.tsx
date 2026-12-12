@@ -31,6 +31,10 @@ import { Plus, Minus } from "lucide-react";
 
 
 // Image Imports
+import example1 from "@/assets/product-gallery/hair-spray-boxes-1.webp";
+import example2 from "@/assets/product-gallery/hair-spray-boxes-2.webp";
+import example3 from "@/assets/product-gallery/hair-spray-boxes-3.webp";
+import example4 from "@/assets/product-gallery/hair-spray-boxes-4.webp";
 import FAQimage from "@/assets/FAQ-image.webp";
 import packagingDetail from "@/assets/packaging-examples/hair-spray-boxes-detail.webp";
 import brandExample from "@/assets/packaging-examples/hair-spray-boxes-brand.webp";
@@ -41,6 +45,10 @@ const HairSprayBoxes = () => {
 
     const productImages = [
         { src: mainHairSpray, alt: "Custom Hair Spray Box - Durable Design" },
+        { src: example1, alt: "Hair spray boxes — terracotta and cream design" },
+        { src: example2, alt: "Hair spray boxes — green and gold design" },
+        { src: example3, alt: "Hair spray boxes — lavender packaging" },
+        { src: example4, alt: "Hair spray boxes — black and copper packaging" },
     ];
 
 
@@ -156,14 +164,17 @@ const HairSprayBoxes = () => {
                                 <img
                                     src={productImages[selectedImage].src}
                                     alt={productImages[selectedImage].alt}
-                                    className="w-full h-full object-cover"
+                                    className="w-full h-full object-contain"
                                 />
                             </div>
 
                             {productImages.length > 1 && <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
                                 {productImages.map((image, index) => (
                                     <button
-                                        key={index}
+                                        key={image.src}
+                                        type="button"
+                                        aria-label={image.alt}
+                                        aria-pressed={selectedImage === index}
                                         onClick={() => setSelectedImage(index)}
                                         className={`relative w-full aspect-square overflow-hidden rounded-md border transition-all duration-200 ${selectedImage === index
                                             ? 'border-primary shadow-md ring-2 ring-primary/20'
@@ -172,7 +183,7 @@ const HairSprayBoxes = () => {
                                     >
                                         <img
                                             src={image.src}
-                                            alt={`Thumbnail ${index + 1}`}
+                                            alt=""
                                             className="w-full h-full object-cover"
                                         />
                                     </button>
