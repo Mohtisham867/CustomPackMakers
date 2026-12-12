@@ -32,6 +32,8 @@ import { Plus, Minus } from "lucide-react";
 
 // Image Imports
 import FAQimage from "@/assets/FAQ-image.webp";
+import packagingDetail from "@/assets/packaging-examples/serum-detail.webp";
+import brandExample from "@/assets/packaging-examples/serum-brand.webp";
 import mainSerum from "@/assets/industry/cosmetic-boxes/Serum Boxes.webp";
 
 const SerumBoxes = () => {
@@ -295,7 +297,7 @@ const SerumBoxes = () => {
             <RelatedProductCosmetic />
 
             {/* WHY CHOOSE US SECTION */}
-            <WhyBrandsChooseCosmetic productName="Serum Box" productImage={mainSerum} />
+            <WhyBrandsChooseCosmetic productName="Serum Box" productImage={packagingDetail} />
 
             {/* DIFFERENTIATE YOUR BRAND SECTION */}
             <section className="py-10 lg:py-12 bg-white overflow-hidden relative">
@@ -304,7 +306,7 @@ const SerumBoxes = () => {
                         {/* LEFT: Image */}
                         <div className="relative group">
                             <div className="relative aspect-[4/3] w-full overflow-hidden rounded-[2.5rem] border border-primary/20 shadow-2xl transform transition-transform duration-700 hover:scale-[1.02]">
-                                <img src={mainSerum} alt="Differentiate Your Skincare Brand" className="w-full h-full object-cover" />
+                                <img src={brandExample} alt="Differentiate Your Skincare Brand" className="w-full h-full object-cover" />
                                 {/* Overlay for depth */}
                                 <div className="absolute inset-0 bg-gradient-to-tr from-black/10 to-transparent pointer-events-none" />
                             </div>

@@ -16,6 +16,8 @@ import { Plus, Minus } from "lucide-react";
 import { Carousel, CarouselContent, CarouselItem, type CarouselApi } from "@/components/ui/carousel";
 import Autoplay from "embla-carousel-autoplay";
 
+import packagingDetail from "@/assets/packaging-examples/coffee-detail.webp";
+import brandExample from "@/assets/packaging-examples/coffee-brand.webp";
 import productHero from "@/assets/industry/beverage-boxes/Coffee packaging.webp";
 import img2 from "@/assets/industry/beverage-boxes/tea-boxes.webp";
 import img3 from "@/assets/industry/beverage-boxes/wine-boxes.webp";
@@ -292,7 +294,7 @@ const CoffeePackaging = () => {
                         </div>
                         <div className="relative flex items-center justify-center py-8">
                             <div className="relative w-full max-w-[480px] rounded-3xl overflow-hidden shadow-2xl" style={{ aspectRatio: '1/1' }}>
-                                <img src={productHero} alt="Premium Custom Coffee Packaging" className="w-full h-full object-cover" />
+                                <img src={packagingDetail} alt="Premium Custom Coffee Packaging" className="w-full h-full object-cover" />
                                 <div className="absolute inset-0 bg-gradient-to-t from-black/55 via-black/10 to-transparent" />
                                 <div className="absolute bottom-0 left-0 right-0 p-7"><p className="text-white font-bold text-lg leading-snug mb-1">Trusted by 500+ Brands</p><p className="text-white/75 text-sm">Delivering premium packaging across North America</p></div>
                             </div>
@@ -308,7 +310,7 @@ const CoffeePackaging = () => {
                     <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20 items-center">
                         <div className="relative group">
                             <div className="relative aspect-[4/3] w-full overflow-hidden rounded-[2.5rem] border border-primary/20 shadow-2xl transform transition-transform duration-700 hover:scale-[1.02]">
-                                <img src={productHero} alt="Differentiate Your Coffee Brand" className="w-full h-full object-cover" />
+                                <img src={brandExample} alt="Differentiate Your Coffee Brand" className="w-full h-full object-cover" />
                                 <div className="absolute inset-0 bg-gradient-to-tr from-black/10 to-transparent pointer-events-none" />
                             </div>
                             <div className="absolute -z-10 -bottom-8 -left-8 w-40 h-40 bg-primary/10 rounded-full blur-3xl opacity-60" />
