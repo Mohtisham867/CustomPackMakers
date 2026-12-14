@@ -1,3 +1,7 @@
+import galleryExample1 from "@/assets/product-gallery/bubble-mailers-1.webp";
+import galleryExample2 from "@/assets/product-gallery/bubble-mailers-2.webp";
+import galleryExample3 from "@/assets/product-gallery/bubble-mailers-3.webp";
+import galleryExample4 from "@/assets/product-gallery/bubble-mailers-4.webp";
 import { Helmet } from "react-helmet-async";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
@@ -37,6 +41,10 @@ const BubbleMailers = () => {
 
     const productImages = [
         { src: heroImg, alt: "Bubble Mailers - Main View" },
+        { src: galleryExample1, alt: "Bubble mailers design 1" },
+        { src: galleryExample2, alt: "Bubble mailers design 2" },
+        { src: galleryExample3, alt: "Bubble mailers design 3" },
+        { src: galleryExample4, alt: "Bubble mailers design 4" },
     ];
 
     return (
@@ -142,14 +150,17 @@ const BubbleMailers = () => {
                                 <img
                                     src={productImages[selectedImage].src}
                                     alt={productImages[selectedImage].alt}
-                                    className="w-full h-full object-cover"
+                                    className="w-full h-full object-contain"
                                 />
                             </div>
 
                             {productImages.length > 1 && <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
                                 {productImages.map((image, index) => (
                                     <button
-                                        key={index}
+                                        key={image.src}
+                                        type="button"
+                                        aria-label={image.alt}
+                                        aria-pressed={selectedImage === index}
                                         onClick={() => setSelectedImage(index)}
                                         className={`relative w-full aspect-square overflow-hidden rounded-md border transition-all duration-200 ${selectedImage === index
                                             ? 'border-primary shadow-md ring-2 ring-primary/20'
@@ -158,7 +169,7 @@ const BubbleMailers = () => {
                                     >
                                         <img
                                             src={image.src}
-                                            alt={`Thumbnail ${index + 1}`}
+                                            alt=""
                                             className="w-full h-full object-cover"
                                         />
                                     </button>
