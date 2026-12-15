@@ -1,3 +1,7 @@
+import example1 from "@/assets/product-gallery/sleeves-trays-custom-drawer-paper-boxes-1.webp";
+import example2 from "@/assets/product-gallery/sleeves-trays-custom-drawer-paper-boxes-2.webp";
+import example3 from "@/assets/product-gallery/sleeves-trays-custom-drawer-paper-boxes-3.webp";
+import example4 from "@/assets/product-gallery/sleeves-trays-custom-drawer-paper-boxes-4.webp";
 import { Helmet } from "react-helmet-async";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
@@ -24,6 +28,10 @@ const CustomDrawerPaperBoxes = () => {
 
     const productImages = [
         { src: productImage, alt: "Custom Drawer Paper Boxes - Main View" },
+        { src: example1, alt: "Custom drawer paper boxes design 1" },
+        { src: example2, alt: "Custom drawer paper boxes design 2" },
+        { src: example3, alt: "Custom drawer paper boxes design 3" },
+        { src: example4, alt: "Custom drawer paper boxes design 4" },
     ];
 
     return (
@@ -123,14 +131,17 @@ const CustomDrawerPaperBoxes = () => {
                                 <img
                                     src={productImages[selectedImage].src}
                                     alt={productImages[selectedImage].alt}
-                                    className="w-full h-full object-cover"
+                                    className="w-full h-full object-contain"
                                 />
                             </div>
 
                             {productImages.length > 1 && <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
                                 {productImages.map((image, index) => (
                                     <button
-                                        key={index}
+                                        key={image.src}
+                                        type="button"
+                                        aria-label={image.alt}
+                                        aria-pressed={selectedImage === index}
                                         onClick={() => setSelectedImage(index)}
                                         className={'relative w-full aspect-square overflow-hidden rounded-md border transition-all duration-200 ' + (selectedImage === index ? 'border-primary shadow-md ring-2 ring-primary/20' : 'border-slate-200 hover:border-slate-300 hover:shadow-sm')}
                                     >

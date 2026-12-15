@@ -1,3 +1,7 @@
+import example1 from "@/assets/product-gallery/tuck-boxes-straight-tuck-end-boxes-1.webp";
+import example2 from "@/assets/product-gallery/tuck-boxes-straight-tuck-end-boxes-2.webp";
+import example3 from "@/assets/product-gallery/tuck-boxes-straight-tuck-end-boxes-3.webp";
+import example4 from "@/assets/product-gallery/tuck-boxes-straight-tuck-end-boxes-4.webp";
 import { Helmet } from "react-helmet-async";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
@@ -35,6 +39,10 @@ const StraightTuckEndBoxes = () => {
 
     const productImages = [
         { src: heroImg, alt: "Straight Tuck End Boxes - Main View" },
+        { src: example1, alt: "Straight tuck end boxes design 1" },
+        { src: example2, alt: "Straight tuck end boxes design 2" },
+        { src: example3, alt: "Straight tuck end boxes design 3" },
+        { src: example4, alt: "Straight tuck end boxes design 4" },
     ];
 
     return (
@@ -131,13 +139,13 @@ const StraightTuckEndBoxes = () => {
                     <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-16 items-end">
                         <div className="lg:col-span-7 space-y-6">
                             <div className="relative w-full max-w-lg mx-auto overflow-hidden rounded-lg shadow-sm border border-border bg-white" style={{ aspectRatio: '4/3' }}>
-                                <img src={productImages[selectedImage].src} alt={productImages[selectedImage].alt} className="w-full h-full object-cover object-center" />
+                                <img src={productImages[selectedImage].src} alt={productImages[selectedImage].alt} className="w-full h-full object-contain object-center" />
                             </div>
                             {productImages.length > 1 && <div className="w-full max-w-lg mx-auto grid grid-cols-5 gap-2">
                                 {productImages.map((image, index) => (
-                                    <button key={index} onClick={() => setSelectedImage(index)}
+                                    <button key={image.src} type="button" aria-label={image.alt} aria-pressed={selectedImage === index} onClick={() => setSelectedImage(index)}
                                         className={`relative w-full aspect-square overflow-hidden rounded-md border transition-all duration-200 ${selectedImage === index ? 'border-primary shadow-md ring-2 ring-primary/20' : 'border-slate-200 hover:border-slate-300 hover:shadow-sm'}`}>
-                                        <img src={image.src} alt={`Thumbnail ${index + 1}`} className="w-full h-full object-cover" />
+                                        <img src={image.src} alt="" className="w-full h-full object-cover" />
                                     </button>
                                 ))}
                             </div>}
